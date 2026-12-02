@@ -1,0 +1,3859 @@
+[
+  {
+    "recipe_id": "R001",
+    "nama": "Ayam Goreng Kecap",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 13910,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 507,
+    "protein": 30,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Lumuri ayam dg air jeruknipus dan garam, remas2, bilas bersih. Ungkep ayam dg garam dan merica. Boleh jg lgs goreng tp potong agak kecil.",
+      "Setelah diungkep, goreng ayam hngga sedikit kecokelatan, angkat.",
+      "Panaskan secukupnya minyak, tumis bawang putih dan jahe, masukkan bawang bombay, tumis hingga harum. Masukkan cabe merah iris, ayam goreng, bubuhi gula garam, merica dan kecap, tuangair. Masak hingga kuah mengental, sesaat sblm diangkat, masukkan daun bawang.",
+      "Angkat ayam dan sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R002",
+    "nama": "The Best Ayam Goreng Mentega",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 13410,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 507,
+    "protein": 30,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Campurkan bawang putih, kecap inggris, kecap asin dan minyak wijen kedalam potongan daging ayam dan diamkan atau ungkep selama 15 - 20 menit",
+      "Goreng ayam yang sudah diungkep hingga matang dengan minyak goreng biasa lalu tiriskan.",
+      "Lelehkan mentega di wajan dan masukan air perasan jeruk nipis.",
+      "Tambahkan gula",
+      "Masukan ayam yang sudah digoreng tadi ke dalam wajan yang berisi campuran mentega, aduk hingga rata",
+      "Masak sebentar dengan api kecil supaya bumbunya meresap"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R003",
+    "nama": "Ayam Kecap Manis Cabai",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 14150,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 507,
+    "protein": 30,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Tumis bw putih, cabe dan merica bubuk hingga layu dan baput agak kecokelatan",
+      "Masukkan ayamnya, aduk hingga berubah warna",
+      "Beri kecap manis lalu tuang air, bubuhi garam secukupnya, aduk rata lalu tutup wajan hingga airnya sat dan bumbu meresap",
+      "Sajikan lalu taburi dgn daun bawang"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R004",
+    "nama": "Ayam Goreng Mentega",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 14610,
+    "pref": 3,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 519,
+    "protein": 31,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Marinasi ayam, diamkan kurleb 30 menit. Boleh disimpan dalam kulkas.",
+      "Goreng ayam hingga matang kecokelatan, tiriskan.",
+      "Tumis bawang hingga harum, masukkan ayam. Masak sebentar, masukkan bahan saus. Masak hingga mendidih dan saus mengental. Masukkan daun bawang. Masak lg sebentar.",
+      "Siap disajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R005",
+    "nama": "Ayam geprek bensu kw endess",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 15535,
+    "pref": 3,
+    "alergen": [],
+    "menit": 40,
+    "kcal": 519,
+    "protein": 31,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Cuci bersih ayam sayat2 daging ny agar bumbu meresap. kmudian lumuri dgn jeruk nipis diamkan kr2 15mnit. Kemudian cuci sisih kan",
+      "Ambil 1 sdm tepung lalu encerkan dgn 4sdm air es, masukkan ayam, aduk2 dan masukkan kulkas slm 30mnit",
+      "Siap kan minyak banyak dgn api kecil, biar g cpt gosong. Kluarkan ayam dr kulkas lgsung balurkan ke tepung kering remas2, cubit2 smp g kerasa basah dan permukaan ny kriting, tepuk2 lalu goreng. Jgn sering di bolak balik ayam ny agar g nyerap minyak.bila sdh kecoklatan, angkat.",
+      "Sambel: ulek bawang, cabe dan garam. panaskan minyak lalu tuang ke cabe yg sdh d ulek tadi.aduk2",
+      "Tata ayam yg sdh d goreng d piring saji, di geprek mggunakan ulekan lalu siram ayam dgn sambel. Langsung d geprek di atas cobek ayam ny jg mantap..",
+      "Jadi deh.. Ayam geprek bensu ala2... Sajikan dgn nasi putih anget banyak2 ya..dan jgan lupa makan ny d deket kipas angin."
+    ],
+    "alat_masak": [
+      "ulekan",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R006",
+    "nama": "Ayam Rica-rica",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 14410,
+    "pref": 3,
+    "alergen": [],
+    "menit": 40,
+    "kcal": 519,
+    "protein": 31,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rebus ayam yang sudah dicuci bersih beri garam, royko & jeruk nipis, rebus hingga matang & tiriskan (kaldu ayamnya bisa dipakai)",
+      "Goreng ayam jangan terlalu kering",
+      "Ulek bumbu halus",
+      "Tumis bumbu halus sampai matang, masukan daun salam, serai",
+      "Masukan ayam, tambahkan air kaldu secukupnya, gula garam,royko, garam (jangan terlalu banyak garam),merica bubuk,kecap aduk rata & cicipi rasa ya.",
+      "Selamat menikmati"
+    ],
+    "alat_masak": [
+      "panci",
+      "ulekan",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R007",
+    "nama": "Ayam Geprek Sambal Korek",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 15535,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 519,
+    "protein": 31,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Bersihkan Ayam, lumuri dengan Tepung Bumbu hingga rata sambil diremas2. Tanpa menambah air, diamkan dalam kulkas min 1 jam. Goreng hingga matang, tiriskan.",
+      "Haluskan bumbu beri air jeruk kunci, koreksi rasa. Geprek Ayam goreng diatas sambal.",
+      "Huhaaahhh"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R008",
+    "nama": "Ayam Kecap Pedas Manis Cabe Hijau",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 14410,
+    "pref": 2,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 519,
+    "protein": 31,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Bersihkan Ayam, ungkep sesaat angkat dan tiriskan. Goreng setengah garing ayam dan matang, angkat dan tiriskan",
+      "Tumis bumbu halus hingga harum, lalu masukan bumbu yang lain irisan cabai, serai, daun salam, daun jeruk, jahe, serai aduk hingga rata, beri sedikit air biarkan sesaat.",
+      "Kemudian masukan Ayam, beri kecap, kaldu ayam bubuk dan garam, biarkan sesaat hingga bumbu meresap dan air mengering (Uji rasa) angkat dan hidangkan.",
+      "Semoga bermanfaat guys"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R009",
+    "nama": "Ayam Goreng Lengkuas",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 13510,
+    "pref": 2,
+    "alergen": [],
+    "menit": 40,
+    "kcal": 507,
+    "protein": 30,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Cuci bersih ayam, sisihkan",
+      "Rendam ayam dengan bumbu halus dan parutan lengkuas kurleb 30 menit",
+      "Lalu beri air secukupnya lalu masukkan daun salam dan daun jeruk, kemudian presto (ungkep ayam biasa bisa) sampai empuk",
+      "Angkat ayam, saring sisa bumbu lengkuas tiriskan",
+      "Goreng ayam lalu sisihkan, goreng bumbu lengkuas lalu tiriskan di tisu makan agar tidak berminyak",
+      "Taburkan bumbu lengkuas ke atas ayam goreng, sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1562967914-608f82629710?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R010",
+    "nama": "Sup ayam soun",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 19310,
+    "pref": 2,
+    "alergen": [],
+    "menit": 40,
+    "kcal": 531,
+    "protein": 31,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "wortel",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Pertama - tama, panaskan minyak lalu tumis bawang putih halus, bombay, jahe, lada bubuk dan pala bubuk. Tumis hingga bumbu matang. Angkat dan sisihkan.",
+      "Didihkan air, lalu masukkan daging/tulangan ayam. Masak hingga ayam berubah warna.",
+      "Lalu masukkan bumbu yang sdh ditumis tadi, wortel, dan jagung. Masak hingga wortel setengah matang.",
+      "Kemudian, masukkan kol, daun bawang, seledri dan tomat. Tambahkan gula, garam, dan kaldu bubuk. Masak hingga semua matang.",
+      "Terakhir, masukkan soun kering. Masak sebentar. Angkat",
+      "Sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R011",
+    "nama": "Tempe isi Sambel",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 14135,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 508,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Ulek kasar semua bahan sambel kecuali kemangi, tumis sebentar dengan sedikit minyak. Beri kemangi, Sisihkan",
+      "Potong tempe dan iris tidak putus bagian tengahnya, isi sambel tumis tadi",
+      "Siapkan tepung bumbu beri air, adonan kental ya",
+      "Panaskan minyak goreng lalu lumuri tempe isi dengan adonan basah tepung sampai tertutup merata",
+      "Goreng hingga matang",
+      "Sajikan"
+    ],
+    "alat_masak": [
+      "ulekan",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R012",
+    "nama": "Tempe Orek Basah",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 12010,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 496,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Goreng tempe yg sudah dipotong dadu sebentar sampai kecoklatan (jangan sampai kering ya)",
+      "Tumis bumbu halus, salam dan lengkuas menggunakan minyak sayur sampai harum dan matang. Lalu masukan air secukupnya. Aduk rata. Biarkan mendidih. Tuang kecap manis dan bumbu lainnya. Aduk rata kembali dan tes rasa.",
+      "Masukan tempe yg sudah digoreng tadi, aduk merata. Masak sampai bumbu meresap. Matikan kompor. Beri air perasan jeruk limau. Aduk rata. Siap disajikan.",
+      "Sajikan bersama nasi hangat.. sooo yummyy."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R013",
+    "nama": "Keripik Tempe Sagu Tani",
+    "slot_cocok": [
+      "sarapan",
+      "makan_malam"
+    ],
+    "cost": 10535,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 472,
+    "protein": 22,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Siapkan wadah kering dan bersih, buka bungkus tempe, campur dalam wadah dengan tepung tapioka (aduk pakai sendok / centong nasi, jangan kena air dan tangan)",
+      "Aduk-aduk hingga tercampur rata, lalu masukan kedalam plastik, padatkan dan ikat, lakukan sampai habis.",
+      "Ikat dan gantung tempe dengan tali rapia, jangan lupa tusuk-tusuk dengan lidi, Gantung selama ± 24 Jam.",
+      "Tanda tempe telah jadi adalah, terdapat busa-busa putih khas tempe dan tepung tidak terlihat lagi.",
+      "Iris tipis-tipis tempe lalu masukan kedalam celupan air, bawang putih dan garam, celupkan dengan cepat kemudian goreng hingga matang, angkat dan tiriskan",
+      "Simpan Keripik Tempe Sagu Tani dalam wadah yang kedap udara, dan siap disantap kapan saja guys."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R014",
+    "nama": "Tumis Tempe Kemangi",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11310,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 484,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Potong-potong tempe lalu rendam sebentar dalam bahan rendaman, lalu goreng hingga kecoklatan, angkat... Sisihkan",
+      "Haluskan semua bahan (ulek kasar saja)... Tumis dengan sedikit minyak sampai harum dan cabe matang",
+      "Masukkan tempe, aduk sebentar tambahkan kemangi dan garam, aduk rata... Lalu koreksi rasa. Angkat dan sajikan"
+    ],
+    "alat_masak": [
+      "ulekan",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R015",
+    "nama": "Orek Tempe Basah",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 13410,
+    "pref": 3,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 508,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Goreng tempe hingga separo matang kemudian tiriskan",
+      "Tumis bumbu halus sampai harum&matang tambahkan tempe aduk rata",
+      "Tambahkan air,kecap manis,garam&kaldu bubuk masak hingga air menyusut&bumbu meresap ke tempe tes rasa terahir tambahkan irisan cabe hijau besar aduk sebentar matikan api",
+      "Salin orek tempe ke wadah&sajikan"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R016",
+    "nama": "Tempe Kemul",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 9875,
+    "pref": 3,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 460,
+    "protein": 22,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Campur tepung mendoan dengan kunyit dan daun kucai. Aduk rata.",
+      "Celup tempe lalu goreng dalam minyak panas hingga matang.",
+      "Sajikan.",
+      "Enak di makan dengan Mie Ongklok. Resep Mie Ongkloknya sudah di upload ya."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R017",
+    "nama": "Tahu Tempe Bacem",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 10810,
+    "pref": 3,
+    "alergen": [],
+    "menit": 35,
+    "kcal": 484,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Tempe dan tahu potong sesuai selera",
+      "Dalam wajan, masukkan bumbu halus, daun slm, lengkuas.",
+      "Masukkan tempe dan tahu beri garam dan air (tahu dan tempe terendam), masukkan gula merah yg disisir, masak hingga mendidih",
+      "Setelah mendidih masukkan kecap manis, sesekali dibalik tempe tahunya. Masak sampai air habis dan bumbu meresap.",
+      "Setelah bumbu meresap, matikan api. Goreng sebentar tahu tempe sebelum disajikan."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R018",
+    "nama": "Tempe Goreng Pedas Manis",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 12210,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 496,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Potong2 tempe & lumuri dgn garam kemudian goreng hingga kecoklatan, tiriskan.",
+      "Tumis bumbu halus dgn minyak goreng, masukan gula, garam, lada bubuk, ketumbar bubuk & kecap manis. Koreksi rasa",
+      "Jika sudah harum, masukan tempe goreng & aduk hingga rata. Sajikan & Selamat mencoba"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R019",
+    "nama": "Oseng Tempe Gembus",
+    "slot_cocok": [
+      "sarapan",
+      "makan_malam"
+    ],
+    "cost": 13410,
+    "pref": 2,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 508,
+    "protein": 23,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Sangrai tempe di teflon dg sedikit sekali minyak.. sisihkan.. tujuan disangrai biar tempe sdh berasa matang waktu di oseng.. jadi masak nya nda butuh waktu lama+tanpa dikasi air juga tempe sdh matang..",
+      "Tumis bumbu iris.. masukkan tempe..tambahkan garam dll.. terakhir masukkan daun bawang.. oseng sebentar..",
+      "Siap dinikmatii dg nasi hangatt.. enakk lhoo"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R020",
+    "nama": "Tahu cabe garam",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11335,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 447,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Pertama2 potong kotak kecil tahu",
+      "Lalu masukan tahu kedalam tepung tapioka yang sudah d tambahkan 1 sdm masako aduk2 sampai rata",
+      "Goreng hingga kecoklatan dan tiriskan",
+      "Siapkan 1 sdm minyak goreng masukan cabai yang sudah di iris dan bawang putih yg sudah di cop2 hingga harum.masukan tahu aduk rata tambahkan daun bawang yang sudah di iris tipis.dan wallaaaaa angkat makan pake nasi hangat"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R021",
+    "nama": "Tahu crispy",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11335,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 447,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Tahu dipotong dadu kecil2, cuci bersih dan tiriskan",
+      "Rendam tahu dengan bawang putih yg sudah dihaluskan dan beri sedikit air, tambahkan garam sejumput, diamkan -+15 sampai 20 menit (supaya bumbu meresap)",
+      "Dlm 1 wadah masukan tapioka, tepung instan dan kaldu ayam / sapi bubuk (selera) aduk merata",
+      "Panaskan minyak dlm wajan, dan ambil beberapa tahu lalu lumuri dengan adonan kering tepung campuran tadi, goreng dgn minyak panas namun api kecil, lakukan sampai habis, dan bisa disajikan dengan taburan bubuk cabai atau bubuk perasa lainnya. selesai"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R022",
+    "nama": "Tahu Gejrot Cirebon",
+    "slot_cocok": [
+      "sarapan",
+      "makan_malam"
+    ],
+    "cost": 12110,
+    "pref": 2,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 459,
+    "protein": 22,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Goreng tahu sebentar. Tiriskan.",
+      "Ulek mulai dari cabe rawit & cabe hijau kecil, setelah agak halus ulek kasar duo bawang. Lalu ulek gula merah. Bumbui dan beri sedikit air.",
+      "Siram kuah diatas tahu pong yang sudah dipotong jadi 4 bagian. Sajikan."
+    ],
+    "alat_masak": [
+      "panci",
+      "ulekan",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R023",
+    "nama": "Tumis Tahu Toge Sawi Hijau",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11910,
+    "pref": 2,
+    "alergen": [],
+    "menit": 35,
+    "kcal": 459,
+    "protein": 22,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Potong tahu lalu goreng, setelah matang sisihkan",
+      "Potong sawi, bersihkan ekor toge lalu cuci bersih",
+      "Iris bawang merah, bawang putih, tomat, dan rawit",
+      "Panaskna minyak goreng, tumis duo bawang, disusul rawit dan tomat, setelah harum masukan sawi dan toge, aduk sebentar masukan air, masako, gula putih, dan saos tiram, setelah setengah matang masukan tahu, lalu koreksi rasa..",
+      "Jika sudah pas, tunggu matang dan sajikan.. Selamat mencoba"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R024",
+    "nama": "Tahu Bacem",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11610,
+    "pref": 2,
+    "alergen": [],
+    "menit": 35,
+    "kcal": 459,
+    "protein": 22,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Cuci bersih semua bahan.",
+      "Haluskan semua bumbu Kecuali daun salam dan lengkuas.",
+      "Tambah kan air untuk mengukep tahu, masukan lengkuas dan daun salam.",
+      "Ungkep tahu sampai air ungkepan habis.",
+      "Goreng tahu hingga kecoklatan."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R025",
+    "nama": "Sambal goreng kentang+tahu",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 10710,
+    "pref": 2,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 447,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Kupas kentang cuci bersih potong dadu goreng sampai matang, potong tahu dan goreng sampai matang.",
+      "Blender bumbu halus tambahkan gula garam dan 1sdm minyak ke dlm blender",
+      "Panaskan minyak goreng, tumis bumbu halus sampai matang masukan air tunggu sampai agak kental cicipi bumbu jika rasa sudah pas baru masukan kentang dan tahu masak hingga bumbu meresap terakhir masukkan daun bawang masak hingga layu, matikkan kompor",
+      "Selesai, selamat mencoba...."
+    ],
+    "alat_masak": [
+      "blender",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R026",
+    "nama": "Tahu terbalik",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 9710,
+    "pref": 2,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 435,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Belahi tahu trus dbalik ambil isinya nnti dcampur dgn tepung",
+      "Siapkan bumbu halus tsb campur dgn isi tahu,tepung,royko,merica,daun bawang diiris halus",
+      "Tuangkan air hangat,aduk cek rasa,lalu isikan ke kulit tahu tadi,kemudian goreng",
+      "Jika sudah matang hidangkan dgn cabe rawit"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R027",
+    "nama": "Bola tahu rambutan",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 10675,
+    "pref": 2,
+    "alergen": [],
+    "menit": 40,
+    "kcal": 435,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Hancurkan tahu smpe halus",
+      "Tambahkan tepung bumbu aduk rata",
+      "Tambahkan garam dan lada bubuk",
+      "Setelah smw rata, bentuk adonan jd bulat",
+      "Lalu gulungkan diatas mi shg bulatan tahu sdh trbalut dg remukan mi",
+      "Goreng deh smpe kecoklatan n mateng dalemnya y gaes, tadaaa.. selamat mencoba"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R028",
+    "nama": "Tahu Kulit Goreng Gurih",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11335,
+    "pref": 2,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 447,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Haluskan bawang putih, tambahkan garam, ketumbar bubuk & air. Aduk rata. Jangan lupa tes rasa..",
+      "Tambahkan tahu kulit dan aduk rata diam kan sebentar. Tiriskan / peras.",
+      "Masuk kan tahu kulit dlm stoples dan taburi dengan 1 sdm tepung bumbu serbaguna sampai rata dan kocok sampai tercampur rata..",
+      "Goreng dlm minyak panas sampai matang.. Angkat, tiriskan dan sajikan hangat..."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R029",
+    "nama": "Tenggiri kuah asam pedas",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 17510,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 25,
+    "kcal": 521,
+    "protein": 32,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan nila",
+        "qty": 225,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Cuci bersih ikan, lumuri air jeruk nipis, diamkan 15 menit, cuci kembali sampai bersih, sisihkan.",
+      "Rebus air dalam panci hingga mendidih.",
+      "Tumis bumbu sampai wangi, masukkan cabe, daun jeruk, kunyit, serai & jahe, aduk2 sampai layu, tuang tumisan bumbu kedalam panci berisi air mendidih, bumbui garam & gula, masukkan ikan, masak sampai mendidih kembali.",
+      "Masukkan belimbing wuluh & cabe rawit utuh, masak sampai bumbu meresap, tes rasa, sebelum diangkat masukkan irisan tomat hijau, matikan api, taburi daun bawang sajikan. (Boleh taburi daun kemangi bila suka)"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R030",
+    "nama": "Pindang Tongkol Suwir Sambal Matah",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 17450,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 25,
+    "kcal": 509,
+    "protein": 32,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan tongkol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Suwir kasar pindang tongkol lalu goreng dgn sedikit minyak di atas teflon, aduk terus sampai agak mengering",
+      "Campur bawang, cabe, sereh, daun jeruk, garam dan minyak kelapa lalu remas\" kemudian campur dgn ikan suwirnya, lalu kucuri dgn jeruk limau, aduk rata",
+      "Sajikan"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R031",
+    "nama": "Ikan nila kuah pindang",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 17510,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 25,
+    "kcal": 521,
+    "protein": 32,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan nila",
+        "qty": 225,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Lumuri ikan bila dengan perasan jeruk nipis dan garam,sisihkan",
+      "Haluskan kemiri dan kunyit bakar",
+      "Tumis bawang merput dan bumbu halus,beserta salam,serai",
+      "Masukkan ikan",
+      "Masukkan cabe rawit utuh, irisan cabe hijau, irisan tomat, beri air",
+      "Masak sampai mendidih,dan ikan matang,cek rasa"
+    ],
+    "alat_masak": [
+      "oven_bakaran",
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R032",
+    "nama": "Tongkol&Jengkol Balado",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 18110,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 25,
+    "kcal": 521,
+    "protein": 32,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan tongkol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Cuci bersih ikan kemudian lumuri dengan air jeruk nipis&beri sedikit garam diamkan sebentar",
+      "Panaskan minyak goreng masukan jengkol masak hingga jengkol empuk,buang kulit nya&pipihkan sisihkan kemudian goreng ikan tongkol sampai matang angkat tiriskan",
+      "Bila minyak terlalu kotor ganti dengan yang baru&masukan bumbu halus tambahkan garam kemudian masak hingga bau langu cabe hilang tambahkan kaldu jamur tes rasa bila sudah pas campur rata tongkol&jengkol dengan bumbu balado salin ke wadah&sajikan"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R033",
+    "nama": "Mujair Oseng Cabe",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 17510,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 25,
+    "kcal": 521,
+    "protein": 32,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan nila",
+        "qty": 225,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Bersihkan ikan, kerat2 punggungnya, cuci bersih lalu rendam dalam rendaman bumbu ikan, biarkan 15 menitan, kemudian goreng sampai matang",
+      "Panaskan sedikit minyak, tumis semua bumbu iris sampai matang, beri sedikit air, koreksi rasa",
+      "Siram ikan mujair goreng dengan bumbu tumisan, sajikan panas"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R034",
+    "nama": "Pizza Tuna Jagung",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 16075,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 40,
+    "kcal": 497,
+    "protein": 31,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan nila",
+        "qty": 225,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Hidupkan ragi + sedikit air hangat + gula pasir. Biarkan hingga berbuih, tanda ragi aktif.",
+      "Siapkan wadah, tuang terigu, garam, minyak goreng + campuran ragi instan tadi sedikit demi sedikit. Uleni hingga kalis.",
+      "Diamkan adonan selama 30 menit - 60 menit. Tutup dgn serbet basah / cling wrap. Biarkan hingga adonan mengembang 2x lipat.",
+      "Sementara itu, tumis topping hingga harum & sisihkan.",
+      "Panaskan oven. Olesi loyang dgn sedikit minyak goreng. Pipihkan adonan, tusuk\"dgn garpu. Olesi adonan dgn minyak goreng tipis\".",
+      "Kemudian tuang saos bolognese, ratakan. Taburi oregano & keju mozarella."
+    ],
+    "alat_masak": [
+      "oven_bakaran",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1534604973900-c43ab4c2e0ab?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R035",
+    "nama": "Lele Goreng",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 15535,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 30,
+    "kcal": 497,
+    "protein": 31,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan nila",
+        "qty": 225,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rendam lele dgn bumbu halus yg sdh diberi air dan cuka kurang lebih 15-30 menit",
+      "Sesaat sblm digoreng, taburi tepung bumbu lalu ratakan",
+      "Goreng dlm minyak banyak yg sdh panas dgn api sedang, goreng hingga kecoklatan",
+      "Angkat, sajikan"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R036",
+    "nama": "Pindang tongkol suwir pedas",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 18110,
+    "pref": 3,
+    "alergen": [
+      "ikan"
+    ],
+    "menit": 35,
+    "kcal": 521,
+    "protein": 32,
+    "protein_utama": "ikan",
+    "bahan": [
+      {
+        "nama": "ikan tongkol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Panaskan minyak, tumis bawang merah sampai harum lalu masukan bumbu halus dan daun jeruk sereh lengkuas tumis hingga bumbu halus mateng",
+      "Masukan ikan nya yg sdh di suir2",
+      "Aduk hingga rataa, tambahkan garam penyedap rasa (me: masako ayam) sedikit gula",
+      "Masak sampai ikan nya mateng dan bumbu meresap ke ikan",
+      "Angkat jika bumbu sdh meresap dan siap disajikan dgn nasi hangat"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R037",
+    "nama": "Telur crispy",
+    "slot_cocok": [
+      "sarapan",
+      "makan_malam"
+    ],
+    "cost": 9675,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 25,
+    "kcal": 475,
+    "protein": 21,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Dadar telur tipis2 lalu potong2 persegi panjang",
+      "Campur tepung bumbu dgn maizena,lalu aduk rata",
+      "Celup telur ke dlm telur kocok lalu gulingkan ke tepung kering sambil di remas2 pelan,lalu goreng dlm minyak panas hingga kuning keemasan,angkat dan sajikan"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R038",
+    "nama": "Tauco telor ceplok",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 13210,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 25,
+    "kcal": 523,
+    "protein": 22,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Goreng telur mata sapi",
+      "Bawang merah, bawang putih, Tomat, cabe di iris dan pete di bagi dua",
+      "Tumis bawang lalu masukkan pete dan cabe, kemudian masukkan tomat dan tauco",
+      "Masukkan sedikit air, kecap manis dan gula, masak hingga mendidih",
+      "Masukan telor celpok sebentar agar bumbunya meresap ke telur. Cek rasa yahh",
+      "Sajikannn..."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R039",
+    "nama": "Cah Timun Telur",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 8710,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 25,
+    "kcal": 475,
+    "protein": 21,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Telurnya dibuat orak-arik",
+      "Tumis bawang putih dan jahe dgn sedikit minyak sampai wangi dan kecokelatan",
+      "Masukkan air biarkan mendidih lalu masukkan timun, telur orak-arik, beri sisa bumbu, aduk rata. Masak sebentar saja, angkat sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R040",
+    "nama": "Cheese Egg Toast",
+    "slot_cocok": [
+      "sarapan",
+      "makan_malam"
+    ],
+    "cost": 10650,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 25,
+    "kcal": 487,
+    "protein": 21,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Kocok lepas telur, garam, merica bon cabe. Masukkan daun bawang, keju,tomat, sosis, bawang bombay, sisihkan.",
+      "Panaskan pan anti lengket, beri sedikit minyak. Ambil selembar roti, celup ke kocokan telur (jgn kelamaan biar gk hancur). Masak hingga dua sisinya matang. Angkat. Lakukan hingga habis.",
+      "Sajikan hangat dg mayones n sambal."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R041",
+    "nama": "Pindang TELUR",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 8950,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 20,
+    "kcal": 475,
+    "protein": 21,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Campur semua bahan..dan bumbu taruh si wadah.. aning pake wajan.... rebus hingga air habis atau tinggal sedikit dan bumbu meresap",
+      "Sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R042",
+    "nama": "Tumis Brokoli Tahu Telur Jamur",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 12010,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 40,
+    "kcal": 499,
+    "protein": 22,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "kol",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Potong-potong brokoli per kuntum, cuci, seduh dengan air panas, tiriskan, sisihkan.",
+      "Potong-potong jamur sesuai selera, cuci bersih, sisihkan.",
+      "Potong-potong Tahu telur agak tebal (aku 1 Tahu jadi 6 potong), goreng dengan minyak agak banyak sampai berkulit, sisihkan.",
+      "Tumis bawang putih dengan sedikit minyak sampai harum, lalu masukkan jamur kuping.",
+      "Masukkan Tahu telur, beri sedikit saja air, lalu masukkan saus tiram, minyak wijen, dan kecap asin, aduk rata.",
+      "Masukkan brokoli, aduk rata sebentar, koreksi rasa."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R043",
+    "nama": "Cah Toge dan Telur Dadar",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 12010,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 30,
+    "kcal": 511,
+    "protein": 22,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Dadar telur dgn sedikit garam dan lada. Iris panjang2. Sisihkan",
+      "Panaskan sedikit minyak, tumis bawang merah+putih, cabe smp harum.",
+      "Masukkan toge, daun bawang dan telur. Masukkan kan juga bumbu2. Koreksi rasa.",
+      "Masak smp taoge layu aja biar masi crunchy.."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R044",
+    "nama": "Seblak telor",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 11110,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 30,
+    "kcal": 499,
+    "protein": 22,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rendam krupuk hingga lunak. Tiriskan..",
+      "Tumis bumbu halus hingga harum. Masukan krupuk. Aduk rata..",
+      "Tambahkan air. Tunggu hingga mendidih. Masukkan telur. Aduk rata hingga berbulir. Bumbui dengan garam dan gula pasir.",
+      "Tambahkan daun bawang. Masak hingga air menyusut.."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R045",
+    "nama": "Bakso sapi kenyal Tanpa pengawet",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 26935,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 25,
+    "kcal": 557,
+    "protein": 33,
+    "protein_utama": "sapi",
+    "bahan": [
+      {
+        "nama": "daging sapi",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Masuk kan daging+bawang putih + es batu + minyak sayur kedalam Blender atau foodchooper Blender sampai daging halus dan semua tercampur rata.",
+      "Lalu masuk kan semua bahan bumbu Blender lagi sampai rata dan Halus",
+      "Setelah selesai blender bentuk dan bulatkan dengan sendok dan direbus setelah mengapung tanda bakso Sudah mateng siap diangkat dan siap diolah selamat mencoba",
+      "Tip : Untuk hasil bakso yang Halus daging nya jangan ada urat"
+    ],
+    "alat_masak": [
+      "blender",
+      "panci"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R046",
+    "nama": "Tofu & Beef Bowl - Gyudon Super Healthy",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 25550,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 545,
+    "protein": 33,
+    "protein_utama": "sapi",
+    "bahan": [
+      {
+        "nama": "daging sapi",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Masukkan irisan bawang bombai ke fried pan, nyalakan api dan tumis sekitar 3 menit",
+      "Masukkan daging ditengah2 fried pan",
+      "Masukkan tahu di pinggir fried pan. Kemudian masukkan seluruh bumbu masak ke tengah2 daging",
+      "Tutup fried pan dan panaskan dengan api sedang selama 5 menit",
+      "Buka fried pan, aduk daging hingga merata, sambil terus memanaskan dengan api kecil-sedang selama 5 menit. Angkat dan sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R047",
+    "nama": "Simple Dry Gyudon - Sapi iris kering",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 25550,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 545,
+    "protein": 33,
+    "protein_utama": "sapi",
+    "bahan": [
+      {
+        "nama": "daging sapi",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Potong irisan sapi menjadi 2-3 cm",
+      "Iris tipis jahe",
+      "Panaskan minyak wijen, kemudian tumis jahe hingga harum dengan api sedang",
+      "Masukkan daging sapi iris, tumis hingga permukaan berubah kecoklatan",
+      "Masukkan gula, air dan kecap shoyu. Aduk merata dengan api sedang selama 10-15 menit hingga kuah mengering.",
+      "Sajikan utk topingan nasi atau lauk."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R048",
+    "nama": "Kikil sapi bumbu urap",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 28910,
+    "pref": 3,
+    "alergen": [],
+    "menit": 25,
+    "kcal": 581,
+    "protein": 34,
+    "protein_utama": "sapi",
+    "bahan": [
+      {
+        "nama": "daging sapi",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Tumis bumbu halus hingga harum,masukan salam dan sereh,tumis hingga bumbu matang",
+      "Masukan kikil sapi,beri gula dan garam,tuangi air dan biarkan mendidih dan air sedikit menyusut,tes rasanya",
+      "Terakhir masukan kelapa yg sdh di sangrai,aduk rata hingga kuah saat dan sedikit kering,angkat dan sajikan"
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R049",
+    "nama": "Udang Bakar",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 21935,
+    "pref": 3,
+    "alergen": [
+      "udang"
+    ],
+    "menit": 25,
+    "kcal": 526,
+    "protein": 31,
+    "protein_utama": "udang",
+    "bahan": [
+      {
+        "nama": "udang",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Belah punggung udang, bersihkan tali hitamnya, cuci bersih",
+      "Kucuri perasan air jeruk nipis, aduk rata. Diamkan 10 menit. Cuci bersih",
+      "Beri 1 sdt garam. Remas2. Diamkan selama 15 menit. Tiriskan jika mengeluarkan air.",
+      "Lumuri udang dengan tepung tapioka tipis2. Goreng sebentar saja dalam minyak panas, hanya sampai berubah warna. Angkat. Tiriskan",
+      "Haluskan bawang merah dan bawang putih. Tumis di atas wajan sampai matang dan harum. Tambahkan kecap, saos sambal, garam, lada, dan kaldu bubuk. Aduk2 rata dengan api kecil. Koreksi rasa. Matikan api. Sisihkan",
+      "Lumuri udang dengan bumbu tumisan tadi hingga rata. Tusuk2 dengan lidi/tusukan sate. Diamkan minimal 15 menit."
+    ],
+    "alat_masak": [
+      "oven_bakaran",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R050",
+    "nama": "Udang Asam Pedas",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 22010,
+    "pref": 3,
+    "alergen": [
+      "udang"
+    ],
+    "menit": 25,
+    "kcal": 526,
+    "protein": 31,
+    "protein_utama": "udang",
+    "bahan": [
+      {
+        "nama": "udang",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Kupas udang, sisakan ekor dan belah punggung nya. Bersihkan dgn jeruk nipis dan garam. Bilas bersih dan tiriskan.",
+      "Panaskan minyak, tumis bumbu halus smp harum dan matang. Masuk udang adan aduk2 smp berubah warna.",
+      "Masukkan air, cabe iris, tomat dan belimbing sayur. Bumbui.",
+      "Setelah udang matang dan kuah mengental, masukkan asam jawa. Aduk2 bentaran dan siap disajikan..."
+    ],
+    "alat_masak": [
+      "panci",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1625943553852-781c6dd46faa?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R051",
+    "nama": "Sambal Goreng Udang Lokio",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 21350,
+    "pref": 3,
+    "alergen": [
+      "udang"
+    ],
+    "menit": 25,
+    "kcal": 514,
+    "protein": 31,
+    "protein_utama": "udang",
+    "bahan": [
+      {
+        "nama": "udang",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 25,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Panaskan minyak dalam wajan, tumis bawang merah, tomat dan bumbu tumbuk hingga harum",
+      "Masukkan udang, masak hingga berubah warna.. tambahkan lokio, masak hingga layu..",
+      "Tambahkan garam dan gula pasir, aduk rata.. lakukan tes rasa"
+    ],
+    "alat_masak": [
+      "ulekan",
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "R052",
+    "nama": "Peyek udang",
+    "slot_cocok": [
+      "makan_siang",
+      "makan_malam"
+    ],
+    "cost": 24535,
+    "pref": 3,
+    "alergen": [
+      "telur",
+      "udang"
+    ],
+    "menit": 30,
+    "kcal": 514,
+    "protein": 31,
+    "protein_utama": "udang",
+    "bahan": [
+      {
+        "nama": "udang",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "santan instan",
+        "qty": 65,
+        "unit": "ml"
+      },
+      {
+        "nama": "tepung bumbu",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Aduk bahan halus dengan semua bahan lain kecuali udang (adonan saya buat agak encer biar bisa tipis garing)",
+      "Panaskan minyak dg api kecil",
+      "Setelah api benar benar panas ambil adonan dg sendok sayur beru udang diatasnya",
+      "Masukan adonan ke minyak panas, goreng hingga garing"
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1625943553852-781c6dd46faa?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kaggle: Indonesian_Food_Recipes"
+  },
+  {
+    "recipe_id": "S001",
+    "nama": "Oatmeal Pisang Hangat",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 7600,
+    "pref": 3,
+    "alergen": [],
+    "menit": 10,
+    "kcal": 380,
+    "protein": 14,
+    "protein_utama": "nabati",
+    "bahan": [
+      {
+        "nama": "oatmeal",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "nama": "pisang",
+        "qty": 2,
+        "unit": "buah"
+      }
+    ],
+    "langkah": [
+      "Didihkan 400 ml air di panci atau rice cooker.",
+      "Masukkan oatmeal dan aduk 4 menit hingga lembut.",
+      "Sajikan hangat dengan potongan pisang segar."
+    ],
+    "alat_masak": [
+      "panci",
+      "rice_cooker"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1517673132405-a56a62b18caf?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S002",
+    "nama": "Bubur Ayam Kampung Praktis",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 10160,
+    "pref": 3,
+    "alergen": [],
+    "menit": 20,
+    "kcal": 420,
+    "protein": 24,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "ayam potong",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rebus beras dengan air dan sedikit garam hingga menjadi bubur lembut.",
+      "Rebus ayam dengan bawang putih hingga matang lalu suwir.",
+      "Sajikan bubur dengan ayam suwir, kecap manis, dan bawang goreng."
+    ],
+    "alat_masak": [
+      "panci",
+      "rice_cooker"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S003",
+    "nama": "Roti Bakar Telur Orak-Arik",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 12600,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 12,
+    "kcal": 410,
+    "protein": 20,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "roti tawar",
+        "qty": 4,
+        "unit": "lembar"
+      },
+      {
+        "nama": "telur ayam",
+        "qty": 2,
+        "unit": "butir"
+      },
+      {
+        "nama": "tomat",
+        "qty": 50,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Panggang roti tawar di teflon hingga kecokelatan.",
+      "Orak-arik telur dengan sedikit garam dan lada.",
+      "Sajikan roti panggang dengan telur orak-arik dan irisan tomat."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S004",
+    "nama": "Orak-Arik Tahu Bayam",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 11760,
+    "pref": 3,
+    "alergen": [],
+    "menit": 15,
+    "kcal": 370,
+    "protein": 21,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "bayam",
+        "qty": 1,
+        "unit": "ikat"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Hancurkan tahu kasar, cuci bersih bayam.",
+      "Tumis bawang putih hingga harum, masukkan tahu dan bumbui.",
+      "Tambahkan bayam, masak 2 menit hingga layu, sajikan dengan nasi hangat."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S005",
+    "nama": "Bihun Goreng Sayur Tahu",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 13800,
+    "pref": 3,
+    "alergen": [],
+    "menit": 18,
+    "kcal": 430,
+    "protein": 19,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "bihun",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "tahu",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "sawi hijau",
+        "qty": 1,
+        "unit": "ikat"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rendam bihun dalam air panas 5 menit, tiriskan.",
+      "Tumis bumbu, masukkan tahu potong dadu dan sawi hijau.",
+      "Masukkan bihun dan kecap manis, aduk rata hingga matang."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S006",
+    "nama": "Nasi Uduk Tempe Orek Pagi",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 10927,
+    "pref": 3,
+    "alergen": [],
+    "menit": 20,
+    "kcal": 460,
+    "protein": 22,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "santan instan",
+        "qty": 30,
+        "unit": "ml"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Masak beras dengan sedikit santan dan garam di rice cooker.",
+      "Potong dadu tempe, tumis dengan bawang dan kecap manis.",
+      "Sajikan nasi gurih hangat bersama orek tempe."
+    ],
+    "alat_masak": [
+      "wajan",
+      "rice_cooker"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S007",
+    "nama": "Telur Dadar Bayam Wortel",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 13280,
+    "pref": 3,
+    "alergen": [
+      "telur"
+    ],
+    "menit": 12,
+    "kcal": 395,
+    "protein": 21,
+    "protein_utama": "telur",
+    "bahan": [
+      {
+        "nama": "telur ayam",
+        "qty": 3,
+        "unit": "butir"
+      },
+      {
+        "nama": "bayam",
+        "qty": 1,
+        "unit": "ikat"
+      },
+      {
+        "nama": "wortel",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Kocok telur bersama irisan bayam, parutan wortel, dan garam.",
+      "Dadar di wajan anti lengket hingga kedua sisi matang kecokelatan.",
+      "Potong dan sajikan hangat untuk sarapan bergizi."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1482049016688-2d3e1b311543?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S008",
+    "nama": "Tumis Tauge Tahu Putih",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 12260,
+    "pref": 3,
+    "alergen": [],
+    "menit": 12,
+    "kcal": 360,
+    "protein": 20,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tauge",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Potong dadu tahu lalu goreng setengah matang.",
+      "Tumis bawang putih, masukkan tahu dan tauge segar.",
+      "Bumbui garam lada, masak 2 menit agar tauge tetap renyah."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S009",
+    "nama": "Sup Ayam Wortel Hangat",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 13760,
+    "pref": 3,
+    "alergen": [],
+    "menit": 22,
+    "kcal": 400,
+    "protein": 26,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "ayam potong",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "wortel",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "kentang",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rebus potongan ayam hingga keluar kaldu harum.",
+      "Masukkan wortel, kentang, dan bawang putih geprek.",
+      "Masak hingga empuk, bumbui garam merica, sajikan hangat."
+    ],
+    "alat_masak": [
+      "panci"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S010",
+    "nama": "Tempe Penyet Sambal Tomat",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 10840,
+    "pref": 3,
+    "alergen": [],
+    "menit": 15,
+    "kcal": 420,
+    "protein": 22,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tomat",
+        "qty": 80,
+        "unit": "g"
+      },
+      {
+        "nama": "cabai merah",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Goreng tempe berbumbu garam ketumbar hingga keemasan.",
+      "Tumis tomat, bawang, dan cabai lalu ulek bersama garam.",
+      "Penyet tempe di atas sambal, santap dengan nasi hangat."
+    ],
+    "alat_masak": [
+      "wajan",
+      "ulekan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1540420773420-3366772f4999?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S011",
+    "nama": "Nasi Goreng Kampung Ayam",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 14550,
+    "pref": 3,
+    "alergen": [],
+    "menit": 18,
+    "kcal": 465,
+    "protein": 25,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "beras",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "ayam potong",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "sawi hijau",
+        "qty": 1,
+        "unit": "ikat"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 20,
+        "unit": "ml"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Tumis bawang merah dan bawang putih hingga harum.",
+      "Masukkan potongan ayam dadu dan sawi, aduk hingga matang.",
+      "Masukkan nasi dan kecap manis, masak dengan api besar 3 menit."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S012",
+    "nama": "Roti Panggang Pisang Oat",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 11400,
+    "pref": 3,
+    "alergen": [],
+    "menit": 10,
+    "kcal": 390,
+    "protein": 15,
+    "protein_utama": "nabati",
+    "bahan": [
+      {
+        "nama": "roti tawar",
+        "qty": 4,
+        "unit": "lembar"
+      },
+      {
+        "nama": "pisang",
+        "qty": 2,
+        "unit": "buah"
+      },
+      {
+        "nama": "oatmeal",
+        "qty": 50,
+        "unit": "g"
+      }
+    ],
+    "langkah": [
+      "Lumatkan pisang matang, campur sedikit oatmeal.",
+      "Oleskan di atas roti tawar lalu panggang di teflon hingga harum.",
+      "Potong segitiga dan sajikan hangat."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1525351484163-7529414344d8?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S013",
+    "nama": "Tumis Buncis Tempe Sarapan",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 13100,
+    "pref": 3,
+    "alergen": [],
+    "menit": 15,
+    "kcal": 410,
+    "protein": 22,
+    "protein_utama": "tempe",
+    "bahan": [
+      {
+        "nama": "tempe",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "buncis",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang merah",
+        "qty": 20,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Iris serong buncis dan potong korek tempe.",
+      "Tumis bawang merah, masukkan tempe dan buncis.",
+      "Tambahkan sedikit air dan kecap, masak hingga matang."
+    ],
+    "alat_masak": [
+      "wajan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S014",
+    "nama": "Sup Tahu Sawi Bening",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 14200,
+    "pref": 3,
+    "alergen": [],
+    "menit": 15,
+    "kcal": 355,
+    "protein": 20,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "tahu",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "sawi hijau",
+        "qty": 1,
+        "unit": "ikat"
+      },
+      {
+        "nama": "wortel",
+        "qty": 100,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Didihkan 500 ml air bersama bawang putih geprek.",
+      "Masukkan wortel dan potongan tahu putih, masak 7 menit.",
+      "Tambahkan sawi hijau dan garam lada, angkat hangat."
+    ],
+    "alat_masak": [
+      "panci"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1546069901-d5bfd2cbfb1f?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S015",
+    "nama": "Nasi Tim Ayam Jamur Simpel",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 10610,
+    "pref": 3,
+    "alergen": [],
+    "menit": 22,
+    "kcal": 430,
+    "protein": 26,
+    "protein_utama": "ayam",
+    "bahan": [
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "ayam potong",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "kecap manis",
+        "qty": 15,
+        "unit": "ml"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Tumis ayam cincang dengan bawang putih dan kecap manis.",
+      "Tata ayam di mangkuk, tutup dengan nasi lunak, lalu kukus 15 menit.",
+      "Balik ke piring saji dan nikmati selagi hangat."
+    ],
+    "alat_masak": [
+      "panci",
+      "kukusan",
+      "rice_cooker"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  },
+  {
+    "recipe_id": "S016",
+    "nama": "Perkedel Kentang Tahu Pagi",
+    "slot_cocok": [
+      "sarapan"
+    ],
+    "cost": 12060,
+    "pref": 3,
+    "alergen": [],
+    "menit": 20,
+    "kcal": 415,
+    "protein": 19,
+    "protein_utama": "tahu",
+    "bahan": [
+      {
+        "nama": "kentang",
+        "qty": 200,
+        "unit": "g"
+      },
+      {
+        "nama": "tahu",
+        "qty": 150,
+        "unit": "g"
+      },
+      {
+        "nama": "bawang putih",
+        "qty": 15,
+        "unit": "g"
+      },
+      {
+        "nama": "beras",
+        "qty": 120,
+        "unit": "g"
+      },
+      {
+        "nama": "minyak & bumbu",
+        "qty": 1,
+        "unit": "paket"
+      }
+    ],
+    "langkah": [
+      "Rebus atau kukus kentang lalu haluskan bersama tahu dan bawang putih.",
+      "Bentuk bulat pipih dan bumbui garam merica.",
+      "Goreng di wajan hingga kuning keemasan."
+    ],
+    "alat_masak": [
+      "wajan",
+      "ulekan"
+    ],
+    "gambar": "https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=600&q=80",
+    "sumber_resep": "Kurasi Sarapan SIMENU (TKPI)"
+  }
+]

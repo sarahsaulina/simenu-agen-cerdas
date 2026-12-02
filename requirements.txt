@@ -1,4 +1,10 @@
 numpy
-scipy
 pandas
+scipy
 scikit-learn
+fastapi
+uvicorn[standard]
+pydantic
+pytest
+python-dotenv
+pymysql
