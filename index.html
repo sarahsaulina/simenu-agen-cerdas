@@ -1,0 +1,2605 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SIMENU – Jadwal Makan & Belanja Pintar</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🥗</text></svg>">
+  <style>
+    /* ==================== TEMA HIJAU MUDA, PUTIH & PINK PASTEL ==================== */
+    :root, [data-theme="light"] {
+      --bg: #f6fcf9;
+      --card: #ffffff;
+      --soft: #f3faf6;
+      --hover: #eaf8f0;
+      --nav: rgba(255, 255, 255, 0.96);
+      --text: #163022;
+      --sub: #4b6858;
+      --muted: #789385;
+      --line: #d9eee2;
+      --green: #16a34a;
+      --green-dark: #15803d;
+      --green-soft: #e6faee;
+      --green-line: #86efac;
+      --pink: #ec4899;
+      --pink-dark: #db2777;
+      --pink-soft: #fdf2f8;
+      --pink-line: #fbcfe8;
+      --danger: #dc2626;
+      --danger-soft: #fef2f2;
+      --hero: linear-gradient(135deg, #22c55e 0%, #34d399 58%, #f472b6 100%);
+      --grad-soft: linear-gradient(135deg, #ecfdf5 0%, #ffffff 55%, #fdf2f8 100%);
+      --sh: 0 4px 16px rgba(22, 163, 74, 0.07);
+      --sh-lg: 0 20px 50px rgba(22, 48, 34, 0.16);
+    }
+
+    [data-theme="dark"] {
+      --bg: #0c1512;
+      --card: #13201b;
+      --soft: #1a2a23;
+      --hover: #21352d;
+      --nav: rgba(19, 32, 27, 0.96);
+      --text: #f0fdf4;
+      --sub: #bbf7d0;
+      --muted: #86a897;
+      --line: #253d33;
+      --green: #34d399;
+      --green-dark: #6ee7b7;
+      --green-soft: rgba(52, 211, 153, 0.15);
+      --green-line: rgba(110, 231, 183, 0.35);
+      --pink: #f472b6;
+      --pink-dark: #f9a8d4;
+      --pink-soft: rgba(244, 114, 182, 0.15);
+      --pink-line: rgba(244, 114, 182, 0.38);
+      --danger: #f87171;
+      --danger-soft: rgba(248, 113, 113, 0.16);
+      --hero: linear-gradient(135deg, #059669 0%, #10b981 58%, #db2777 100%);
+      --grad-soft: linear-gradient(135deg, #13251d 0%, #13201b 55%, #271723 100%);
+      --sh: 0 4px 16px rgba(0, 0, 0, 0.32);
+      --sh-lg: 0 24px 60px rgba(0, 0, 0, 0.65);
+    }
+
+    * { box-sizing: border-box; }
+    html, body {
+      margin: 0; padding: 0; min-height: 100vh;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg); color: var(--text);
+      transition: background 0.2s, color 0.2s;
+    }
+
+    /* ==================== SHELL RESPONSIF (LAPTOP & HP) ==================== */
+    .shell { display: flex; min-height: 100vh; }
+
+    .sidebar {
+      width: 244px; flex-shrink: 0; background: var(--card); border-right: 1px solid var(--line);
+      padding: 18px 13px; display: flex; flex-direction: column;
+      position: sticky; top: 0; height: 100vh; z-index: 30;
+    }
+    .brand { display: flex; align-items: center; gap: 10px; padding: 2px 6px 14px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+    .logo { width: 40px; height: 40px; border-radius: 13px; background: var(--hero); display: flex; align-items: center; justify-content: center; font-size: 20px; }
+    .b-title { font-size: 18px; font-weight: 800; letter-spacing: -0.4px; }
+    .b-sub { font-size: 11px; color: var(--muted); font-weight: 600; }
+
+    .nav { display: flex; flex-direction: column; gap: 4px; flex: 1; }
+    .nav-btn {
+      display: flex; align-items: center; gap: 10px; padding: 9.5px 12px; border-radius: 13px;
+      border: 1px solid transparent; background: transparent; color: var(--sub);
+      font-size: 13px; font-weight: 600; cursor: pointer; text-align: left; transition: 0.16s;
+    }
+    .nav-btn:hover { background: var(--hover); color: var(--text); }
+    .nav-btn.active { background: var(--green-soft); color: var(--green); border-color: var(--green-line); font-weight: 800; }
+    .nav-btn .ico { font-size: 17px; width: 22px; text-align: center; }
+    .badge { margin-left: auto; background: var(--pink); color: #fff; font-size: 10.5px; font-weight: 800; padding: 2px 7px; border-radius: 99px; }
+
+    .side-foot { padding-top: 10px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 7px; }
+    .ai-pill { font-size: 11px; font-weight: 700; padding: 7px 9px; border-radius: 11px; background: var(--grad-soft); border: 1px solid var(--green-line); color: var(--green); text-align: center; }
+    .theme-btn { display: flex; align-items: center; justify-content: space-between; width: 100%; padding: 8px 11px; border-radius: 11px; background: var(--soft); border: 1px solid var(--line); color: var(--text); font-size: 12px; font-weight: 700; cursor: pointer; }
+
+    .mob-top { display: none; position: sticky; top: 0; z-index: 40; background: var(--nav); backdrop-filter: blur(12px); border-bottom: 1px solid var(--line); padding: 10px 14px; align-items: center; justify-content: space-between; }
+    .mob-nav { display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50; background: var(--nav); backdrop-filter: blur(14px); border-top: 1px solid var(--line); height: 66px; grid-template-columns: repeat(5, 1fr); padding: 4px; }
+    .m-btn { border: none; background: transparent; color: var(--muted); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; font-size: 10px; font-weight: 600; cursor: pointer; border-radius: 11px; position: relative; }
+    .m-btn.active { color: var(--green); font-weight: 800; background: var(--green-soft); }
+    .m-btn span:first-child { font-size: 19px; line-height: 1; }
+    .m-dot { position: absolute; top: 4px; right: 18%; background: var(--pink); color: #fff; font-size: 9px; font-weight: 800; min-width: 15px; height: 15px; border-radius: 99px; display: flex; align-items: center; justify-content: center; padding: 0 3px; }
+
+    .content { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+    .page { flex: 1; padding: 24px 28px 56px; max-width: 1280px; margin: 0 auto; width: 100%; }
+
+    @media (max-width: 900px) {
+      .sidebar { display: none; }
+      .mob-top { display: flex; }
+      .mob-nav { display: grid; }
+      .page { padding: 16px 14px 92px; }
+    }
+
+    /* ==================== KOMPONEN RINGKAS & BERSIH ==================== */
+    .tab { display: none; animation: fadeUp 0.2s ease; }
+    .tab.active { display: block; }
+    @keyframes fadeUp { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+    .head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; margin-bottom: 16px; padding-right: 54px; }
+    @media (max-width: 900px) { .head { padding-right: 0; } }
+    h1 { font-size: 23px; font-weight: 800; margin: 0; letter-spacing: -0.3px; }
+    h2 { font-size: 16.5px; font-weight: 800; margin: 18px 0 10px; }
+    .sub-txt { font-size: 13px; color: var(--sub); margin: 3px 0 0; }
+
+    .card { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 16px; box-shadow: var(--sh); }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 7px; padding: 10px 16px; border-radius: 13px; font-size: 13px; font-weight: 700; border: none; cursor: pointer; transition: 0.16s; }
+    .btn:disabled { opacity: 0.6; cursor: wait; }
+    .btn-green { background: var(--green); color: #fff; }
+    .btn-green:hover { background: var(--green-dark); transform: translateY(-1px); }
+    .btn-pink { background: var(--pink); color: #fff; }
+    .btn-pink:hover { background: var(--pink-dark); transform: translateY(-1px); }
+    .btn-danger { background: var(--danger-soft); color: var(--danger); border: 1px solid #fecaca; }
+    .btn-danger:hover { background: var(--danger); color: #fff; }
+    .btn-line { background: var(--card); color: var(--text); border: 1px solid var(--line); }
+    .btn-line:hover { border-color: var(--green); background: var(--hover); }
+    .btn-sm { padding: 6px 11px; font-size: 12px; border-radius: 10px; }
+    .ico-btn { width: 30px; height: 30px; border-radius: 9px; border: 1px solid var(--line); background: var(--card); cursor: pointer; display: inline-flex; align-items: center; justify-content: center; font-size: 13px; transition: 0.15s; }
+    .ico-btn:hover { border-color: var(--green); background: var(--hover); }
+    .ico-btn.del:hover { border-color: var(--danger); background: var(--danger-soft); }
+
+    .input, select, textarea { width: 100%; padding: 10px 13px; border-radius: 12px; border: 1px solid var(--line); background: var(--soft); color: var(--text); font-size: 13px; outline: none; font-family: inherit; }
+    .input:focus, select:focus, textarea:focus { border-color: var(--green); }
+    input[type="range"] { width: 100%; accent-color: var(--green); cursor: pointer; }
+
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip { padding: 7px 13px; border-radius: 99px; border: 1px solid var(--line); background: var(--soft); color: var(--sub); font-size: 12px; font-weight: 600; cursor: pointer; user-select: none; transition: 0.14s; }
+    .chip.active { background: var(--green); color: #fff; border-color: var(--green); }
+    .chip.pink.active { background: var(--pink); color: #fff; border-color: var(--pink); }
+
+    .stepper { display: flex; align-items: center; justify-content: space-between; background: var(--soft); border: 1px solid var(--line); border-radius: 12px; padding: 4px 8px; }
+    .stepper button { width: 30px; height: 30px; border-radius: 8px; border: 1px solid var(--line); background: var(--card); color: var(--text); font-weight: 800; cursor: pointer; }
+
+    /* ==================== HERO & KALENDER 3 SLOT/HARI ==================== */
+    .hero { background: var(--hero); color: #fff; border-radius: 22px; padding: 18px 20px; margin-bottom: 16px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 14px; }
+    .hero-stats { display: flex; gap: 10px; flex-wrap: wrap; }
+    .stat-pill { background: rgba(255,255,255,0.2); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.3); border-radius: 14px; padding: 10px 14px; min-width: 115px; }
+    .stat-pill small { display: block; font-size: 10.5px; opacity: 0.9; font-weight: 700; }
+    .stat-pill b { font-size: 17px; }
+
+    .day-pills { display: none; gap: 6px; overflow-x: auto; padding-bottom: 8px; margin-bottom: 10px; }
+    .day-pill { padding: 8px 14px; border-radius: 99px; border: 1px solid var(--line); background: var(--card); color: var(--sub); font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+    .day-pill.active { background: var(--green); color: #fff; border-color: var(--green); }
+
+    .cal-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(305px, 1fr)); gap: 14px; }
+    .day-card { background: var(--card); border: 1.5px solid var(--line); border-radius: 20px; overflow: hidden; box-shadow: var(--sh); }
+    .day-head { padding: 11px 14px; background: var(--grad-soft); border-bottom: 1px solid var(--line); display: flex; justify-content: space-between; align-items: center; }
+    .day-head b { font-size: 15px; }
+    .day-head span { font-size: 12px; font-weight: 700; color: var(--green); }
+
+    .slots { padding: 10px; display: flex; flex-direction: column; gap: 8px; }
+    .slot {
+      border: 1px solid var(--line); border-radius: 14px; padding: 9px 10px; background: var(--soft);
+      cursor: pointer; transition: 0.15s; display: flex; align-items: center; gap: 10px;
+    }
+    .slot:hover { border-color: var(--green); background: var(--card); transform: translateY(-1px); }
+    .slot.sarapan { border-left: 4px solid #22c55e; }
+    .slot.makan_siang { border-left: 4px solid #10b981; }
+    .slot.makan_malam { border-left: 4px solid #ec4899; }
+    .slot img { width: 46px; height: 46px; border-radius: 11px; object-fit: cover; flex-shrink: 0; }
+    .slot-mid { flex: 1; min-width: 0; }
+    .slot-lbl { font-size: 10px; font-weight: 800; text-transform: uppercase; letter-spacing: 0.3px; }
+    .slot.sarapan .slot-lbl { color: var(--green); }
+    .slot.makan_siang .slot-lbl { color: #059669; }
+    .slot.makan_malam .slot-lbl { color: var(--pink); }
+    .slot-name { font-size: 13.5px; font-weight: 800; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; margin: 1px 0; }
+    .slot-sub { font-size: 11.5px; color: var(--muted); }
+    .swap-btn { border: 1px solid var(--pink-line); background: var(--pink-soft); color: var(--pink); font-size: 11px; font-weight: 700; padding: 5px 9px; border-radius: 9px; cursor: pointer; flex-shrink: 0; }
+    .swap-btn:hover { background: var(--pink); color: #fff; }
+
+    @media (max-width: 720px) {
+      .day-pills { display: flex; }
+      .cal-grid { grid-template-columns: 1fr; }
+      .day-card.mob-hide { display: none; }
+    }
+
+    /* ==================== PROFIL SAYA ==================== */
+    .prof-banner {
+      background: var(--grad-soft); border: 1.5px solid var(--green-line); border-radius: 22px;
+      padding: 20px; margin-bottom: 16px; display: flex; align-items: center; gap: 16px; flex-wrap: wrap;
+    }
+    .avatar {
+      width: 64px; height: 64px; border-radius: 20px; background: var(--hero); color: #fff;
+      font-size: 26px; font-weight: 900; display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; box-shadow: 0 8px 20px rgba(236, 72, 153, 0.25);
+    }
+    .prof-kpis { display: flex; gap: 10px; flex-wrap: wrap; margin-left: auto; }
+    .prof-kpi { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 10px 14px; text-align: center; min-width: 92px; }
+    .prof-kpi b { display: block; font-size: 17px; color: var(--pink); }
+    .prof-kpi small { font-size: 11px; color: var(--muted); font-weight: 700; }
+    .form-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+    .fld-lbl { display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: var(--sub); margin-bottom: 5px; }
+
+    /* ==================== LIVE SCANNER LASER & VIEWFINDER ==================== */
+    .scanner-stage {
+      position: relative; width: 100%; height: 220px; border-radius: 18px; overflow: hidden;
+      background: #0f1f18; border: 2px solid var(--pink-line); margin-bottom: 12px;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .scanner-stage video, .scanner-stage img { width: 100%; height: 100%; object-fit: cover; display: block; }
+    .scanner-placeholder { text-align: center; color: #d1fae5; padding: 16px; font-size: 13px; }
+    .vf-corner { position: absolute; width: 26px; height: 26px; border: 3px solid #34d399; z-index: 4; pointer-events: none; }
+    .vf-tl { top: 14px; left: 14px; border-right: none; border-bottom: none; border-radius: 6px 0 0 0; }
+    .vf-tr { top: 14px; right: 14px; border-left: none; border-bottom: none; border-radius: 0 6px 0 0; }
+    .vf-bl { bottom: 14px; left: 14px; border-right: none; border-top: none; border-radius: 0 0 0 6px; }
+    .vf-br { bottom: 14px; right: 14px; border-left: none; border-top: none; border-radius: 0 0 6px 0; }
+    .scan-laser {
+      display: none; position: absolute; left: 10px; right: 10px; height: 3px; z-index: 5;
+      background: linear-gradient(90deg, transparent, #34d399, #f472b6, #34d399, transparent);
+      box-shadow: 0 0 14px #f472b6, 0 0 22px #34d399;
+      animation: scanMove 1.4s ease-in-out infinite;
+    }
+    .scanner-stage.scanning .scan-laser { display: block; }
+    @keyframes scanMove { 0% { top: 16px; } 50% { top: calc(100% - 18px); } 100% { top: 16px; } }
+    .scan-hud {
+      display: none; position: absolute; bottom: 12px; left: 50%; transform: translateX(-50%); z-index: 6;
+      background: rgba(15, 31, 24, 0.85); color: #fff; font-size: 12px; font-weight: 700;
+      padding: 6px 14px; border-radius: 99px; border: 1px solid #34d399; white-space: nowrap;
+    }
+    .scanner-stage.scanning .scan-hud { display: block; }
+
+    /* ==================== BELANJA & CHAT ==================== */
+    .shop-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; }
+    .shop-row { display: flex; align-items: center; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid var(--line); cursor: pointer; }
+    .shop-row:last-child { border-bottom: none; }
+    .shop-row.done .s-name { text-decoration: line-through; color: var(--muted); }
+    .chk { width: 20px; height: 20px; border-radius: 6px; border: 2px solid var(--green-line); display: inline-flex; align-items: center; justify-content: center; margin-right: 10px; font-size: 12px; flex-shrink: 0; }
+    .shop-row.done .chk { background: var(--green); border-color: var(--green); color: #fff; }
+
+    .chat-box { background: var(--card); border: 1px solid var(--line); border-radius: 22px; display: flex; flex-direction: column; height: 560px; max-height: 70vh; overflow: hidden; box-shadow: var(--sh); }
+    .chat-msgs { flex: 1; overflow-y: auto; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .bub { max-width: 84%; padding: 12px 14px; border-radius: 16px; font-size: 13.5px; line-height: 1.5; }
+    .bub.bot { background: var(--soft); border: 1px solid var(--line); align-self: flex-start; border-bottom-left-radius: 4px; }
+    .bub.user { background: var(--green); color: #fff; align-self: flex-end; border-bottom-right-radius: 4px; }
+    .bub.warn { background: var(--danger-soft); border: 1px solid #fecaca; color: var(--danger); align-self: flex-start; }
+    .chat-foot { padding: 12px; border-top: 1px solid var(--line); background: var(--card); }
+
+    /* ==================== TOMBOL "?" MELAYANG POJOK KANAN ATAS ==================== */
+    .help-fab {
+      position: fixed; top: 18px; right: 22px; z-index: 70;
+      width: 44px; height: 44px; border-radius: 99px; border: 2px solid #fff;
+      background: var(--hero); color: #fff; font-size: 20px; font-weight: 900;
+      cursor: pointer; box-shadow: 0 6px 18px rgba(236, 72, 153, 0.32);
+      display: flex; align-items: center; justify-content: center; transition: 0.18s;
+    }
+    .help-fab:hover { transform: scale(1.08); }
+    @media (max-width: 900px) { .help-fab { display: none; } }
+
+    .help-pop {
+      display: none; position: fixed; top: 70px; right: 22px; z-index: 75;
+      width: 240px; background: var(--card); border: 1.5px solid var(--pink-line);
+      border-radius: 18px; padding: 14px; box-shadow: var(--sh-lg);
+    }
+    .help-pop.open { display: block; animation: fadeUp 0.16s ease; }
+
+    /* ==================== TUR SPOTLIGHT & MODALS ==================== */
+    .tour-ov { display: none; position: fixed; inset: 0; z-index: 200; background: rgba(15, 31, 24, 0.62); backdrop-filter: blur(2px); }
+    .tour-ov.open { display: block; }
+    .tour-hi { position: relative !important; z-index: 210 !important; box-shadow: 0 0 0 4px #f472b6, 0 0 0 10px rgba(34, 197, 94, 0.45) !important; border-radius: 16px !important; }
+    .tour-box { display: none; position: fixed; z-index: 9999 !important; left: 50%; bottom: 24px; transform: translateX(-50%); width: calc(100% - 28px); max-width: 430px; background: var(--card); border: 2.5px solid var(--pink); border-radius: 22px; padding: 18px 20px; box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45); }
+    .tour-box.open { display: block; animation: fadeUp 0.18s ease; }
+    body.in-tour .page { padding-bottom: 220px; }
+
+    .modal-bg { display: none; position: fixed; inset: 0; z-index: 120; background: rgba(15, 31, 24, 0.55); backdrop-filter: blur(4px); align-items: center; justify-content: center; padding: 14px; }
+    .modal-bg.open { display: flex; }
+    .modal { background: var(--card); border: 1px solid var(--line); border-radius: 24px; width: 100%; max-width: 540px; max-height: 90vh; overflow-y: auto; box-shadow: var(--sh-lg); position: relative; }
+    .m-close { position: absolute; top: 12px; right: 12px; z-index: 10; width: 34px; height: 34px; border-radius: 99px; border: none; background: rgba(15, 31, 24, 0.72); color: #fff; font-size: 15px; cursor: pointer; }
+
+    .step-li { display: flex; gap: 10px; padding: 7px 0; border-bottom: 1px solid var(--line); font-size: 13px; line-height: 1.5; }
+    .step-li:last-child { border-bottom: none; }
+    .step-n { width: 22px; height: 22px; border-radius: 99px; background: var(--green-soft); color: var(--green); font-weight: 800; font-size: 11px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+    .guide-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 12px; }
+    .g-card { background: var(--card); border: 1px solid var(--line); border-radius: 18px; padding: 16px; }
+    .g-ico { width: 42px; height: 42px; border-radius: 12px; background: var(--grad-soft); border: 1px solid var(--pink-line); display: flex; align-items: center; justify-content: center; font-size: 21px; margin-bottom: 8px; }
+
+    .toast { position: fixed; bottom: 82px; left: 50%; transform: translateX(-50%); z-index: 260; background: var(--text); color: var(--bg); padding: 10px 18px; border-radius: 99px; font-size: 13px; font-weight: 700; box-shadow: var(--sh); display: none; white-space: nowrap; }
+    .toast.show { display: block; }
+
+    /* ==================== LAYAR MASUK 3 SESI (LOGIN / DAFTAR / TANPA DAFTAR) ==================== */
+    .auth-screen {
+      min-height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center;
+      padding: 20px 14px;
+      background: radial-gradient(circle at top left, var(--green-soft) 0%, var(--bg) 45%, var(--pink-soft) 100%);
+      position: relative;
+    }
+    .auth-card {
+      width: 100%; max-width: 440px; background: var(--card); border: 1.5px solid var(--line);
+      border-radius: 26px; padding: 26px 24px 22px; box-shadow: var(--sh-lg);
+      animation: fadeUp 0.25s ease;
+    }
+    .auth-head { text-align: center; margin-bottom: 18px; }
+    .auth-logo {
+      width: 58px; height: 58px; border-radius: 18px; background: var(--hero);
+      display: flex; align-items: center; justify-content: center; font-size: 30px;
+      margin: 0 auto 10px; box-shadow: 0 10px 24px rgba(34, 197, 94, 0.25);
+    }
+    .auth-tabs {
+      display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px;
+      background: var(--soft); border: 1px solid var(--line); border-radius: 15px;
+      padding: 5px; margin-bottom: 18px;
+    }
+    .auth-tab {
+      border: none; background: transparent; color: var(--sub); font-size: 12px; font-weight: 700;
+      padding: 9px 6px; border-radius: 11px; cursor: pointer; transition: 0.16s;
+      display: flex; align-items: center; justify-content: center; gap: 4px;
+    }
+    .auth-tab.active { background: var(--card); color: var(--green); box-shadow: var(--sh); }
+    .auth-tab.pink-tab.active { color: var(--pink); }
+    .auth-pane { display: none; }
+    .auth-pane.active { display: block; animation: fadeUp 0.18s ease; }
+    .auth-err {
+      display: none; background: var(--danger-soft); border: 1px solid #fecaca; color: var(--danger);
+      border-radius: 12px; padding: 10px 12px; font-size: 12.5px; font-weight: 600; margin-bottom: 12px;
+    }
+    .auth-err.show { display: block; }
+    .pw-wrap { position: relative; }
+    .pw-eye {
+      position: absolute; right: 10px; top: 50%; transform: translateY(-50%);
+      border: none; background: transparent; cursor: pointer; font-size: 15px; color: var(--muted);
+    }
+    .auth-div {
+      display: flex; align-items: center; gap: 10px; margin: 16px 0 12px;
+      font-size: 11.5px; color: var(--muted); font-weight: 600;
+    }
+    .auth-div::before, .auth-div::after { content: ""; flex: 1; height: 1px; background: var(--line); }
+    .guest-box {
+      background: var(--grad-soft); border: 1.5px dashed var(--pink-line);
+      border-radius: 18px; padding: 16px; text-align: center; margin-bottom: 14px;
+    }
+    .user-chip {
+      display: flex; align-items: center; justify-content: space-between; gap: 8px;
+      padding: 8px 10px; border-radius: 12px; background: var(--soft); border: 1px solid var(--line);
+      font-size: 12px;
+    }
+    .tag-guest {
+      display: inline-block; font-size: 10.5px; font-weight: 800; padding: 2px 8px;
+      border-radius: 99px; background: var(--pink-soft); color: var(--pink); border: 1px solid var(--pink-line);
+    }
+    .tag-member {
+      display: inline-block; font-size: 10.5px; font-weight: 800; padding: 2px 8px;
+      border-radius: 99px; background: var(--green-soft); color: var(--green); border: 1px solid var(--green-line);
+    }
+    body.in-auth .mob-nav, body.in-auth .help-fab, body.in-auth .help-pop { display: none !important; }
+
+    /* ==================== MODAL PREVIEW & DESAIN JADWAL PDF ==================== */
+    .pdf-modal-box {
+      max-width: 860px; width: 100%; padding: 20px; background: var(--card);
+    }
+    .pdf-toolbar {
+      display: flex; align-items: center; justify-content: space-between; gap: 10px;
+      flex-wrap: wrap; padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px solid var(--line);
+      padding-right: 38px;
+    }
+    .pdf-preview-wrap {
+      background: #e9f3ee; border: 1px solid var(--line); border-radius: 16px;
+      padding: 14px; max-height: 66vh; overflow: auto;
+    }
+    [data-theme="dark"] .pdf-preview-wrap { background: #09110e; }
+
+    /* Desain Lembar PDF (Selalu Cerah Hijau Muda - Putih - Pink agar cantik dicetak) */
+    .pdf-sheet {
+      width: 760px; margin: 0 auto; background: #ffffff; color: #163022;
+      border-radius: 16px; padding: 22px 24px;
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      box-shadow: 0 8px 26px rgba(22, 48, 34, 0.12);
+    }
+    .pdf-banner {
+      background: linear-gradient(135deg, #22c55e 0%, #34d399 58%, #f472b6 100%);
+      color: #ffffff; border-radius: 16px; padding: 16px 18px; margin-bottom: 14px;
+    }
+    .pdf-banner-top {
+      display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 12px;
+    }
+    .pdf-brand { font-size: 20px; font-weight: 800; letter-spacing: -0.3px; margin: 0; }
+    .pdf-meta { font-size: 11.5px; opacity: 0.95; margin-top: 2px; }
+    .pdf-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
+    .pdf-kpi {
+      background: rgba(255, 255, 255, 0.22); border: 1px solid rgba(255, 255, 255, 0.35);
+      border-radius: 11px; padding: 8px 10px;
+    }
+    .pdf-kpi small { display: block; font-size: 9.5px; text-transform: uppercase; font-weight: 700; opacity: 0.92; }
+    .pdf-kpi b { font-size: 13.5px; font-weight: 800; }
+
+    .pdf-note {
+      background: linear-gradient(135deg, #ecfdf5 0%, #ffffff 55%, #fdf2f8 100%);
+      border: 1px solid #bbf7d0; border-radius: 12px; padding: 10px 13px;
+      font-size: 11px; line-height: 1.5; color: #274736; margin-bottom: 14px;
+    }
+    .pdf-tbl {
+      width: 100%; border-collapse: separate; border-spacing: 0;
+      border: 1px solid #cfe9da; border-radius: 14px; overflow: hidden; font-size: 11px;
+    }
+    .pdf-tbl th {
+      padding: 9px 8px; text-align: left; font-size: 10.5px; font-weight: 800;
+      border-bottom: 1.5px solid #cfe9da;
+    }
+    .pdf-tbl th.th-hari { background: #f3faf6; color: #163022; width: 13%; }
+    .pdf-tbl th.th-sarapan { background: #e6faee; color: #15803d; width: 25%; }
+    .pdf-tbl th.th-siang { background: #dcfce7; color: #047857; width: 25%; }
+    .pdf-tbl th.th-malam { background: #fdf2f8; color: #db2777; width: 25%; }
+    .pdf-tbl th.th-tot { background: #f3faf6; color: #163022; width: 12%; text-align: right; }
+
+    .pdf-tbl td {
+      padding: 8px; vertical-align: top; border-bottom: 1px solid #e5f3eb; border-right: 1px solid #edf7f1;
+    }
+    .pdf-tbl td:last-child { border-right: none; }
+    .pdf-tbl tr:last-child td { border-bottom: none; }
+    .pdf-tbl tr:nth-child(even) td { background: #fafdfb; }
+    .pdf-tbl tr { page-break-inside: avoid; break-inside: avoid; }
+
+    .pdf-day-nm { font-weight: 800; font-size: 11.5px; color: #163022; }
+    .pdf-day-idx { font-size: 9.5px; color: #6b8577; font-weight: 700; margin-top: 2px; }
+    .pdf-dish { font-weight: 800; font-size: 11px; color: #132a1e; line-height: 1.3; margin-bottom: 3px; }
+    .pdf-sub { font-size: 9.5px; color: #527060; line-height: 1.35; }
+    .pdf-price-g { font-weight: 800; color: #16a34a; font-size: 10px; margin-top: 2px; }
+    .pdf-price-p { font-weight: 800; color: #db2777; font-size: 10px; margin-top: 2px; }
+
+    .pdf-shop-sec { margin-top: 18px; page-break-before: always; break-before: page; }
+    .pdf-shop-head {
+      background: linear-gradient(135deg, #ecfdf5 0%, #fdf2f8 100%);
+      border: 1.5px solid #fbcfe8; border-radius: 14px; padding: 12px 15px;
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+    }
+    .pdf-shop-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+    .pdf-shop-card {
+      border: 1px solid #d9eee2; border-radius: 12px; padding: 10px 12px; background: #ffffff;
+      page-break-inside: avoid; break-inside: avoid;
+    }
+    .pdf-shop-cat {
+      font-size: 10.5px; font-weight: 800; color: #15803d; text-transform: uppercase;
+      border-bottom: 1px solid #e5f3eb; padding-bottom: 5px; margin-bottom: 6px;
+      display: flex; justify-content: space-between;
+    }
+    .pdf-shop-it {
+      display: flex; justify-content: space-between; align-items: center; gap: 6px;
+      font-size: 10.5px; padding: 3.5px 0; border-bottom: 1px dashed #edf7f1;
+    }
+    .pdf-shop-it:last-child { border-bottom: none; }
+    .pdf-foot {
+      margin-top: 14px; padding-top: 8px; border-top: 1px solid #e5f3eb;
+      display: flex; justify-content: space-between; font-size: 9.5px; color: #6b8577;
+    }
+
+    /* Bagian Detail Resep di dalam PDF */
+    .pdf-rec-sec { margin-top: 18px; page-break-before: always; break-before: page; }
+    .pdf-rec-head {
+      background: linear-gradient(135deg, #e6faee 0%, #ffffff 55%, #fdf2f8 100%);
+      border: 1.5px solid #86efac; border-radius: 14px; padding: 12px 15px;
+      display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px;
+    }
+    .pdf-rec-day-hdr {
+      background: #f3faf6; border-left: 4px solid #16a34a; color: #163022;
+      font-size: 11.5px; font-weight: 800; padding: 6px 10px; border-radius: 8px;
+      margin: 12px 0 8px; display: flex; justify-content: space-between; align-items: center;
+      page-break-after: avoid; break-after: avoid;
+    }
+    .pdf-rec-card {
+      border: 1px solid #d9eee2; border-radius: 12px; padding: 10px 12px;
+      background: #ffffff; margin-bottom: 9px;
+      page-break-inside: avoid; break-inside: avoid;
+    }
+    .pdf-rec-card.sarapan { border-left: 4px solid #22c55e; }
+    .pdf-rec-card.makan_siang { border-left: 4px solid #10b981; }
+    .pdf-rec-card.makan_malam { border-left: 4px solid #ec4899; }
+    .pdf-rec-top {
+      display: flex; justify-content: space-between; align-items: center; gap: 8px;
+      margin-bottom: 4px;
+    }
+    .pdf-rec-title-wrap { display: flex; align-items: center; gap: 7px; flex-wrap: wrap; }
+    .pdf-slot-tag {
+      font-size: 9px; font-weight: 800; text-transform: uppercase; padding: 2px 7px;
+      border-radius: 99px; letter-spacing: 0.3px;
+    }
+    .pdf-slot-tag.sarapan { background: #e6faee; color: #15803d; }
+    .pdf-slot-tag.makan_siang { background: #dcfce7; color: #047857; }
+    .pdf-slot-tag.makan_malam { background: #fdf2f8; color: #db2777; }
+    .pdf-rec-name { font-size: 12px; font-weight: 800; color: #132a1e; }
+    .pdf-rec-meta {
+      font-size: 9.5px; color: #527060; padding-bottom: 6px; margin-bottom: 7px;
+      border-bottom: 1px dashed #e2f1e8;
+    }
+    .pdf-rec-cols { display: grid; grid-template-columns: 37% 61%; gap: 2%; align-items: start; }
+    .pdf-col-ttl { font-size: 9.5px; font-weight: 800; color: #15803d; text-transform: uppercase; margin-bottom: 4px; }
+    .pdf-ing-row {
+      display: flex; justify-content: space-between; gap: 6px; font-size: 9.8px;
+      padding: 2px 0; border-bottom: 1px dotted #edf7f1; color: #1f3b2c;
+    }
+    .pdf-ing-row:last-child { border-bottom: none; }
+    .pdf-step-row { font-size: 9.8px; color: #1f3b2c; line-height: 1.42; margin-bottom: 3px; }
+    .pdf-step-row b { color: #db2777; }
+
+
+    .day-no {
+      display: inline-block; font-size: 10.5px; font-weight: 800; padding: 2px 8px;
+      border-radius: 99px; background: var(--pink-soft); color: var(--pink);
+      border: 1px solid var(--pink-line); margin-right: 6px; vertical-align: middle;
+    }
+    .hero-badges { display: flex; flex-wrap: wrap; gap: 6px; align-items: center; margin-bottom: 6px; }
+    .hero-tag {
+      display: inline-flex; align-items: center; gap: 4px; font-size: 11px; font-weight: 800;
+      padding: 3px 10px; border-radius: 99px; background: rgba(255, 255, 255, 0.22);
+      border: 1px solid rgba(255, 255, 255, 0.35); color: #fff;
+    }
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js" defer></script>
+</head>
+<body class="in-auth">
+
+
+<!-- ==================== LAYAR MASUK 3 SESI (MASUK / DAFTAR / TANPA DAFTAR) ==================== -->
+<div id="auth-screen" class="auth-screen">
+  <button class="btn btn-line btn-sm" style="position:fixed;top:16px;right:18px;" onclick="toggleTheme()" id="th-auth">🌙 Gelap</button>
+
+  <div class="auth-card">
+    <div class="auth-head">
+      <div class="auth-logo">🥗</div>
+      <h1 style="font-size:24px;margin:0;">Selamat Datang di SIMENU</h1>
+      <p class="sub-txt" style="margin-top:4px;">Jadwal makan 3 slot harian & belanja hemat bareng AI.</p>
+    </div>
+
+    <!-- 3 Tab Sesi -->
+    <div class="auth-tabs">
+      <button class="auth-tab active" id="atab-login" onclick="pilihSesiAuth('login')">🔑 Masuk</button>
+      <button class="auth-tab pink-tab" id="atab-register" onclick="pilihSesiAuth('register')">✨ Daftar</button>
+      <button class="auth-tab" id="atab-guest" onclick="pilihSesiAuth('guest')">🚀 Tanpa Daftar</button>
+    </div>
+
+    <div id="auth-err" class="auth-err"></div>
+
+    <!-- SESI 1: LOGIN / MASUK -->
+    <div id="apane-login" class="auth-pane active">
+      <div style="display:flex;flex-direction:column;gap:11px;">
+        <div>
+          <div class="fld-lbl"><span>Email atau Nama Pengguna</span></div>
+          <input type="text" id="lg-ident" class="input" placeholder="contoh: sarah@email.com" onkeydown="if(event.key==='Enter') submitLogin()">
+        </div>
+        <div>
+          <div class="fld-lbl"><span>Kata Sandi</span></div>
+          <div class="pw-wrap">
+            <input type="password" id="lg-pw" class="input" placeholder="Masukkan kata sandi" style="padding-right:38px;" onkeydown="if(event.key==='Enter') submitLogin()">
+            <button type="button" class="pw-eye" onclick="togglePw('lg-pw', this)">👁️</button>
+          </div>
+        </div>
+        <button class="btn btn-green" style="width:100%;margin-top:4px;" id="btn-login" onclick="submitLogin()">🔑 Masuk Sekarang</button>
+      </div>
+      <div class="auth-div">atau coba dulu tanpa akun</div>
+      <button class="btn btn-line" style="width:100%;" onclick="masukTanpaDaftar()">🚀 Langsung Masuk Tanpa Daftar</button>
+    </div>
+
+    <!-- SESI 2: REGISTRASI / DAFTAR AKUN -->
+    <div id="apane-register" class="auth-pane">
+      <div id="upgrade-note" style="display:none;background:var(--pink-soft);border:1px solid var(--pink-line);color:var(--pink);padding:9px 11px;border-radius:12px;font-size:12px;font-weight:700;margin-bottom:11px;">
+        💗 Data profil, resep & pantry Mode Tamu kamu akan otomatis tersimpan ke akun baru ini!
+      </div>
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div>
+          <div class="fld-lbl"><span>Nama Lengkap / Keluarga</span></div>
+          <input type="text" id="rg-nama" class="input" placeholder="Contoh: Sarah / Keluarga Budi">
+        </div>
+        <div>
+          <div class="fld-lbl"><span>Email</span></div>
+          <input type="email" id="rg-email" class="input" placeholder="contoh: sarah@email.com">
+        </div>
+        <div>
+          <div class="fld-lbl"><span>Kata Sandi (min. 6 karakter)</span></div>
+          <div class="pw-wrap">
+            <input type="password" id="rg-pw" class="input" placeholder="Buat kata sandi" style="padding-right:38px;">
+            <button type="button" class="pw-eye" onclick="togglePw('rg-pw', this)">👁️</button>
+          </div>
+        </div>
+        <div>
+          <div class="fld-lbl"><span>Konfirmasi Kata Sandi</span></div>
+          <input type="password" id="rg-pw2" class="input" placeholder="Ulangi kata sandi" onkeydown="if(event.key==='Enter') submitRegister()">
+        </div>
+        <button class="btn btn-pink" style="width:100%;margin-top:4px;" id="btn-reg" onclick="submitRegister()">✨ Daftar & Mulai</button>
+      </div>
+      <div style="text-align:center;margin-top:12px;">
+        <button type="button" id="btn-batal-upgrade" style="display:none;background:none;border:none;color:var(--sub);font-size:12.5px;font-weight:700;cursor:pointer;" onclick="batalUpgrade()">‹ Kembali ke Aplikasi</button>
+      </div>
+    </div>
+
+    <!-- SESI 3: LANGSUNG MASUK TANPA DAFTAR (MODE TAMU) -->
+    <div id="apane-guest" class="auth-pane">
+      <div class="guest-box">
+        <div style="font-size:36px;margin-bottom:6px;">🚀</div>
+        <b style="font-size:15px;display:block;margin-bottom:4px;">Langsung Pakai Tanpa Daftar</b>
+        <p class="sub-txt" style="font-size:12.5px;">Cocok kalau mau langsung coba jadwal makan 3 slot, scan alat dapur, foto resep AI, dan daftar belanja tanpa ribet membuat akun.</p>
+      </div>
+      <div style="margin-bottom:12px;">
+        <div class="fld-lbl"><span>Nama Panggilan (opsional)</span></div>
+        <input type="text" id="gs-nama" class="input" placeholder="Boleh kosong (default: Tamu SIMENU)" onkeydown="if(event.key==='Enter') masukTanpaDaftar()">
+      </div>
+      <button class="btn btn-green" style="width:100%;background:var(--hero);" id="btn-guest" onclick="masukTanpaDaftar()">🚀 Langsung Masuk Sekarang</button>
+      <p class="sub-txt" style="text-align:center;font-size:11.5px;margin-top:10px;">Nanti kamu tetap bisa daftar akun permanen kapan saja lewat menu <b>Profil Saya</b>.</p>
+    </div>
+  </div>
+</div>
+
+<div class="shell" id="app-shell" style="display:none;">
+  <!-- SIDEBAR LAPTOP (6 MENU PAS TANPA SCROLL) -->
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="logo">🥗</div>
+      <div>
+        <div class="b-title">SIMENU</div>
+        <div class="b-sub">Jadwal Makan Pintar</div>
+      </div>
+    </div>
+
+    <nav class="nav">
+      <button class="nav-btn active" id="sn-jadwal" onclick="bukaTab('jadwal')"><span class="ico">📅</span>Jadwal Makan</button>
+      <button class="nav-btn" id="sn-belanja" onclick="bukaTab('belanja')"><span class="ico">🛒</span>Daftar Belanja<span class="badge" id="sb-cnt">0</span></button>
+      <button class="nav-btn" id="sn-resep" onclick="bukaTab('resep')"><span class="ico">🍲</span>Koleksi Resep</button>
+      <button class="nav-btn" id="sn-chat" onclick="bukaTab('chat')"><span class="ico">💬</span>Tanya SIMENU</button>
+      <button class="nav-btn" id="sn-profil" onclick="bukaTab('profil')"><span class="ico">👤</span>Profil Saya</button>
+      <button class="nav-btn" id="sn-panduan" onclick="bukaTab('panduan')"><span class="ico">💡</span>Panduan</button>
+    </nav>
+
+    <div class="side-foot">
+      <div class="user-chip">
+        <div style="min-width:0;">
+          <div id="sb-user-name" style="font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">Keluarga SIMENU</div>
+          <span id="sb-user-badge" class="tag-guest">Mode Tamu</span>
+        </div>
+        <button class="ico-btn del" title="Keluar / Ganti Akun" onclick="logoutAkun()">🚪</button>
+      </div>
+      <div class="ai-pill" id="ai-status-pill">⏳ Menghubungkan AI...</div>
+      <button class="theme-btn" onclick="toggleTheme()">
+        <span id="th-lbl">🌙 Mode Gelap</span><span id="th-val">OFF</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- AREA UTAMA -->
+  <div class="content">
+    <!-- HEADER HP -->
+    <header class="mob-top">
+      <div style="display:flex;align-items:center;gap:8px;">
+        <div class="logo" style="width:32px;height:32px;font-size:16px;border-radius:10px;">🥗</div>
+        <b style="font-size:16px;">SIMENU</b>
+      </div>
+      <div style="display:flex;gap:6px;">
+        <button class="btn btn-pink btn-sm" onclick="bukaTab('panduan')">❓ Panduan</button>
+        <button class="btn btn-line btn-sm" onclick="toggleTheme()" id="th-mob">🌙</button>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- ==================== TAB 1: JADWAL MAKAN 3 SLOT/HARI ==================== -->
+      <section id="tab-jadwal" class="tab active">
+        <div class="head">
+          <div>
+            <h1>Jadwal Makan Mingguan</h1>
+            <p class="sub-txt">Sarapan, Makan Siang, dan Makan Malam tersusun otomatis sesuai budget & alat dapurmu.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;" id="tour-btns">
+            <button class="btn btn-pink" onclick="bukaWizard()">📷 Scan Alat & Atur Jadwal</button>
+            <button class="btn btn-green" id="btn-acak" onclick="acakJadwal()">✨ Acak Jadwal</button>
+            <button class="btn btn-line" id="btn-pdf" onclick="bukaPreviewPDF()">📄 Unduh PDF</button>
+          </div>
+        </div>
+
+        <div id="hasil-jadwal"></div>
+      </section>
+
+      <!-- ==================== TAB 2: DAFTAR BELANJA & STOK DAPUR ==================== -->
+      <section id="tab-belanja" class="tab">
+        <div class="head">
+          <div>
+            <h1>Daftar Belanja</h1>
+            <p class="sub-txt">Bahan dari seluruh jadwal otomatis digabung. Tap bahan yang sudah ada di rumah agar tercoret.</p>
+          </div>
+          <button class="btn btn-green" onclick="salinBelanja()">📋 Salin ke WhatsApp</button>
+        </div>
+
+        <div class="card" style="margin-bottom:14px;background:var(--grad-soft);border-color:var(--green-line);">
+          <b style="font-size:13.5px;">🏠 Stok & Sisa Bahan di Dapur (Tap atau ketik untuk kurangi belanja)</b>
+          <div class="chips" id="pantry-chips" style="margin-top:9px;">
+            <div class="chip" data-p="beras" onclick="togglePantry('beras', 4000, this)">🍚 Beras</div>
+            <div class="chip" data-p="minyak & bumbu" onclick="togglePantry('minyak & bumbu', 30, this)">🧂 Minyak & Bumbu</div>
+            <div class="chip" data-p="bawang merah" onclick="togglePantry('bawang merah', 500, this)">🧅 Bawang Merah</div>
+            <div class="chip" data-p="bawang putih" onclick="togglePantry('bawang putih', 500, this)">🧄 Bawang Putih</div>
+            <div class="chip" data-p="kecap manis" onclick="togglePantry('kecap manis', 500, this)">🍾 Kecap Manis</div>
+          </div>
+          <div style="display:flex;gap:7px;flex-wrap:wrap;margin-top:11px;padding-top:10px;border-top:1px dashed var(--green-line);">
+            <input type="text" id="pantry-custom-name" list="pantry-datalist" class="input" style="flex:2;min-width:160px;" placeholder="Sisa bahan di kulkas (misal: ayam potong, telur ayam, tempe)...">
+            <datalist id="pantry-datalist"></datalist>
+            <input type="number" id="pantry-custom-qty" class="input" style="width:110px;" min="1" value="200" placeholder="Jumlah">
+            <button class="btn btn-pink btn-sm" onclick="tambahPantryBebas()">+ Tambah Stok</button>
+          </div>
+          <div id="pantry-custom-tags" class="chips" style="margin-top:8px;"></div>
+        </div>
+
+        <div class="card" style="margin-bottom:14px;">
+          <div style="display:flex;justify-content:space-between;font-size:13px;font-weight:800;margin-bottom:7px;">
+            <span id="shop-prog">0 dari 0 bahan dibeli</span>
+            <span id="shop-tot" style="color:var(--green);">Rp0</span>
+          </div>
+          <div style="height:8px;background:var(--soft);border-radius:99px;overflow:hidden;border:1px solid var(--line);">
+            <div id="shop-bar" style="height:100%;width:0%;background:var(--hero);transition:0.3s;"></div>
+          </div>
+        </div>
+
+        <div id="list-belanja"></div>
+      </section>
+
+      <!-- ==================== TAB 3: KOLEKSI RESEP (SCAN, EDIT, HAPUS, FAVORIT) ==================== -->
+      <section id="tab-resep" class="tab">
+        <div class="head">
+          <div>
+            <h1>Koleksi Resep</h1>
+            <p class="sub-txt">Scan foto makanan jadi resep otomatis, atau edit & hapus resep buatanmu sendiri.</p>
+          </div>
+          <button class="btn btn-pink" onclick="bukaScanResep()">📸 Scan Foto Makanan → Jadi Resep</button>
+        </div>
+
+        <div class="card" style="margin-bottom:14px;">
+          <div style="display:flex;gap:8px;margin-bottom:10px;">
+            <input type="text" id="exp-q" class="input" placeholder="Cari resep atau bahan (misal: ayam kecap, bubur, tahu)..." oninput="filterExplore()">
+            <button class="btn btn-green" onclick="cariExplore()">Cari</button>
+          </div>
+          <div class="chips" id="exp-cats">
+            <div class="chip active" onclick="pilihCat('semua', this)">🍽️ Semua</div>
+            <div class="chip pink" onclick="pilihCat('pribadi', this)">💗 Resep Kamu</div>
+            <div class="chip" onclick="pilihCat('favorit', this)">⭐ Favorit</div>
+            <div class="chip" onclick="pilihCat('sarapan', this)">🌅 Sarapan</div>
+            <div class="chip" onclick="pilihCat('ayam', this)">🍗 Ayam</div>
+            <div class="chip" onclick="pilihCat('tempe', this)">🥘 Tempe</div>
+            <div class="chip" onclick="pilihCat('tahu', this)">🍲 Tahu</div>
+            <div class="chip" onclick="pilihCat('ikan', this)">🐟 Ikan</div>
+            <div class="chip" onclick="pilihCat('telur', this)">🍳 Telur</div>
+            <div class="chip" onclick="pilihCat('sapi', this)">🥩 Sapi</div>
+          </div>
+        </div>
+
+        <div id="exp-grid" class="cal-grid"></div>
+      </section>
+
+      <!-- ==================== TAB 4: TANYA SIMENU ==================== -->
+      <section id="tab-chat" class="tab">
+        <div class="head">
+          <div>
+            <h1>Tanya SIMENU</h1>
+            <p class="sub-txt">Ngobrol langsung untuk ganti jadwal, ubah budget, atau tanya ide masakan hemat.</p>
+          </div>
+        </div>
+
+        <div class="chat-box">
+          <div id="chat-log" class="chat-msgs">
+            <div class="bub bot">
+              Hai! Aku <b>SIMENU</b> 🥗💗 Mau ubah jadwal makan, atur budget, atau tanya pengganti bahan masakan? Ketik aja di bawah!
+            </div>
+          </div>
+
+          <div class="chat-foot">
+            <div class="chips" style="margin-bottom:8px;">
+              <div class="chip" onclick="kirimChatTeks('Pengganti ayam yang murah dan enak apa ya?')">💬 Pengganti ayam hemat</div>
+              <div class="chip" onclick="kirimChatTeks('Buat jadwal 5 hari budget 260 ribu tanpa telur')">📅 5 hari budget 260rb</div>
+              <div class="chip" onclick="kirimChatTeks('Menu cepat di bawah 25 menit')">⚡ Masak cepat ≤ 25 mnt</div>
+            </div>
+            <div style="display:flex;gap:8px;">
+              <input type="text" id="chat-inp" class="input" placeholder="Ketik pesanmu ke SIMENU..." onkeydown="if(event.key==='Enter') kirimChat()">
+              <button class="btn btn-green" onclick="kirimChat()">Kirim ➔</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== TAB 5: PROFIL SAYA (BARU!) ==================== -->
+      <section id="tab-profil" class="tab">
+        <div class="head">
+          <div>
+            <h1>Profil Saya</h1>
+            <p class="sub-txt">Atur data rumah tangga, preferensi makan, serta kelola resep pribadi & favoritmu.</p>
+          </div>
+        </div>
+
+        <!-- Kartu Profil Atas -->
+        <div class="prof-banner">
+          <div class="avatar" id="p-avatar">S</div>
+          <div style="flex:1;min-width:200px;">
+            <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+              <h2 style="margin:0;font-size:20px;" id="p-name-title">Keluarga SIMENU</h2>
+              <span id="p-role-badge" class="tag-guest">Mode Tamu</span>
+            </div>
+            <div class="sub-txt" id="p-email-line" style="font-size:12px;"></div>
+            <div class="sub-txt" id="p-subtitle">2 orang • Budget Rp350.000 / 7 hari • Pasar & Minimarket</div>
+            <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;">
+              <button class="btn btn-pink btn-sm" id="btn-upgrade-guest" style="display:none;" onclick="bukaUpgradeAkun()">✨ Daftar Akun Permanen</button>
+              <button class="btn btn-danger btn-sm" onclick="logoutAkun()">🚪 Keluar / Ganti Akun</button>
+            </div>
+          </div>
+          <div class="prof-kpis">
+            <div class="prof-kpi"><b id="p-cnt-user">0</b><small>Resep Kamu</small></div>
+            <div class="prof-kpi"><b id="p-cnt-fav">0</b><small>Favorit</small></div>
+            <div class="prof-kpi"><b id="p-cnt-tools">3</b><small>Alat Dapur</small></div>
+          </div>
+        </div>
+
+        <!-- Form Pengaturan Profil -->
+        <div class="card" style="margin-bottom:16px;">
+          <b style="font-size:15px;display:block;margin-bottom:14px;">⚙️ Pengaturan Profil & Preferensi Rumah Tangga</b>
+          <div class="form-grid">
+            <div>
+              <div class="fld-lbl"><span>Nama Pengguna / Keluarga</span></div>
+              <input type="text" id="pf-nama" class="input" placeholder="Contoh: Sarah / Keluarga Budi">
+            </div>
+            <div>
+              <div class="fld-lbl"><span>Budget Mingguan</span><b id="pf-bud-lbl" style="color:var(--green);">Rp350.000</b></div>
+              <input type="range" id="pf-bud" min="150000" max="1200000" step="10000" value="350000" oninput="document.getElementById('pf-bud-lbl').innerText=rp(this.value);">
+            </div>
+            <div>
+              <div class="fld-lbl"><span>Jumlah Porsi</span></div>
+              <div class="stepper">
+                <button onclick="ubahPorsiProfil(-1)">−</button>
+                <b id="pf-porsi-lbl">2 orang</b>
+                <button onclick="ubahPorsiProfil(1)">+</button>
+              </div>
+            </div>
+            <div>
+              <div class="fld-lbl"><span>Durasi Jadwal</span></div>
+              <select id="pf-hari">
+                <option value="3">3 Hari (9 Slot Makan)</option>
+                <option value="5">5 Hari (15 Slot Makan)</option>
+                <option value="7" selected>7 Hari (21 Slot Makan)</option>
+              </select>
+            </div>
+            <div>
+              <div class="fld-lbl"><span>Batas Waktu Masak</span></div>
+              <select id="pf-tmax">
+                <option value="25">Cepat (≤ 25 menit)</option>
+                <option value="40" selected>Normal (≤ 40 menit)</option>
+                <option value="60">Santai (≤ 60 menit)</option>
+              </select>
+            </div>
+            <div>
+              <div class="fld-lbl"><span>Tempat Belanja Utama</span></div>
+              <select id="pf-toko">
+                <option value="Pasar & Minimarket">Pasar & Minimarket</option>
+                <option value="Alfamart / Indomaret">Alfamart / Indomaret</option>
+                <option value="Super Indo / Supermarket">Super Indo / Supermarket</option>
+              </select>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;">
+            <div class="fld-lbl"><span>Alergi / Pantangan</span></div>
+            <div class="chips" id="pf-alergi">
+              <div class="chip pink" data-a="udang" onclick="this.classList.toggle('active')">🚫 Udang</div>
+              <div class="chip pink" data-a="telur" onclick="this.classList.toggle('active')">🚫 Telur</div>
+              <div class="chip pink" data-a="ikan" onclick="this.classList.toggle('active')">🚫 Ikan</div>
+              <div class="chip pink" data-a="kacang" onclick="this.classList.toggle('active')">🚫 Kacang</div>
+            </div>
+          </div>
+
+          <div style="margin-top:14px;">
+            <div class="fld-lbl"><span>Alat Masak di Rumah</span></div>
+            <div class="chips" id="pf-tools">
+              <div class="chip" data-t="wajan" onclick="this.classList.toggle('active')">🍳 Wajan</div>
+              <div class="chip" data-t="panci" onclick="this.classList.toggle('active')">🍲 Panci</div>
+              <div class="chip" data-t="ulekan" onclick="this.classList.toggle('active')">🪨 Ulekan</div>
+              <div class="chip" data-t="rice_cooker" onclick="this.classList.toggle('active')">🍚 Rice Cooker</div>
+              <div class="chip" data-t="blender" onclick="this.classList.toggle('active')">🥤 Blender</div>
+              <div class="chip" data-t="oven_bakaran" onclick="this.classList.toggle('active')">🔥 Oven</div>
+              <div class="chip" data-t="kukusan" onclick="this.classList.toggle('active')">🥟 Kukusan</div>
+            </div>
+          </div>
+
+          <div style="margin-top:16px;display:flex;gap:8px;flex-wrap:wrap;">
+            <button class="btn btn-green" onclick="simpanProfil()">💾 Simpan Profil & Perbarui Jadwal</button>
+          </div>
+        </div>
+
+        <!-- Koleksi Resep Pribadi di Profil -->
+        <div style="display:flex;justify-content:space-between;align-items:center;">
+          <h2>💗 Resep Buatanmu</h2>
+          <button class="btn btn-pink btn-sm" onclick="bukaScanResep()">+ Tambah Resep</button>
+        </div>
+        <div id="prof-user-recipes" class="cal-grid"></div>
+
+        <!-- Koleksi Resep Favorit di Profil -->
+        <h2>⭐ Resep Favoritmu</h2>
+        <div id="prof-fav-recipes" class="cal-grid"></div>
+      </section>
+
+      <!-- ==================== TAB 6: PANDUAN RINGKAS ==================== -->
+      <section id="tab-panduan" class="tab">
+        <div class="head">
+          <div>
+            <h1>Panduan Singkat</h1>
+            <p class="sub-txt">Cara mudah memakai semua fitur SIMENU dalam 1 menit.</p>
+          </div>
+          <button class="btn btn-pink" onclick="mulaiTur()">✨ Mulai Tur Interaktif</button>
+        </div>
+
+        <div class="guide-grid">
+          <div class="g-card">
+            <div class="g-ico">📷</div>
+            <b>1. Scan Alat Dapur</b>
+            <p class="sub-txt">Klik tombol pink di halaman Jadwal, arahkan kamera ke alat masakmu (atau pilih foto), lalu AI memindai otomatis.</p>
+          </div>
+          <div class="g-card">
+            <div class="g-ico">✨</div>
+            <b>2. Acak & Tukar Jadwal</b>
+            <p class="sub-txt">Klik <b>✨ Acak Jadwal</b> untuk dapat variasi menu baru yang tetap sesuai budget, atau klik <b>🔄 Tukar</b> untuk ganti 1 slot saja.</p>
+          </div>
+          <div class="g-card">
+            <div class="g-ico">✏️</div>
+            <b>3. Scan, Edit & Hapus Resep</b>
+            <p class="sub-txt">Di Koleksi Resep, scan foto makanan jadi resep otomatis. Kamu juga bisa mengedit bahan/langkah atau menghapus resep buatanmu.</p>
+          </div>
+          <div class="g-card">
+            <div class="g-ico">👤</div>
+            <b>4. Atur Profil & Belanja</b>
+            <p class="sub-txt">Simpan nama, budget, alergi, dan alat dapur di tab Profil. Daftar belanja otomatis menyesuaikan dan siap disalin ke WhatsApp.</p>
+          </div>
+        </div>
+
+        <details class="card" style="margin-top:18px;" ontoggle="if(this.open) muatInfoSistem()">
+          <summary style="cursor:pointer;font-weight:800;font-size:13.5px;color:var(--green);">🎓 Ringkasan Database & Riwayat Sistem (Untuk Presentasi)</summary>
+          <div id="sys-info-box" style="margin-top:12px;font-size:12.5px;color:var(--sub);line-height:1.6;">Memuat data sistem...</div>
+        </details>
+      </section>
+    </main>
+  </div>
+</div>
+
+<!-- BOTTOM NAV HP (5 ITEM) -->
+<nav class="mob-nav">
+  <button class="m-btn active" id="mn-jadwal" onclick="bukaTab('jadwal')"><span>📅</span>Jadwal</button>
+  <button class="m-btn" id="mn-belanja" onclick="bukaTab('belanja')"><span>🛒</span>Belanja<span class="m-dot" id="mb-cnt">0</span></button>
+  <button class="m-btn" id="mn-resep" onclick="bukaTab('resep')"><span>🍲</span>Resep</button>
+  <button class="m-btn" id="mn-chat" onclick="bukaTab('chat')"><span>💬</span>Tanya AI</button>
+  <button class="m-btn" id="mn-profil" onclick="bukaTab('profil')"><span>👤</span>Profil</button>
+</nav>
+
+<!-- TOMBOL MELAYANG "?" DI POJOK KANAN ATAS -->
+<button class="help-fab" id="tour-help" title="Bantuan & Tur" onclick="toggleHelp()">?</button>
+<div class="help-pop" id="help-pop">
+  <b style="font-size:13.5px;color:var(--pink);">Butuh bantuan? 💗</b>
+  <div style="display:flex;flex-direction:column;gap:7px;margin-top:10px;">
+    <button class="btn btn-pink btn-sm" onclick="toggleHelp(); mulaiTur();">✨ Mulai Tur Interaktif</button>
+    <button class="btn btn-green btn-sm" onclick="toggleHelp(); bukaTab('panduan');">📖 Buka Halaman Panduan</button>
+  </div>
+</div>
+
+<!-- OVERLAY TUR SPOTLIGHT (DIPISAH DARI TOUR-BOX AGAR TOMBOL SELALU DI PALING ATAS) -->
+<div class="tour-ov" id="tour-ov" onclick="tutupTur()"></div>
+<div class="tour-box" id="tour-box">
+  <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+    <span style="font-size:11.5px;font-weight:800;color:var(--pink);" id="t-tag">Langkah 1 / 5</span>
+    <button style="background:none;border:none;color:var(--muted);font-weight:700;cursor:pointer;font-size:12px;" onclick="tutupTur()">Tutup ✕</button>
+  </div>
+  <h3 id="t-title" style="margin:0 0 6px;font-size:16.5px;"></h3>
+  <p id="t-desc" style="margin:0 0 14px;font-size:13px;color:var(--sub);line-height:1.5;"></p>
+  <div style="display:flex;justify-content:space-between;gap:8px;">
+    <button class="btn btn-line btn-sm" id="t-prev" onclick="geserTur(-1)">‹ Kembali</button>
+    <button class="btn btn-green btn-sm" id="t-next" onclick="geserTur(1)">Lanjut ➔</button>
+  </div>
+</div>
+
+<!-- MODAL DETAIL RESEP -->
+<div id="recipe-modal" class="modal-bg" onclick="if(event.target===this) tutupModal()">
+  <div class="modal"><button class="m-close" onclick="tutupModal()">✕</button><div id="modal-body"></div></div>
+</div>
+
+<!-- MODAL EDIT RESEP (BARU!) -->
+<div id="edit-modal" class="modal-bg" onclick="if(event.target===this) tutupEditResep()">
+  <div class="modal" style="padding:20px;">
+    <button class="m-close" onclick="tutupEditResep()">✕</button>
+    <h2 style="margin:0 0 4px;font-size:19px;" id="ed-heading">✏️ Edit Resep</h2>
+    <p class="sub-txt" id="ed-sub" style="margin-bottom:14px;">Ubah nama, harga, takaran bahan, atau langkah memasak.</p>
+
+    <input type="hidden" id="ed-id">
+    <div style="display:flex;flex-direction:column;gap:11px;">
+      <div>
+        <div class="fld-lbl"><span>Nama Masakan</span></div>
+        <input type="text" id="ed-nama" class="input">
+      </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px;">
+        <div>
+          <div class="fld-lbl"><span>Waktu Makan</span></div>
+          <select id="ed-slot">
+            <option value="sarapan">🌅 Sarapan</option>
+            <option value="utama">☀️ Siang / Malam</option>
+          </select>
+        </div>
+        <div>
+          <div class="fld-lbl"><span>Protein Utama</span></div>
+          <select id="ed-prot">
+            <option value="ayam">Ayam</option><option value="tempe">Tempe</option>
+            <option value="tahu">Tahu</option><option value="ikan">Ikan</option>
+            <option value="telur">Telur</option><option value="sapi">Sapi</option>
+            <option value="udang">Udang</option><option value="nabati">Nabati</option>
+          </select>
+        </div>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:8px;">
+        <div><div class="fld-lbl"><span>Menit</span></div><input type="number" id="ed-menit" class="input"></div>
+        <div><div class="fld-lbl"><span>Kalori</span></div><input type="number" id="ed-kcal" class="input"></div>
+        <div><div class="fld-lbl"><span>Protein(g)</span></div><input type="number" id="ed-pro" class="input"></div>
+        <div><div class="fld-lbl"><span>Biaya(Rp)</span></div><input type="number" id="ed-cost" class="input"></div>
+      </div>
+      <div>
+        <div class="fld-lbl"><span>Bahan-bahan (format tiap baris: nama, jumlah, satuan)</span></div>
+        <textarea id="ed-bahan" rows="4" placeholder="tempe, 200, g&#10;bawang putih, 15, g"></textarea>
+      </div>
+      <div>
+        <div class="fld-lbl"><span>Langkah Memasak (1 baris = 1 langkah)</span></div>
+        <textarea id="ed-langkah" rows="4" placeholder="Iris tempe tipis.&#10;Goreng hingga keemasan."></textarea>
+      </div>
+      <div style="display:flex;gap:8px;justify-content:flex-end;margin-top:4px;">
+        <button class="btn btn-line" onclick="tutupEditResep()">Batal</button>
+        <button class="btn btn-green" onclick="simpanEditResep()">💾 Simpan Perubahan</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 1: SCAN ALAT DAPUR LIVE & ATUR JADWAL -->
+<div id="wiz-modal" class="modal-bg" onclick="if(event.target===this) tutupWizard()">
+  <div class="modal" style="padding:20px;">
+    <button class="m-close" onclick="tutupWizard()">✕</button>
+    <div style="display:flex;align-items:center;gap:10px;margin-bottom:14px;padding-right:38px;">
+      <b id="w-lbl" style="font-size:12px;color:var(--pink);">Langkah 1 / 2</b>
+      <div style="flex:1;height:6px;background:var(--soft);border-radius:99px;overflow:hidden;"><div id="w-bar" style="height:100%;width:50%;background:var(--hero);transition:0.3s;"></div></div>
+    </div>
+
+    <div id="w-1">
+      <h2 style="margin:0 0 4px;font-size:19px;">📷 Scan Alat Masak di Dapurmu</h2>
+      <p class="sub-txt" style="margin-bottom:12px;">Buka kamera untuk langsung memindai alat masak, atau pilih foto dari galeri.</p>
+
+      <div class="scanner-stage" id="tool-stage">
+        <div class="vf-corner vf-tl"></div><div class="vf-corner vf-tr"></div>
+        <div class="vf-corner vf-bl"></div><div class="vf-corner vf-br"></div>
+        <div class="scan-laser"></div>
+        <div class="scan-hud" id="tool-hud">🔍 Memindai alat masak...</div>
+        <video id="tool-video" autoplay playsinline style="display:none;"></video>
+        <img id="tool-img" style="display:none;">
+        <div class="scanner-placeholder" id="tool-ph">
+          <div style="font-size:34px;margin-bottom:6px;">🍳</div>
+          Arahkan kamera ke dapur atau pilih foto alat masakmu
+        </div>
+      </div>
+
+      <input type="file" id="tool-file" accept="image/*" style="display:none;" onchange="handleToolFile(this)">
+      <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:10px;">
+        <button class="btn btn-pink btn-sm" id="btn-cam-tool" onclick="mulaiKamera('tool')">📹 Buka Kamera Scan</button>
+        <button class="btn btn-green btn-sm" id="btn-snap-tool" style="display:none;" onclick="jepretKamera('tool')">⚡ Pindai Sekarang</button>
+        <button class="btn btn-line btn-sm" onclick="document.getElementById('tool-file').click()">🖼️ Pilih Foto Galeri</button>
+      </div>
+      <div id="tool-res-txt" style="font-size:12px;color:var(--green);text-align:center;min-height:18px;margin-bottom:10px;font-weight:600;"></div>
+
+      <div style="font-size:12px;font-weight:700;color:var(--sub);margin-bottom:6px;">Alat yang terpilih (bisa tap manual):</div>
+      <div class="chips" id="w-tools" style="margin-bottom:16px;">
+        <div class="chip active" data-t="wajan" onclick="toggleAlat('wajan', this)">🍳 Wajan</div>
+        <div class="chip active" data-t="panci" onclick="toggleAlat('panci', this)">🍲 Panci</div>
+        <div class="chip active" data-t="ulekan" onclick="toggleAlat('ulekan', this)">🪨 Ulekan</div>
+        <div class="chip" data-t="rice_cooker" onclick="toggleAlat('rice_cooker', this)">🍚 Rice Cooker</div>
+        <div class="chip" data-t="blender" onclick="toggleAlat('blender', this)">🥤 Blender</div>
+        <div class="chip" data-t="oven_bakaran" onclick="toggleAlat('oven_bakaran', this)">🔥 Oven</div>
+        <div class="chip" data-t="kukusan" onclick="toggleAlat('kukusan', this)">🥟 Kukusan</div>
+      </div>
+
+      <div style="display:flex;justify-content:flex-end;">
+        <button class="btn btn-green" onclick="keWiz(2)">Lanjut Atur Budget ➔</button>
+      </div>
+    </div>
+
+    <div id="w-2" style="display:none;">
+      <h2 style="margin:0 0 12px;font-size:19px;">💰 Atur Budget & Pantangan</h2>
+      <div style="display:flex;justify-content:space-between;font-size:12.5px;font-weight:700;margin-bottom:5px;">
+        <span>Budget Mingguan (3 kali makan/hari)</span><b id="w-bud-lbl" style="color:var(--green);">Rp350.000</b>
+      </div>
+      <input type="range" id="w-bud" min="150000" max="1200000" step="10000" value="350000" oninput="state.anggaran=+this.value; document.getElementById('w-bud-lbl').innerText=rp(this.value);" style="margin-bottom:14px;">
+
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px;">
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--sub);margin-bottom:5px;">Porsi Makan</div>
+          <div class="stepper">
+            <button onclick="ubahPorsi(-1)">−</button><b id="w-porsi">2 orang</b><button onclick="ubahPorsi(1)">+</button>
+          </div>
+        </div>
+        <div>
+          <div style="font-size:12px;font-weight:700;color:var(--sub);margin-bottom:5px;">Jumlah Hari</div>
+          <div class="chips" id="w-hari">
+            <div class="chip" data-h="3" onclick="pilihHari(3)">3 Hr</div>
+            <div class="chip" data-h="5" onclick="pilihHari(5)">5 Hr</div>
+            <div class="chip active" data-h="7" onclick="pilihHari(7)">7 Hr</div>
+          </div>
+        </div>
+      </div>
+
+      <div style="font-size:12px;font-weight:700;color:var(--sub);margin-bottom:6px;">Pantangan / Alergi:</div>
+      <div class="chips" style="margin-bottom:16px;">
+        <div class="chip pink active" id="walg-udang" onclick="toggleAlergi('udang')">🚫 Udang</div>
+        <div class="chip pink" id="walg-telur" onclick="toggleAlergi('telur')">🚫 Telur</div>
+        <div class="chip pink" id="walg-ikan" onclick="toggleAlergi('ikan')">🚫 Ikan</div>
+        <div class="chip pink" id="walg-kacang" onclick="toggleAlergi('kacang')">🚫 Kacang</div>
+      </div>
+
+      <div style="display:flex;justify-content:space-between;">
+        <button class="btn btn-line" onclick="keWiz(1)">‹ Kembali</button>
+        <button class="btn btn-pink" onclick="terapkanWizard()">✨ Buat Jadwal Sekarang</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- MODAL 2: SCAN FOTO MAKANAN -> GENERATE RESEP OTOMATIS -->
+<div id="food-modal" class="modal-bg" onclick="if(event.target===this) tutupScanResep()">
+  <div class="modal" style="padding:20px;">
+    <button class="m-close" onclick="tutupScanResep()">✕</button>
+    <h2 style="margin:0 0 4px;font-size:19px;">📸 Foto Makanan → Jadi Resep AI</h2>
+    <p class="sub-txt" style="margin-bottom:12px;">Scan makanan favoritmu pakai kamera atau foto galeri—AI otomatis mengenali bahan, kalori & cara masaknya!</p>
+
+    <div class="scanner-stage" id="food-stage">
+      <div class="vf-corner vf-tl"></div><div class="vf-corner vf-tr"></div>
+      <div class="vf-corner vf-bl"></div><div class="vf-corner vf-br"></div>
+      <div class="scan-laser"></div>
+      <div class="scan-hud" id="food-hud">✨ AI sedang mengenali masakan & menyusun resep...</div>
+      <video id="food-video" autoplay playsinline style="display:none;"></video>
+      <img id="food-img" style="display:none;">
+      <div class="scanner-placeholder" id="food-ph">
+        <div style="font-size:34px;margin-bottom:6px;">🍽️</div>
+        Foto makanan apa saja untuk dibuatkan resep otomatis
+      </div>
+    </div>
+
+    <input type="file" id="food-file" accept="image/*" style="display:none;" onchange="handleFoodFile(this)">
+    <div style="display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-bottom:12px;">
+      <button class="btn btn-pink btn-sm" id="btn-cam-food" onclick="mulaiKamera('food')">📹 Buka Kamera</button>
+      <button class="btn btn-green btn-sm" id="btn-snap-food" style="display:none;" onclick="jepretKamera('food')">⚡ Pindai Makanan</button>
+      <button class="btn btn-line btn-sm" onclick="document.getElementById('food-file').click()">🖼️ Upload Foto Makanan</button>
+    </div>
+
+    <div id="gen-recipe-preview" style="display:none;"></div>
+
+    <details style="margin-top:12px;border-top:1px solid var(--line);padding-top:10px;">
+      <summary style="cursor:pointer;font-size:12px;font-weight:700;color:var(--muted);">Atau tulis resep manual tanpa foto</summary>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px;">
+        <input type="text" id="man-nama" class="input" placeholder="Nama masakan" style="grid-column:1/-1;">
+        <select id="man-prot"><option value="ayam">Ayam</option><option value="tempe">Tempe</option><option value="tahu">Tahu</option><option value="ikan">Ikan</option><option value="telur">Telur</option><option value="sapi">Sapi</option></select>
+        <input type="number" id="man-cost" class="input" value="16000" placeholder="Harga 2 porsi">
+        <button class="btn btn-green btn-sm" style="grid-column:1/-1;" onclick="simpanManual()">Simpan Resep Manual</button>
+      </div>
+    </details>
+  </div>
+</div>
+
+<!-- MODAL PREVIEW & UNDUH JADWAL PDF -->
+<div id="pdf-modal" class="modal-bg" onclick="if(event.target===this) tutupPreviewPDF()">
+  <div class="modal pdf-modal-box">
+    <button class="m-close" onclick="tutupPreviewPDF()">✕</button>
+    <div class="pdf-toolbar">
+      <div>
+        <h2 style="margin:0;font-size:18px;">📄 Pratinjau Jadwal PDF</h2>
+        <div class="sub-txt" style="font-size:12px;">Siap diunduh atau dicetak untuk ditempel di kulkas & dibawa belanja.</div>
+      </div>
+      <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub);cursor:pointer;background:var(--soft);padding:7px 11px;border-radius:10px;border:1px solid var(--line);">
+          <input type="checkbox" id="pdf-inc-recipes" checked onchange="renderKontenPDF()" style="width:15px;height:15px;accent-color:var(--green);cursor:pointer;">
+          Sertakan Detail Resep
+        </label>
+        <label style="display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--sub);cursor:pointer;background:var(--soft);padding:7px 11px;border-radius:10px;border:1px solid var(--line);">
+          <input type="checkbox" id="pdf-inc-shop" checked onchange="renderKontenPDF()" style="width:15px;height:15px;accent-color:var(--pink);cursor:pointer;">
+          Sertakan Daftar Belanja
+        </label>
+        <button class="btn btn-pink btn-sm" id="btn-dl-pdf" onclick="unduhFilePDF()">⬇️ Unduh PDF</button>
+        <button class="btn btn-green btn-sm" onclick="cetakPDFHD()">🖨️ Cetak / PDF HD</button>
+      </div>
+    </div>
+    <div class="pdf-preview-wrap">
+      <div id="pdf-sheet-container"></div>
+    </div>
+  </div>
+</div>
+
+<div id="toast" class="toast"></div>
+
+<script>
+  const state = {
+    token: localStorage.getItem("simenu_token") || "",
+    is_guest: true,
+    email: "",
+    username: "Keluarga SIMENU",
+    toko: "Pasar & Minimarket",
+    porsi: 2, anggaran: 350000, hari: 7, alergi: new Set(["udang"]), tmax: 40,
+    pantry: {}, alat_masak: ["wajan", "panci", "ulekan"], activeDay: 0,
+    lastData: null, allRecipes: [], expCat: "semua"
+  };
+
+  function apiFetch(url, opts = {}) {
+    const headers = { ...(opts.headers || {}) };
+    if (state.token) headers["X-Session-Token"] = state.token;
+    return fetch(url, { ...opts, headers });
+  }
+
+  let activeStreams = { tool: null, food: null };
+  let generatedDraft = null;
+  let generatedImgUrl = "";
+
+  const FALLBACK_IMG = "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80";
+  const SLOT_LBL = { sarapan: "🌅 Sarapan", makan_siang: "☀️ Makan Siang", makan_malam: "🌙 Makan Malam" };
+  const rp = n => "Rp" + Number(n || 0).toLocaleString("id-ID");
+
+  function toast(msg) {
+    const t = document.getElementById("toast");
+    t.innerText = msg; t.classList.add("show");
+    setTimeout(() => t.classList.remove("show"), 2600);
+  }
+
+  /* ==================== TEMA & NAVIGASI ==================== */
+  function applyTheme(th) {
+    document.documentElement.setAttribute("data-theme", th);
+    localStorage.setItem("simenu_theme", th);
+    const dk = th === "dark";
+    document.getElementById("th-lbl").innerText = dk ? "☀️ Mode Terang" : "🌙 Mode Gelap";
+    document.getElementById("th-val").innerText = dk ? "ON" : "OFF";
+    document.getElementById("th-mob").innerText = dk ? "☀️" : "🌙";
+    const ta = document.getElementById("th-auth"); if (ta) ta.innerText = dk ? "☀️ Terang" : "🌙 Gelap";
+  }
+  function toggleTheme() { applyTheme(document.documentElement.getAttribute("data-theme") === "dark" ? "light" : "dark"); }
+
+  function bukaTab(n) {
+    document.querySelectorAll(".tab").forEach(e => e.classList.remove("active"));
+    document.getElementById("tab-" + n).classList.add("active");
+    document.querySelectorAll(".nav-btn, .m-btn").forEach(e => e.classList.remove("active"));
+    const s = document.getElementById("sn-" + n), m = document.getElementById("mn-" + n);
+    if (s) s.classList.add("active");
+    if (m) m.classList.add("active");
+    window.scrollTo({ top: 0, behavior: "smooth" });
+    if (n === "resep" && !state.allRecipes.length) muatResep();
+    if (n === "profil") renderProfilPage();
+  }
+
+  function syncUI() {
+    document.getElementById("w-bud").value = Math.min(1200000, Math.max(150000, state.anggaran));
+    document.getElementById("w-bud-lbl").innerText = rp(state.anggaran);
+    document.getElementById("w-porsi").innerText = state.porsi + " orang";
+    document.querySelectorAll("#w-hari .chip").forEach(c => c.classList.toggle("active", +c.dataset.h === state.hari));
+    ["udang", "telur", "ikan", "kacang"].forEach(a => {
+      const el = document.getElementById("walg-" + a);
+      if (el) el.classList.toggle("active", state.alergi.has(a));
+    });
+    document.querySelectorAll("#w-tools .chip").forEach(c => c.classList.toggle("active", state.alat_masak.includes(c.dataset.t)));
+    document.querySelectorAll("#pantry-chips .chip").forEach(c => c.classList.toggle("active", Boolean(state.pantry[c.dataset.p])));
+    if (typeof renderCustomPantryTags === "function") renderCustomPantryTags();
+    renderProfilHeader();
+  }
+
+  function ubahPorsi(d) {
+    const old = state.porsi;
+    state.porsi = Math.min(6, Math.max(1, state.porsi + d));
+    if (state.porsi > old && state.anggaran < state.porsi * 165000) state.anggaran = Math.min(1200000, Math.ceil((state.porsi * 175000)/10000)*10000);
+    syncUI();
+  }
+  function pilihHari(h) { state.hari = h; state.activeDay = 0; syncUI(); }
+  function toggleAlergi(a) { state.alergi.has(a) ? state.alergi.delete(a) : state.alergi.add(a); syncUI(); }
+  function toggleAlat(t, el) {
+    const i = state.alat_masak.indexOf(t);
+    if (i >= 0) { if (state.alat_masak.length === 1) return toast("Minimal pilih 1 alat masak ya."); state.alat_masak.splice(i, 1); }
+    else state.alat_masak.push(t);
+    syncUI();
+  }
+
+  /* ==================== JADWAL MAKAN 3 SLOT + ACAK JADWAL ==================== */
+  async function buatRencana(silent = false, teks = "", isShuffle = false) {
+    const prevNames = [];
+    if (isShuffle && state.lastData?.schedule) {
+      state.lastData.schedule.forEach(dy => {
+        ["sarapan", "makan_siang", "makan_malam"].forEach(sk => {
+          if (dy.slots?.[sk]?.nama) prevNames.push(dy.slots[sk].nama);
+        });
+      });
+    }
+
+    const res = await apiFetch("/api/v1/plan", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        porsi: state.porsi, anggaran: state.anggaran, hari: state.hari,
+        alergi: Array.from(state.alergi), tmax: state.tmax, teks,
+        pantry: state.pantry, alat_masak: state.alat_masak, toko: state.toko,
+        shuffle: isShuffle, exclude_names: prevNames
+      })
+    });
+    const d = await res.json();
+    if (d.applied) {
+      state.porsi = d.applied.porsi; state.anggaran = d.applied.anggaran;
+      state.hari = d.applied.hari; state.alergi = new Set(d.applied.alergi); syncUI();
+    }
+    state.lastData = d;
+    renderJadwal(d);
+    if (!silent) toast(d.status === "ok" ? (isShuffle ? "🎲 Jadwal baru berhasil diacak!" : "✨ Jadwal makan siap!") : "⚠️ Perlu penyesuaian budget/hari.");
+    return d;
+  }
+
+  async function acakJadwal() {
+    const btn = document.getElementById("btn-acak");
+    const oldTxt = btn.innerText;
+    btn.disabled = true; btn.innerText = "🎲 Mengacak...";
+    try {
+      await buatRencana(false, "", true);
+    } finally {
+      btn.disabled = false; btn.innerText = oldTxt;
+    }
+  }
+
+  function pilihHariHP(i) {
+    state.activeDay = i;
+    document.querySelectorAll(".day-pill").forEach((e, idx) => e.classList.toggle("active", idx === i));
+    document.querySelectorAll(".day-card").forEach((e, idx) => e.classList.toggle("mob-hide", idx !== i));
+  }
+
+  function renderJadwal(d) {
+    const box = document.getElementById("hasil-jadwal");
+    if (d.status !== "ok") {
+      const btnUp = d.anggaran_minimum ? `<button class="btn btn-green btn-sm" onclick="state.anggaran=${d.anggaran_minimum};syncUI();buatRencana();">Naikkan Budget ke ${rp(d.anggaran_minimum)}</button>` : "";
+      const btn5 = state.hari > 5 ? `<button class="btn btn-line btn-sm" onclick="state.hari=5;syncUI();buatRencana();">Ubah Jadi 5 Hari</button>` : "";
+      box.innerHTML = `
+        <div class="card" style="background:var(--danger-soft);border-color:#fecaca;color:var(--danger);">
+          <b>⚠️ Perlu Sedikit Penyesuaian</b>
+          <p style="font-size:13.5px;margin:6px 0 12px;">${d.pesan || "Coba sesuaikan budget atau jumlah hari."}</p>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">${btnUp}${btn5}</div>
+        </div>`;
+      return;
+    }
+
+    const v = d.verifier;
+    const sisa = Math.max(0, state.anggaran - v.total);
+    document.getElementById("sb-cnt").innerText = d.daftar_belanja.length;
+    document.getElementById("mb-cnt").innerText = d.daftar_belanja.length;
+
+    const cap = s => s ? s.charAt(0).toUpperCase() + s.slice(1) : "";
+    const alergiList = Array.from(state.alergi || []);
+    const alergiBadges = alergiList.length
+      ? alergiList.map(a => `<span class="hero-tag">🚫 No ${cap(a)}</span>`).join("")
+      : `<span class="hero-tag">✓ Tanpa Pantangan</span>`;
+    const alergiRingkas = alergiList.length
+      ? alergiList.map(a => "No " + cap(a)).join(", ")
+      : "Tanpa Pantangan";
+
+    const sources = Array.from(new Set((d.daftar_belanja || []).map(i => i.sumber).filter(Boolean)));
+    const sumberTxt = sources.length ? sources.join(" • ") : "Panel Harga Bapanas & Survei Pasar Jabodetabek";
+
+    const pills = d.schedule.map((dy, i) => `<button class="day-pill ${i===state.activeDay?'active':''}" onclick="pilihHariHP(${i})">${i+1}. ${dy.day_name}</button>`).join("");
+    const cards = d.schedule.map((dy, di) => {
+      const sl = ["sarapan", "makan_siang", "makan_malam"].map(sk => {
+        const m = dy.slots[sk];
+        return `
+          <div class="slot ${sk}" onclick="bukaResep(state.lastData.schedule[${di}].slots['${sk}'], true, ${di}, '${sk}')">
+            <img src="${m.gambar || FALLBACK_IMG}" onerror="this.src='${FALLBACK_IMG}'">
+            <div class="slot-mid">
+              <div class="slot-lbl">${SLOT_LBL[sk]}</div>
+              <div class="slot-name">${m.nama}</div>
+              <div class="slot-sub">${rp(m.biaya)} • ⏱ ${m.menit} mnt • ${m.kcal} kkal</div>
+            </div>
+            <button class="swap-btn" onclick="event.stopPropagation(); tukarMenu(${di}, '${sk}')">🔄 Tukar</button>
+          </div>`;
+      }).join("");
+      return `
+        <div class="day-card ${di!==state.activeDay?'mob-hide':''}">
+          <div class="day-head"><div><span class="day-no">Hari ke-${di+1}</span><b>${dy.day_name}</b></div><span>${rp(dy.total_biaya)} • ${dy.total_kcal} kkal</span></div>
+          <div class="slots">${sl}</div>
+        </div>`;
+    }).join("");
+
+    box.innerHTML = `
+      <div class="hero" id="tour-hero">
+        <div>
+          <div class="hero-badges">
+            <span class="hero-tag">✓ Aman Alergi</span>
+            ${alergiBadges}
+            <span class="hero-tag">📅 ${state.hari} Hari (${state.porsi} Porsi)</span>
+            <span class="hero-tag">💰 Hemat ${rp(sisa)}</span>
+          </div>
+          <div style="font-size:27px;font-weight:800;margin:2px 0;">${rp(v.total)} <span style="font-size:14px;font-weight:500;opacity:0.88;">/ ${rp(state.anggaran)}</span></div>
+          <div style="font-size:12.5px;opacity:0.95;max-width:540px;line-height:1.45;">${d.penjelasan}</div>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-pill"><small>Gizi Harian</small><b>${v.kcal_rata} kkal</b></div>
+          <div class="stat-pill" style="cursor:pointer;" onclick="bukaTab('belanja')"><small>Belanja</small><b>${d.daftar_belanja.length} bahan ➔</b></div>
+          <div class="stat-pill" style="cursor:pointer;" onclick="bukaPreviewPDF()"><small>Ekspor Jadwal</small><b>📄 Unduh PDF</b></div>
+        </div>
+      </div>
+      <div class="day-pills">${pills}</div>
+      <div class="cal-grid" id="tour-cal">${cards}</div>
+      <div class="card" style="margin-top:14px;background:var(--soft);font-size:12px;color:var(--sub);line-height:1.6;">
+        <div>📌 <b>Sumber Estimasi Harga:</b> ${sumberTxt}</div>
+        <div>⚠️ <b>Pengingat Keamanan Alergen:</b> ${d.pengingat || "Selalu periksa label kemasan bahan makanan untuk memastikan bebas alergen."} (Filter aktif: <b>${alergiRingkas}</b>)</div>
+      </div>`;
+
+    renderBelanja(d);
+  }
+
+  async function tukarMenu(di, sk) {
+    toast("🔄 Menukar menu...");
+    const res = await apiFetch("/api/v1/plan/swap", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        porsi: state.porsi, anggaran: state.anggaran, hari: state.hari,
+        alergi: Array.from(state.alergi), tmax: state.tmax, pantry: state.pantry,
+        alat_masak: state.alat_masak, day_index: di, slot: sk, current_schedule: state.lastData.schedule
+      })
+    });
+    const d = await res.json();
+    if (d.status === "ok") {
+      state.lastData.schedule = d.schedule; state.lastData.verifier = d.verifier; state.lastData.daftar_belanja = d.daftar_belanja;
+      renderJadwal(state.lastData); tutupModal();
+      toast(`✅ Diganti jadi ${d.swapped_info.new}!`);
+    } else toast(d.pesan || "Belum ada menu pengganti lain.");
+  }
+
+  /* ==================== PROFIL SAYA (BARU!) ==================== */
+  let profPorsiTemp = 2;
+
+  function renderProfilHeader() {
+    const nm = state.username || "Keluarga SIMENU";
+    const av = document.getElementById("p-avatar");
+    if (av) av.innerText = nm.trim().charAt(0).toUpperCase() || "S";
+    const tt = document.getElementById("p-name-title");
+    if (tt) tt.innerText = nm;
+    const sbNm = document.getElementById("sb-user-name");
+    if (sbNm) sbNm.innerText = nm;
+    const sbBg = document.getElementById("sb-user-badge");
+    const prBg = document.getElementById("p-role-badge");
+    const emLn = document.getElementById("p-email-line");
+    const upBtn = document.getElementById("btn-upgrade-guest");
+    if (state.is_guest) {
+      if (sbBg) { sbBg.className = "tag-guest"; sbBg.innerText = "Mode Tamu"; }
+      if (prBg) { prBg.className = "tag-guest"; prBg.innerText = "Mode Tamu (Tanpa Daftar)"; }
+      if (emLn) emLn.innerText = "Belum terhubung email — kamu bisa daftar permanen kapan saja.";
+      if (upBtn) upBtn.style.display = "inline-flex";
+    } else {
+      if (sbBg) { sbBg.className = "tag-member"; sbBg.innerText = "Akun Terdaftar"; }
+      if (prBg) { prBg.className = "tag-member"; prBg.innerText = "✓ Akun Terdaftar"; }
+      if (emLn) emLn.innerText = state.email ? `📧 ${state.email}` : "";
+      if (upBtn) upBtn.style.display = "none";
+    }
+    const sub = document.getElementById("p-subtitle");
+    if (sub) sub.innerText = `${state.porsi} orang • Budget ${rp(state.anggaran)} / ${state.hari} hari • ${state.toko}`;
+    const uCnt = state.allRecipes.filter(r => r.is_user_recipe).length;
+    const fCnt = state.allRecipes.filter(r => r.is_favorite).length;
+    if (document.getElementById("p-cnt-user")) document.getElementById("p-cnt-user").innerText = uCnt;
+    if (document.getElementById("p-cnt-fav")) document.getElementById("p-cnt-fav").innerText = fCnt;
+    if (document.getElementById("p-cnt-tools")) document.getElementById("p-cnt-tools").innerText = state.alat_masak.length;
+  }
+
+  function renderProfilPage() {
+    profPorsiTemp = state.porsi;
+    document.getElementById("pf-nama").value = state.username || "Keluarga SIMENU";
+    document.getElementById("pf-bud").value = Math.min(1200000, Math.max(150000, state.anggaran));
+    document.getElementById("pf-bud-lbl").innerText = rp(state.anggaran);
+    document.getElementById("pf-porsi-lbl").innerText = profPorsiTemp + " orang";
+    document.getElementById("pf-hari").value = String(state.hari);
+    document.getElementById("pf-tmax").value = String(state.tmax);
+    document.getElementById("pf-toko").value = state.toko;
+    document.querySelectorAll("#pf-alergi .chip").forEach(c => c.classList.toggle("active", state.alergi.has(c.dataset.a)));
+    document.querySelectorAll("#pf-tools .chip").forEach(c => c.classList.toggle("active", state.alat_masak.includes(c.dataset.t)));
+    renderProfilHeader();
+
+    // Resep Buatan Sendiri
+    const userRecs = state.allRecipes.filter(r => r.is_user_recipe);
+    window._profUser = userRecs;
+    document.getElementById("prof-user-recipes").innerHTML = userRecs.length
+      ? userRecs.map((m, i) => renderRecipeTile(m, `window._profUser[${i}]`)).join("")
+      : `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--muted);font-size:13px;">Belum ada resep buatanmu. Klik <b>+ Tambah Resep</b> untuk scan foto makanan atau tulis resep keluarga!</div>`;
+
+    // Resep Favorit
+    const favRecs = state.allRecipes.filter(r => r.is_favorite);
+    window._profFav = favRecs;
+    document.getElementById("prof-fav-recipes").innerHTML = favRecs.length
+      ? favRecs.map((m, i) => renderRecipeTile(m, `window._profFav[${i}]`)).join("")
+      : `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--muted);font-size:13px;">Belum ada resep favorit. Klik ikon ☆ pada resep di Koleksi Resep untuk menyimpannya.</div>`;
+  }
+
+  function ubahPorsiProfil(d) {
+    profPorsiTemp = Math.min(6, Math.max(1, profPorsiTemp + d));
+    document.getElementById("pf-porsi-lbl").innerText = profPorsiTemp + " orang";
+  }
+
+  async function simpanProfil() {
+    const username = document.getElementById("pf-nama").value.trim() || "Keluarga SIMENU";
+    const anggaran = +document.getElementById("pf-bud").value;
+    const hari = +document.getElementById("pf-hari").value;
+    const tmax = +document.getElementById("pf-tmax").value;
+    const toko = document.getElementById("pf-toko").value;
+    const alergi = Array.from(document.querySelectorAll("#pf-alergi .chip.active")).map(c => c.dataset.a);
+    const alat_masak = Array.from(document.querySelectorAll("#pf-tools .chip.active")).map(c => c.dataset.t);
+    if (!alat_masak.length) return toast("Pilih minimal 1 alat masak di rumah.");
+
+    const res = await apiFetch("/api/v1/profile", {
+      method: "PUT", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ username, porsi: profPorsiTemp, anggaran, hari, alergi, tmax, toko, alat_masak })
+    });
+    const d = await res.json();
+    if (d.status === "ok") {
+      state.username = username; state.porsi = profPorsiTemp; state.anggaran = anggaran;
+      state.hari = hari; state.tmax = tmax; state.toko = toko;
+      state.alergi = new Set(alergi); state.alat_masak = alat_masak;
+      syncUI(); renderProfilPage();
+      await buatRencana(true);
+      toast("✅ Profil disimpan & jadwal diperbarui!");
+    }
+  }
+
+  /* ==================== BELANJA & PANTRY (TERMASUK SISA BAHAN BEBAS & CATATAN RB-01/RB-02) ==================== */
+  const QUICK_PANTRY_KEYS = new Set(["beras", "minyak & bumbu", "bawang merah", "bawang putih", "kecap manis"]);
+
+  async function muatDaftarBahanPantry() {
+    try {
+      const d = await (await apiFetch("/api/v1/prices")).json();
+      const dl = document.getElementById("pantry-datalist");
+      if (dl && d.prices) {
+        dl.innerHTML = Object.entries(d.prices).map(([k, v]) => `<option value="${k}">${k} (${v.unit})</option>`).join("");
+      }
+    } catch (e) {}
+  }
+
+  function renderCustomPantryTags() {
+    const box = document.getElementById("pantry-custom-tags");
+    if (!box) return;
+    const customs = Object.entries(state.pantry || {}).filter(([k, v]) => !QUICK_PANTRY_KEYS.has(k) && Number(v) > 0);
+    if (!customs.length) { box.innerHTML = ""; return; }
+    box.innerHTML = customs.map(([k, v]) =>
+      `<div class="chip pink active" onclick="hapusPantryCustom('${k.replace(/'/g, "\\'")}')">📦 ${k}: ${v} ✕</div>`
+    ).join("");
+  }
+
+  async function tambahPantryBebas() {
+    const nmEl = document.getElementById("pantry-custom-name");
+    const qtyEl = document.getElementById("pantry-custom-qty");
+    const nama = (nmEl.value || "").trim().toLowerCase();
+    const qty = parseFloat(qtyEl.value) || 0;
+    if (nama.length < 2 || qty <= 0) return toast("Masukkan nama bahan & jumlah yang valid.");
+    state.pantry[nama] = qty;
+    nmEl.value = "";
+    syncUI();
+    await apiFetch("/api/v1/pantry", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pantry: state.pantry }) });
+    await buatRencana(true);
+    toast(`✅ Sisa stok "${nama}" (${qty}) otomatis mengurangi daftar belanja!`);
+  }
+
+  async function hapusPantryCustom(nama) {
+    delete state.pantry[nama];
+    syncUI();
+    await apiFetch("/api/v1/pantry", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pantry: state.pantry }) });
+    await buatRencana(true);
+    toast(`Stok "${nama}" dihapus.`);
+  }
+
+  async function togglePantry(nama, qty, el) {
+    state.pantry[nama] ? delete state.pantry[nama] : (state.pantry[nama] = qty);
+    syncUI();
+    await apiFetch("/api/v1/pantry", { method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ pantry: state.pantry }) });
+    await buatRencana(true);
+    toast(`Stok "${nama}" diperbarui!`);
+  }
+
+  function renderBelanja(d) {
+    const items = d.daftar_belanja || [];
+    const tot = items.reduce((a, b) => a + (b.estimasi || 0), 0);
+    const done = items.filter(i => i.checked).length;
+    document.getElementById("shop-prog").innerText = `${done} dari ${items.length} bahan dibeli`;
+    document.getElementById("shop-tot").innerText = rp(tot);
+    document.getElementById("shop-bar").style.width = (items.length ? Math.round(done/items.length*100) : 0) + "%";
+
+    const sources = Array.from(new Set(items.map(i => i.sumber).filter(Boolean)));
+    const sumberTxt = sources.length ? sources.join(" • ") : "Panel Harga Bapanas & Survei Pasar Jabodetabek";
+    const alergiTxt = state.alergi.size ? Array.from(state.alergi).join(", ") : "tidak ada pantangan khusus";
+
+    const grp = {};
+    items.forEach((it, idx) => (grp[it.kategori || "Lainnya"] ||= []).push({ ...it, idx }));
+    document.getElementById("list-belanja").innerHTML = `<div class="shop-grid">` + Object.entries(grp).map(([k, arr]) => `
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;padding-bottom:8px;margin-bottom:6px;border-bottom:1px solid var(--line);">
+          <b style="color:var(--green);font-size:12.5px;">${k}</b>
+          <b>${rp(arr.reduce((a, b) => a + (b.estimasi || 0), 0))}</b>
+        </div>
+        ${arr.map(i => `
+          <div class="shop-row ${i.checked?'done':''}" onclick="cekItem(${i.idx})">
+            <div style="display:flex;align-items:center;"><span class="chk">${i.checked?'✓':''}</span><span class="s-name"><b>${i.bahan}</b> <small style="color:var(--muted);">(${i.qty} ${i.unit})</small></span></div>
+            <b style="color:var(--green);font-size:13px;">${i.estimasi ? rp(i.estimasi) : '-'}</b>
+          </div>`).join("")}
+      </div>`).join("") + `</div>
+      <div class="card" style="margin-top:14px;background:var(--soft);font-size:12px;color:var(--sub);line-height:1.6;">
+        <div>📌 <b>Sumber Harga (Estimasi):</b> ${sumberTxt}</div>
+        <div>⚠️ <b>Pengingat Keamanan Alergen:</b> ${d.pengingat || "Selalu periksa label kemasan bahan makanan untuk memastikan bebas alergen."} (Profil aktif: <b>${alergiTxt}</b>)</div>
+      </div>`;
+  }
+
+  async function cekItem(idx) {
+    const it = state.lastData.daftar_belanja[idx];
+    it.checked = !it.checked; renderBelanja(state.lastData);
+    if (it.item_id) apiFetch(`/api/v1/shopping-list/items/${it.item_id}`, { method: "PATCH", headers: { "Content-Type": "application/json" }, body: JSON.stringify({ checked: it.checked }) });
+  }
+
+  function salinBelanja() {
+    if (!state.lastData?.daftar_belanja) return;
+    const txt = ["🛒 *Daftar Belanja SIMENU*", ""].concat(
+      state.lastData.daftar_belanja.map(i => `${i.checked?"✅":"⬜"} ${i.bahan} (${i.qty} ${i.unit}) — ${rp(i.estimasi)}`),
+      ["", `Total: *${rp(state.lastData.verifier.total)}*`]
+    ).join("\n");
+    navigator.clipboard.writeText(txt);
+    toast("📋 Disalin! Tinggal tempel di WhatsApp.");
+  }
+
+  /* ==================== LIVE CAMERA & LASER SCANNER ==================== */
+  function matikanKamera(mode) {
+    if (activeStreams[mode]) { activeStreams[mode].getTracks().forEach(t => t.stop()); activeStreams[mode] = null; }
+    const vid = document.getElementById(mode + "-video");
+    if (vid) vid.style.display = "none";
+    const snap = document.getElementById("btn-snap-" + mode);
+    if (snap) snap.style.display = "none";
+    const camBtn = document.getElementById("btn-cam-" + mode);
+    if (camBtn) camBtn.innerText = mode === "tool" ? "📹 Buka Kamera Scan" : "📹 Buka Kamera";
+  }
+
+  async function mulaiKamera(mode) {
+    if (activeStreams[mode]) { matikanKamera(mode); return; }
+    try {
+      const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: "environment" }, audio: false });
+      activeStreams[mode] = stream;
+      const vid = document.getElementById(mode + "-video");
+      vid.srcObject = stream; vid.style.display = "block";
+      document.getElementById(mode + "-img").style.display = "none";
+      document.getElementById(mode + "-ph").style.display = "none";
+      document.getElementById("btn-snap-" + mode).style.display = "inline-flex";
+      document.getElementById("btn-cam-" + mode).innerText = "⏹ Tutup Kamera";
+      document.getElementById(mode + "-stage").classList.add("scanning");
+      document.getElementById(mode + "-hud").innerText = "📷 Kamera aktif — klik Pindai Sekarang";
+    } catch (err) {
+      toast("Kamera tidak tersedia di perangkat ini, silakan pilih foto dari galeri.");
+    }
+  }
+
+  function jepretKamera(mode) {
+    const vid = document.getElementById(mode + "-video");
+    const cv = document.createElement("canvas");
+    cv.width = vid.videoWidth || 640; cv.height = vid.videoHeight || 480;
+    cv.getContext("2d").drawImage(vid, 0, 0, cv.width, cv.height);
+    const dataUrl = cv.toDataURL("image/jpeg", 0.82);
+    matikanKamera(mode);
+    if (mode === "tool") prosesScanAlat(dataUrl, "image/jpeg", "kamera_dapur.jpg");
+    else prosesScanResep(dataUrl, "image/jpeg", "kamera_makanan.jpg");
+  }
+
+  function handleToolFile(inp) {
+    const f = inp.files?.[0]; if (!f) return;
+    matikanKamera("tool");
+    const rd = new FileReader();
+    rd.onload = e => prosesScanAlat(e.target.result, f.type || "image/jpeg", f.name);
+    rd.readAsDataURL(f);
+  }
+
+  function kompresFoto(dataUrl, maxW = 720) {
+    return new Promise(resolve => {
+      const im = new Image();
+      im.onload = () => {
+        const scale = Math.min(1, maxW / im.width);
+        const cv = document.createElement("canvas");
+        cv.width = Math.round(im.width * scale);
+        cv.height = Math.round(im.height * scale);
+        cv.getContext("2d").drawImage(im, 0, 0, cv.width, cv.height);
+        resolve(cv.toDataURL("image/jpeg", 0.78));
+      };
+      im.onerror = () => resolve(dataUrl);
+      im.src = dataUrl;
+    });
+  }
+
+  async function prosesScanAlat(dataUrl, mime, filename) {
+    const compactUrl = await kompresFoto(dataUrl, 720);
+    const stg = document.getElementById("tool-stage");
+    const img = document.getElementById("tool-img");
+    const resTxt = document.getElementById("tool-res-txt");
+    img.src = compactUrl; img.style.display = "block";
+    document.getElementById("tool-ph").style.display = "none";
+    stg.classList.add("scanning");
+    document.getElementById("tool-hud").innerText = "🔍 AI Vision sedang memindai alat dapur...";
+    resTxt.innerText = "";
+
+    try {
+      const [res] = await Promise.all([
+        apiFetch("/api/v1/detect-tools", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ image_base64: compactUrl, mime_type: "image/jpeg", filename })
+        }),
+        new Promise(r => setTimeout(r, 900))
+      ]);
+      const d = await res.json();
+      if (d.status !== "ok") {
+        resTxt.style.color = "var(--danger)";
+        resTxt.innerText = `⚠️ ${d.ringkasan || "Scan belum berhasil, silakan pilih alat secara manual."}`;
+        return;
+      }
+      if (d.alat_terdeteksi?.length) { state.alat_masak = d.alat_terdeteksi; syncUI(); }
+      resTxt.style.color = "var(--green)";
+      resTxt.innerText = `✅ ${d.ringkasan}`;
+    } catch (e) {
+      resTxt.style.color = "var(--danger)";
+      resTxt.innerText = "⚠️ Gagal menghubungi server. Silakan pilih alat masak manual di bawah.";
+    } finally { stg.classList.remove("scanning"); }
+  }
+
+  /* ==================== WIZARD ==================== */
+  function bukaWizard() { syncUI(); keWiz(1); document.getElementById("wiz-modal").classList.add("open"); }
+  function tutupWizard() { matikanKamera("tool"); document.getElementById("wiz-modal").classList.remove("open"); }
+  function keWiz(n) {
+    document.getElementById("w-1").style.display = n === 1 ? "block" : "none";
+    document.getElementById("w-2").style.display = n === 2 ? "block" : "none";
+    document.getElementById("w-bar").style.width = n === 1 ? "50%" : "100%";
+    document.getElementById("w-lbl").innerText = `Langkah ${n} / 2`;
+    if (n === 2) matikanKamera("tool");
+  }
+  async function terapkanWizard() { tutupWizard(); await buatRencana(false); bukaTab("jadwal"); }
+
+  /* ==================== SCAN FOTO MAKANAN -> GENERATE RESEP AI ==================== */
+  function bukaScanResep() {
+    document.getElementById("gen-recipe-preview").style.display = "none";
+    document.getElementById("food-modal").classList.add("open");
+  }
+  function tutupScanResep() { matikanKamera("food"); document.getElementById("food-modal").classList.remove("open"); }
+
+  function handleFoodFile(inp) {
+    const f = inp.files?.[0]; if (!f) return;
+    matikanKamera("food");
+    const rd = new FileReader();
+    rd.onload = e => prosesScanResep(e.target.result, f.type || "image/jpeg", f.name);
+    rd.readAsDataURL(f);
+  }
+
+  async function prosesScanResep(dataUrl, mime, filename) {
+    const compactUrl = await kompresFoto(dataUrl, 720);
+    generatedImgUrl = compactUrl;
+    const stg = document.getElementById("food-stage");
+    const img = document.getElementById("food-img");
+    img.src = compactUrl; img.style.display = "block";
+    document.getElementById("food-ph").style.display = "none";
+    stg.classList.add("scanning");
+    document.getElementById("food-hud").innerText = "✨ AI Vision sedang mengenali makanan...";
+    const prev = document.getElementById("gen-recipe-preview");
+    prev.style.display = "none";
+
+    try {
+      const [res] = await Promise.all([
+        apiFetch("/api/v1/recipes/from-photo", {
+          method: "POST", headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({ image_base64: compactUrl, mime_type: "image/jpeg", filename })
+        }),
+        new Promise(r => setTimeout(r, 900))
+      ]);
+      const d = await res.json();
+      if (d.status !== "ok" || !d.recipe) {
+        prev.style.display = "block";
+        prev.innerHTML = `<div class="card" style="background:var(--danger-soft);border-color:#fecaca;color:var(--danger);font-size:12.5px;"><b>⚠️ Scan belum berhasil</b><br>${d.pesan || "Coba foto yang lebih jelas lalu ulangi."}</div>`;
+        return;
+      }
+      const r = d.recipe;
+      generatedDraft = r;
+      prev.style.display = "block";
+      prev.innerHTML = `
+        <div class="card" style="background:var(--grad-soft);border-color:var(--green-line);">
+          <div style="font-size:11px;font-weight:800;color:var(--green);margin-bottom:4px;">✨ HASIL SCAN RESEP (${d.mode})</div>
+          <input type="text" id="gen-nama" class="input" value="${r.nama}" style="font-weight:800;font-size:15px;margin-bottom:8px;">
+          <div style="font-size:12px;color:var(--sub);margin-bottom:10px;">
+            ⏱ ${r.menit} mnt • 🔥 ${r.kcal} kkal • 💪 ${r.protein}g protein • 💰 ${rp(r.cost)}
+          </div>
+          <div style="font-size:12px;margin-bottom:8px;"><b>Bahan:</b> ${r.bahan.map(b => `${b.nama} (${b.qty} ${b.unit})`).join(", ")}</div>
+          <div style="font-size:12px;margin-bottom:12px;"><b>Langkah:</b><br>${r.langkah.map((s,i)=>`${i+1}. ${s}`).join("<br>")}</div>
+          <button class="btn btn-green" style="width:100%;" onclick="simpanHasilScanResep()">💾 Simpan ke Koleksi Resepku</button>
+        </div>`;
+    } catch (e) {
+      prev.style.display = "block";
+      prev.innerHTML = `<div class="card" style="background:var(--danger-soft);border-color:#fecaca;color:var(--danger);font-size:12.5px;"><b>⚠️ Gagal menghubungi server</b><br>Pastikan server uvicorn sedang menyala lalu coba lagi.</div>`;
+    } finally { stg.classList.remove("scanning"); }
+  }
+
+  async function simpanHasilScanResep() {
+    if (!generatedDraft) return;
+    generatedDraft.nama = document.getElementById("gen-nama").value.trim() || generatedDraft.nama;
+    generatedDraft.gambar = generatedImgUrl;
+    const res = await apiFetch("/api/v1/recipes", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(generatedDraft) });
+    const d = await res.json();
+    if (d.status === "ok") {
+      tutupScanResep();
+      toast(`✅ Resep "${d.recipe.nama}" berhasil disimpan!`);
+      await muatResep();
+    }
+  }
+
+  async function simpanManual() {
+    const nama = document.getElementById("man-nama").value.trim();
+    if (nama.length < 3) return toast("Isi nama masakan minimal 3 huruf.");
+    const res = await apiFetch("/api/v1/recipes", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({ nama, protein_utama: document.getElementById("man-prot").value, cost: +document.getElementById("man-cost").value || 16000 })
+    });
+    if ((await res.json()).status === "ok") {
+      document.getElementById("man-nama").value = "";
+      tutupScanResep(); toast(`✅ "${nama}" disimpan!`); await muatResep();
+    }
+  }
+
+  /* ==================== KOLEKSI RESEP, EDIT, HAPUS & FAVORIT ==================== */
+  async function muatResep() {
+    const d = await (await apiFetch("/api/v1/recipes")).json();
+    state.allRecipes = d.recipes || [];
+    filterExplore();
+    renderProfilHeader();
+    if (document.getElementById("tab-profil").classList.contains("active")) renderProfilPage();
+  }
+
+  function pilihCat(c, el) {
+    state.expCat = c;
+    el.parentElement.querySelectorAll(".chip").forEach(x => x.classList.remove("active"));
+    el.classList.add("active"); filterExplore();
+  }
+
+  function filterExplore() {
+    const q = (document.getElementById("exp-q").value || "").toLowerCase().trim();
+    const list = state.allRecipes.filter(r => {
+      let okC = true;
+      if (state.expCat === "pribadi") okC = Boolean(r.is_user_recipe);
+      else if (state.expCat === "favorit") okC = Boolean(r.is_favorite);
+      else if (state.expCat === "sarapan") okC = r.slot_cocok?.includes("sarapan");
+      else if (state.expCat !== "semua") okC = r.protein_utama === state.expCat;
+      return okC && (!q || r.nama.toLowerCase().includes(q) || r.protein_utama.includes(q));
+    });
+    renderExplore(list);
+  }
+
+  async function cariExplore() {
+    const q = document.getElementById("exp-q").value.trim();
+    if (!q) return filterExplore();
+    const d = await (await apiFetch(`/api/v1/search?q=${encodeURIComponent(q)}&alergi=${encodeURIComponent(Array.from(state.alergi).join(","))}`)).json();
+    renderExplore(d.hasil || []);
+  }
+
+  function renderRecipeTile(m, refExpr) {
+    const isUser = Boolean(m.is_user_recipe);
+    const isFav = Boolean(m.is_favorite);
+    return `
+      <div class="slot ${m.slot_cocok?.includes('sarapan')?'sarapan':'makan_siang'}" style="background:var(--card);" onclick="bukaResep(${refExpr}, false)">
+        <img src="${m.gambar || FALLBACK_IMG}" onerror="this.src='${FALLBACK_IMG}'">
+        <div class="slot-mid">
+          <div class="slot-lbl">${isUser ? '💗 Resep Kamu' : m.protein_utama}</div>
+          <div class="slot-name">${m.nama}</div>
+          <div class="slot-sub">${rp(m.cost || 15000)} • ⏱ ${m.menit} mnt • ${m.kcal} kkal</div>
+        </div>
+        <div style="display:flex;gap:5px;flex-shrink:0;" onclick="event.stopPropagation()">
+          <button class="ico-btn" title="${isFav ? 'Hapus Favorit' : 'Simpan Favorit'}" onclick="toggleFavorit('${m.recipe_id}')">${isFav ? '⭐' : '☆'}</button>
+          <button class="ico-btn" title="Edit Resep" onclick="bukaEditResep(${refExpr})">✏️</button>
+          ${isUser ? `<button class="ico-btn del" title="Hapus Resep" onclick="hapusResep('${m.recipe_id}', '${m.nama.replace(/'/g, "\\'")}')">🗑️</button>` : ''}
+        </div>
+      </div>`;
+  }
+
+  function renderExplore(list) {
+    window._exp = list;
+    const grid = document.getElementById("exp-grid");
+    if (!list.length) {
+      grid.innerHTML = `<div class="card" style="grid-column:1/-1;text-align:center;color:var(--muted);font-size:13px;">Belum ada resep di kategori ini.</div>`;
+      return;
+    }
+    grid.innerHTML = list.map((m, i) => renderRecipeTile(m, `window._exp[${i}]`)).join("");
+  }
+
+  async function toggleFavorit(recipeId) {
+    if (!recipeId) return;
+    const res = await apiFetch(`/api/v1/favorites/${encodeURIComponent(recipeId)}`, { method: "POST" });
+    const d = await res.json();
+    if (d.status === "ok") {
+      toast(d.is_favorite ? "⭐ Ditambahkan ke Favorit!" : "Dihapus dari Favorit.");
+      await muatResep();
+    }
+  }
+
+  function bukaEditResep(m) {
+    if (!m) return;
+    tutupModal();
+    const isUser = Boolean(m.is_user_recipe);
+    document.getElementById("ed-id").value = m.recipe_id || "";
+    document.getElementById("ed-heading").innerText = isUser ? "✏️ Edit Resep Kamu" : "✏️ Edit (Simpan ke Resep Kamu)";
+    document.getElementById("ed-sub").innerText = isUser
+      ? "Perubahan akan langsung memperbarui resep ini di database."
+      : "Resep bawaan tetap aman—perubahanmu akan disimpan sebagai salinan Resep Kamu.";
+    document.getElementById("ed-nama").value = m.nama || "";
+    document.getElementById("ed-slot").value = m.slot_cocok?.includes("sarapan") ? "sarapan" : "utama";
+    document.getElementById("ed-prot").value = m.protein_utama || "ayam";
+    document.getElementById("ed-menit").value = m.menit || 25;
+    document.getElementById("ed-kcal").value = m.kcal || 450;
+    document.getElementById("ed-pro").value = m.protein || 24;
+    document.getElementById("ed-cost").value = m.cost || m.biaya || 16000;
+    document.getElementById("ed-bahan").value = (m.bahan || []).map(b => `${b.nama}, ${b.qty}, ${b.unit}`).join("\n");
+    document.getElementById("ed-langkah").value = (m.langkah || []).join("\n");
+    document.getElementById("edit-modal").classList.add("open");
+  }
+  function tutupEditResep() { document.getElementById("edit-modal").classList.remove("open"); }
+
+  async function simpanEditResep() {
+    const rid = document.getElementById("ed-id").value;
+    const nama = document.getElementById("ed-nama").value.trim();
+    if (nama.length < 3) return toast("Nama masakan minimal 3 huruf.");
+
+    const bahanLines = document.getElementById("ed-bahan").value.split("\n").map(l => l.trim()).filter(Boolean);
+    const bahan = bahanLines.map(l => {
+      const p = l.split(",").map(x => x.trim());
+      return { nama: p[0] || l, qty: parseFloat(p[1]) || 1, unit: p[2] || "secukupnya" };
+    });
+    const langkah = document.getElementById("ed-langkah").value.split("\n").map(l => l.trim()).filter(Boolean);
+    const slotVal = document.getElementById("ed-slot").value;
+
+    const payload = {
+      nama,
+      slot_cocok: slotVal === "sarapan" ? ["sarapan"] : ["makan_siang", "makan_malam"],
+      protein_utama: document.getElementById("ed-prot").value,
+      menit: +document.getElementById("ed-menit").value || 25,
+      kcal: +document.getElementById("ed-kcal").value || 450,
+      protein: +document.getElementById("ed-pro").value || 24,
+      cost: +document.getElementById("ed-cost").value || 16000,
+      bahan,
+      langkah: langkah.length ? langkah : ["Siapkan bahan dan masak hingga matang."]
+    };
+
+    const res = await apiFetch(`/api/v1/recipes/${encodeURIComponent(rid)}`, {
+      method: "PUT", headers: { "Content-Type": "application/json" }, body: JSON.stringify(payload)
+    });
+    const d = await res.json();
+    if (res.ok && d.status === "ok") {
+      tutupEditResep();
+      toast(`✅ Resep "${d.recipe.nama}" berhasil diperbarui!`);
+      await muatResep();
+    } else {
+      toast(d.detail || "Gagal menyimpan perubahan resep.");
+    }
+  }
+
+  async function hapusResep(recipeId, nama) {
+    if (!confirm(`Hapus resep "${nama}" secara permanen?`)) return;
+    const res = await apiFetch(`/api/v1/recipes/${encodeURIComponent(recipeId)}`, { method: "DELETE" });
+    const d = await res.json();
+    if (res.ok && d.status === "ok") {
+      tutupModal();
+      toast(`🗑️ ${d.pesan}`);
+      await muatResep();
+    } else {
+      toast(d.detail || "Gagal menghapus resep.");
+    }
+  }
+
+  function bukaResep(m, fromPlan = false, di = 0, sk = "makan_siang", customPorsi = null) {
+    if (!m) return;
+    window._modalCtx = { m, fromPlan, di, sk };
+    const full = state.allRecipes.find(r => r.recipe_id === m.recipe_id) || m;
+    window._modalRecipe = full;
+    const isUser = Boolean(full.is_user_recipe);
+    const isFav = Boolean(full.is_favorite);
+
+    const porsiView = customPorsi || state.porsi || 2;
+    const faktor = porsiView / 2.0;
+    const baseCost2 = full.cost || (m.biaya ? Math.round(m.biaya / ((state.porsi || 2) / 2.0)) : 15000);
+    const biayaView = (fromPlan && porsiView === state.porsi && m.biaya) ? m.biaya : Math.round(baseCost2 * faktor);
+
+    const bHtml = (full.bahan?.length)
+      ? full.bahan.map(b => {
+          const scaledQty = _formatQtyPDF((b.qty || 0) * faktor);
+          return `<div style="display:flex;justify-content:space-between;padding:6px 0;border-bottom:1px solid var(--line);font-size:13px;"><span>${b.nama}</span><b>${scaledQty} ${b.unit || ""}</b></div>`;
+        }).join("")
+      : "<small>Bahan standar rumahan.</small>";
+
+    const lHtml = (full.langkah?.length) ? full.langkah.map((s,i) => `<div class="step-li"><span class="step-n">${i+1}</span><span>${s}</span></div>`).join("") : "";
+    const toolsTxt = (full.alat_masak?.length) ? full.alat_masak.map(t => t.replace("_", " ")).join(", ") : "wajan";
+
+    document.getElementById("modal-body").innerHTML = `
+      <img src="${full.gambar || FALLBACK_IMG}" style="width:100%;height:190px;object-fit:cover;" onerror="this.src='${FALLBACK_IMG}'">
+      <div style="padding:18px;">
+        <h2 style="margin:0 0 4px;">${full.nama}</h2>
+        <div class="sub-txt" style="margin-bottom:12px;">⏱ ${full.menit} mnt • 🔥 ${full.kcal} kkal • 💪 ${full.protein}g protein • 💰 ${rp(biayaView)} • 🍳 ${toolsTxt}</div>
+        <div style="background:var(--soft);border-radius:14px;padding:12px;margin-bottom:12px;">
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px;">
+            <b>Bahan (${porsiView} porsi)</b>
+            <div style="display:flex;align-items:center;gap:6px;">
+              <button class="btn btn-line btn-sm" style="padding:3px 9px;" onclick="bukaResep(window._modalCtx.m, window._modalCtx.fromPlan, window._modalCtx.di, window._modalCtx.sk, Math.max(1, ${porsiView}-1))">−</button>
+              <b style="font-size:12px;">${porsiView} org</b>
+              <button class="btn btn-line btn-sm" style="padding:3px 9px;" onclick="bukaResep(window._modalCtx.m, window._modalCtx.fromPlan, window._modalCtx.di, window._modalCtx.sk, Math.min(6, ${porsiView}+1))">+</button>
+            </div>
+          </div>
+          ${bHtml}
+        </div>
+        <b>Cara Masak</b>
+        <div style="background:var(--soft);border-radius:14px;padding:6px 12px;margin:6px 0 14px;">${lHtml}</div>
+        <div style="display:flex;gap:8px;flex-wrap:wrap;">
+          ${fromPlan ? `<button class="btn btn-pink" style="flex:1;" onclick="tukarMenu(${di}, '${sk}')">🔄 Tukar Menu Ini</button>` : ""}
+          <button class="btn btn-line" style="flex:1;" onclick="toggleFavorit('${full.recipe_id}'); tutupModal();">${isFav ? "⭐ Favorit" : "☆ Simpan Favorit"}</button>
+          <button class="btn btn-green" style="flex:1;" onclick="bukaEditResep(window._modalRecipe)">✏️ Edit Resep</button>
+          ${isUser ? `<button class="btn btn-danger" onclick="hapusResep('${full.recipe_id}', '${full.nama.replace(/'/g, "\\'")}')">🗑️ Hapus</button>` : ""}
+        </div>
+      </div>`;
+    document.getElementById("recipe-modal").classList.add("open");
+  }
+  function tutupModal() { document.getElementById("recipe-modal").classList.remove("open"); }
+
+  /* ==================== CHAT AI SIMPEL ==================== */
+  async function kirimChatTeks(pesan) {
+    const log = document.getElementById("chat-log");
+    log.innerHTML += `<div class="bub user">${pesan}</div>`;
+    const tid = "t" + Date.now();
+    log.innerHTML += `<div id="${tid}" class="bub bot" style="color:var(--muted);"><i>SIMENU sedang mengetik...</i></div>`;
+    log.scrollTop = log.scrollHeight;
+
+    const res = await apiFetch("/api/v1/chat", {
+      method: "POST", headers: { "Content-Type": "application/json" },
+      body: JSON.stringify({
+        pesan, porsi: state.porsi, anggaran: state.anggaran, hari: state.hari,
+        alergi: Array.from(state.alergi), tmax: state.tmax, pantry: state.pantry,
+        alat_masak: state.alat_masak, active_schedule: state.lastData?.schedule || []
+      })
+    });
+    const d = await res.json();
+    document.getElementById(tid)?.remove();
+
+    if (d.status === "qa") {
+      log.innerHTML += `<div class="bub bot">${d.penjelasan.replace(/\n/g, "<br>")}</div>`;
+    } else if (d.status === "ok") {
+      if (d.applied) { state.porsi = d.applied.porsi; state.anggaran = d.applied.anggaran; state.hari = d.applied.hari; state.alergi = new Set(d.applied.alergi); syncUI(); }
+      state.lastData = d; renderJadwal(d);
+      log.innerHTML += `<div class="bub bot">${d.penjelasan.replace(/\n/g, "<br>")}<br><br><button class="btn btn-green btn-sm" onclick="bukaTab('jadwal')">Lihat Jadwal Baru ➔</button></div>`;
+    } else {
+      const btn = d.anggaran_minimum ? `<br><button class="btn btn-green btn-sm" style="margin-top:8px;" onclick="state.anggaran=${d.anggaran_minimum};syncUI();buatRencana();bukaTab('jadwal');">Naikkan ke ${rp(d.anggaran_minimum)}</button>` : "";
+      log.innerHTML += `<div class="bub warn">${d.pesan}${btn}</div>`;
+    }
+    log.scrollTop = log.scrollHeight;
+  }
+  function kirimChat() {
+    const i = document.getElementById("chat-inp");
+    if (!i.value.trim()) return;
+    const t = i.value.trim(); i.value = ""; kirimChatTeks(t);
+  }
+
+  /* ==================== PANDUAN, TUR & INFO PRESENTASI ==================== */
+  function toggleHelp() { document.getElementById("help-pop").classList.toggle("open"); }
+  const TUR = [
+    { tab: "jadwal", sel: "#tour-btns", t: "1. Scan Alat, Acak Jadwal & Unduh PDF 📷", d: "Atur alat masak & budget lewat tombol pink, klik ✨ Acak Jadwal untuk variasi baru, atau klik 📄 Unduh PDF untuk menyimpan jadwal." },
+    { tab: "jadwal", sel: "#tour-cal", t: "2. Jadwal 3 Slot per Hari 📅", d: "Sarapan, Siang, dan Malam tersusun rapi. Klik menu untuk lihat cara masaknya, atau klik 🔄 Tukar untuk ganti 1 menu." },
+    { tab: "resep", sel: "#tab-resep .btn-pink", t: "3. Foto Makanan Jadi Resep AI 📸", d: "Scan foto makanan favoritmu di sini. Kamu juga bisa edit atau hapus resep buatanmu langsung di daftar resep!" },
+    { tab: "profil", sel: "#tab-profil .prof-banner", t: "4. Profil Rumah Tangga & Favorit 👤", d: "Simpan nama, budget, alergi, dan alat dapurmu secara permanen di tab Profil Saya." },
+    { tab: "belanja", sel: "#pantry-chips", t: "5. Belanja & Coret Stok Dapur 🛒", d: "Tap bahan yang sudah ada di rumah agar otomatis tercoret dari total belanja, lalu salin ke WhatsApp." }
+  ];
+  let tIdx = 0;
+  function mulaiTur() {
+    tIdx = 0;
+    document.body.classList.add("in-tour");
+    document.getElementById("tour-ov").classList.add("open");
+    document.getElementById("tour-box").classList.add("open");
+    showTur();
+  }
+  function tutupTur() {
+    document.querySelectorAll(".tour-hi").forEach(e => e.classList.remove("tour-hi"));
+    document.body.classList.remove("in-tour");
+    document.getElementById("tour-ov").classList.remove("open");
+    document.getElementById("tour-box").classList.remove("open");
+  }
+  function geserTur(d) {
+    tIdx += d;
+    if (tIdx < 0) tIdx = 0;
+    if (tIdx >= TUR.length) { tutupTur(); return toast("🎉 Selamat mencoba SIMENU!"); }
+    showTur();
+  }
+  function showTur() {
+    document.querySelectorAll(".tour-hi").forEach(e => e.classList.remove("tour-hi"));
+    const s = TUR[tIdx]; bukaTab(s.tab);
+    document.getElementById("t-tag").innerText = `Langkah ${tIdx+1} / ${TUR.length}`;
+    document.getElementById("t-title").innerText = s.t;
+    document.getElementById("t-desc").innerText = s.d;
+    document.getElementById("t-prev").style.visibility = tIdx === 0 ? "hidden" : "visible";
+    document.getElementById("t-next").innerText = tIdx === TUR.length - 1 ? "Selesai ✓" : "Lanjut ➔";
+    setTimeout(() => {
+      const el = document.querySelector(s.sel);
+      if (el) {
+        el.classList.add("tour-hi");
+        el.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+    }, 150);
+  }
+
+  async function muatInfoSistem() {
+    const [h, a] = await Promise.all([apiFetch("/api/v1/health").then(r=>r.json()), apiFetch("/api/v1/audit?limit=5").then(r=>r.json())]);
+    const t = h.database?.tables || {};
+    document.getElementById("sys-info-box").innerHTML = `
+      <div>• <b>Mesin AI:</b> ${h.llm?.label || "AI SIMENU"}</div>
+      <div>• <b>Database Relasional:</b> ${h.database?.engine || "SQLite 3"} (<code>${h.database?.file || "simenu.db"}</code>) — ${t.recipes||0} resep, ${t.price_quotes||0} data harga, ${t.meal_plans||0} jadwal tersimpan, ${t.audit_logs||0} catatan riwayat.</div>
+      <div style="margin-top:6px;"><b>5 Aktivitas Terakhir:</b><br>${(a.logs||[]).map(l => `- ${l.event} (${new Date(l.ts*1000).toLocaleTimeString("id-ID")})`).join("<br>")}</div>`;
+  }
+
+  /* ==================== UNDUH JADWAL JADI PDF MENARIK ==================== */
+  function bukaPreviewPDF() {
+    if (!state.lastData || state.lastData.status !== "ok" || !state.lastData.schedule?.length) {
+      return toast("Belum ada jadwal makan aktif untuk diunduh.");
+    }
+    renderKontenPDF();
+    document.getElementById("pdf-modal").classList.add("open");
+  }
+
+  function tutupPreviewPDF() {
+    document.getElementById("pdf-modal").classList.remove("open");
+  }
+
+  function _formatQtyPDF(val) {
+    const num = Number(val || 0);
+    if (!num) return "";
+    return Number.isInteger(num) ? String(num) : (Math.round(num * 10) / 10).toString().replace(".", ",");
+  }
+
+  function bangunHTMLJadwalPDF(includeShop = true, includeRecipes = true) {
+    const d = state.lastData;
+    const v = d.verifier;
+    const sisa = Math.max(0, state.anggaran - v.total);
+    const faktorPorsi = (state.porsi || 2) / 2.0;
+    const tgl = new Date().toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
+    const alergiTxt = state.alergi.size ? Array.from(state.alergi).map(a => "No " + a.charAt(0).toUpperCase() + a.slice(1)).join(", ") : "Tanpa Pantangan";
+    const alatTxt = (state.alat_masak || ["wajan", "panci"]).map(a => a.replace("_", " ")).join(", ");
+
+    const rowsHtml = d.schedule.map((dy, idx) => {
+      const s = dy.slots.sarapan;
+      const l = dy.slots.makan_siang;
+      const m = dy.slots.makan_malam;
+      return `
+        <tr>
+          <td>
+            <div class="pdf-day-nm">${dy.day_name}</div>
+            <div class="pdf-day-idx">Hari ke-${idx + 1}</div>
+          </td>
+          <td>
+            <div class="pdf-dish">${s.nama}</div>
+            <div class="pdf-sub">⏱ ${s.menit} mnt • ${s.kcal} kkal • ${s.protein}g pro</div>
+            <div class="pdf-price-g">${rp(s.biaya)}</div>
+          </td>
+          <td>
+            <div class="pdf-dish">${l.nama}</div>
+            <div class="pdf-sub">⏱ ${l.menit} mnt • ${l.kcal} kkal • ${l.protein}g pro</div>
+            <div class="pdf-price-g">${rp(l.biaya)}</div>
+          </td>
+          <td>
+            <div class="pdf-dish">${m.nama}</div>
+            <div class="pdf-sub">⏱ ${m.menit} mnt • ${m.kcal} kkal • ${m.protein}g pro</div>
+            <div class="pdf-price-p">${rp(m.biaya)}</div>
+          </td>
+          <td style="text-align:right;">
+            <div style="font-weight:800;color:#15803d;font-size:11px;">${rp(dy.total_biaya)}</div>
+            <div class="pdf-sub">${dy.total_kcal} kkal</div>
+            <div class="pdf-sub">${dy.total_protein}g pro</div>
+          </td>
+        </tr>`;
+    }).join("");
+
+    let shopSection = "";
+    if (includeShop && d.daftar_belanja?.length) {
+      const grp = {};
+      d.daftar_belanja.forEach(it => (grp[it.kategori || "Lainnya"] ||= []).push(it));
+      const shopCards = Object.entries(grp).map(([kat, arr]) => {
+        const sub = arr.reduce((a, b) => a + (b.estimasi || 0), 0);
+        const listHtml = arr.map(i => `
+          <div class="pdf-shop-it">
+            <span>${i.checked ? "☑" : "☐"} <b>${i.bahan}</b> <span style="color:#6b8577;">(${i.qty} ${i.unit})</span></span>
+            <b style="color:#15803d;white-space:nowrap;">${i.estimasi ? rp(i.estimasi) : "-"}</b>
+          </div>`).join("");
+        return `
+          <div class="pdf-shop-card">
+            <div class="pdf-shop-cat"><span>${kat}</span><span>${rp(sub)}</span></div>
+            ${listHtml}
+          </div>`;
+      }).join("");
+
+      const totShop = d.daftar_belanja.reduce((a, b) => a + (b.estimasi || 0), 0);
+      shopSection = `
+        <div class="pdf-shop-sec">
+          <div class="pdf-shop-head">
+            <div>
+              <div style="font-size:16px;font-weight:800;color:#163022;">🛒 Daftar Belanja Mingguan</div>
+              <div style="font-size:11px;color:#4b6858;">Untuk ${state.hari} hari (${state.porsi} porsi) • Kanal: ${state.toko} • ${d.daftar_belanja.length} bahan</div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:10px;color:#6b8577;font-weight:700;">ESTIMASI BELANJA</div>
+              <div style="font-size:17px;font-weight:800;color:#db2777;">${rp(totShop)}</div>
+            </div>
+          </div>
+          <div class="pdf-shop-grid">${shopCards}</div>
+          <div class="pdf-foot">
+            <span>⚠️ Selalu periksa label kemasan untuk memastikan bebas alergen (${alergiTxt}).</span>
+            <span>SIMENU – Smart Intelligent Menu & Grocery Planner</span>
+          </div>
+        </div>`;
+    }
+
+    let recipesSection = "";
+    if (includeRecipes && d.schedule?.length) {
+      const daysRecipesHtml = d.schedule.map((dy, dIdx) => {
+        const slotCards = ["sarapan", "makan_siang", "makan_malam"].map(sk => {
+          const m = dy.slots[sk];
+          if (!m) return "";
+          const full = (state.allRecipes || []).find(r => (m.recipe_id && r.recipe_id === m.recipe_id) || r.nama === m.nama) || {};
+          const bahanArr = (m.bahan && m.bahan.length) ? m.bahan : (full.bahan || []);
+          const langkahArr = (m.langkah && m.langkah.length) ? m.langkah : (full.langkah || []);
+          const toolsArr = (m.alat_masak && m.alat_masak.length) ? m.alat_masak : (full.alat_masak || ["wajan"]);
+
+          const ingHtml = bahanArr.length
+            ? bahanArr.map(b => {
+                const scaled = _formatQtyPDF((b.qty || 0) * faktorPorsi);
+                return `<div class="pdf-ing-row"><span>• ${b.nama}</span><b>${scaled} ${b.unit || ""}</b></div>`;
+              }).join("")
+            : `<div class="pdf-ing-row"><span>Bahan rumahan standar (${state.porsi} porsi)</span></div>`;
+
+          const stepHtml = langkahArr.length
+            ? langkahArr.map((st, si) => `<div class="pdf-step-row"><b>${si + 1}.</b> ${st}</div>`).join("")
+            : `<div class="pdf-step-row"><b>1.</b> Siapkan bahan, bumbui sesuai selera, lalu masak hingga matang.</div>`;
+
+          const priceCls = sk === "makan_malam" ? "pdf-price-p" : "pdf-price-g";
+          return `
+            <div class="pdf-rec-card ${sk}">
+              <div class="pdf-rec-top">
+                <div class="pdf-rec-title-wrap">
+                  <span class="pdf-slot-tag ${sk}">${SLOT_LBL[sk]}</span>
+                  <span class="pdf-rec-name">${m.nama}</span>
+                </div>
+                <span class="${priceCls}" style="margin:0;white-space:nowrap;">${rp(m.biaya)}</span>
+              </div>
+              <div class="pdf-rec-meta">
+                ⏱ ${m.menit} menit &nbsp;•&nbsp; 🔥 ${m.kcal} kkal &nbsp;•&nbsp; 💪 ${m.protein}g protein &nbsp;•&nbsp; 🍽️ ${state.porsi} porsi &nbsp;•&nbsp; 🍳 Alat: ${toolsArr.map(t => t.replace("_", " ")).join(", ")}
+              </div>
+              <div class="pdf-rec-cols">
+                <div>
+                  <div class="pdf-col-ttl">Bahan (${state.porsi} Porsi)</div>
+                  ${ingHtml}
+                </div>
+                <div>
+                  <div class="pdf-col-ttl">Cara Memasak</div>
+                  ${stepHtml}
+                </div>
+              </div>
+            </div>`;
+        }).join("");
+
+        return `
+          <div class="pdf-rec-day-hdr">
+            <span>📅 ${dy.day_name} — Hari ke-${dIdx + 1}</span>
+            <span style="color:#16a34a;font-size:10.5px;">Total Hari: ${rp(dy.total_biaya)} • ${dy.total_kcal} kkal</span>
+          </div>
+          ${slotCards}`;
+      }).join("");
+
+      recipesSection = `
+        <div class="pdf-rec-sec">
+          <div class="pdf-rec-head">
+            <div>
+              <div style="font-size:16px;font-weight:800;color:#163022;">📖 Detail Resep & Cara Memasak</div>
+              <div style="font-size:11px;color:#4b6858;">Seluruh ${v.total_slot} menu dari jadwal ${state.hari} hari — takaran bahan sudah disesuaikan otomatis untuk <b>${state.porsi} porsi</b>.</div>
+            </div>
+            <div style="text-align:right;">
+              <div style="font-size:10px;color:#6b8577;font-weight:700;">TOTAL RESEP</div>
+              <div style="font-size:16px;font-weight:800;color:#16a34a;">${v.total_slot} Resep</div>
+            </div>
+          </div>
+          ${daysRecipesHtml}
+          <div class="pdf-foot">
+            <span>📖 Panduan memasak otomatis dari SIMENU untuk ${state.username || "Keluarga SIMENU"}.</span>
+            <span>SIMENU – Smart Intelligent Menu & Grocery Planner</span>
+          </div>
+        </div>`;
+    }
+
+    return `
+      <div class="pdf-sheet" id="pdf-sheet">
+        <div class="pdf-banner">
+          <div class="pdf-banner-top">
+            <div>
+              <h2 class="pdf-brand">🥗 SIMENU — Jadwal Makan Mingguan</h2>
+              <div class="pdf-meta">Disusun untuk <b>${state.username || "Keluarga SIMENU"}</b> • ${state.hari} Hari (${v.total_slot} Slot Makan) • ${state.porsi} Porsi • ${tgl}</div>
+            </div>
+            <div style="background:rgba(255,255,255,0.24);padding:5px 11px;border-radius:99px;font-size:10.5px;font-weight:800;white-space:nowrap;">
+              ✓ ${alergiTxt}
+            </div>
+          </div>
+          <div class="pdf-kpis">
+            <div class="pdf-kpi"><small>Estimasi Biaya</small><b>${rp(v.total)}</b></div>
+            <div class="pdf-kpi"><small>Budget / Hemat</small><b>Sisa ${rp(sisa)}</b></div>
+            <div class="pdf-kpi"><small>Gizi Harian / Porsi</small><b>${v.kcal_rata} kkal</b></div>
+            <div class="pdf-kpi"><small>Protein Harian</small><b>${v.protein_rata}g / hari</b></div>
+          </div>
+        </div>
+
+        <div class="pdf-note">
+          <b>💡 Catatan SIMENU:</b> ${d.penjelasan}<br>
+          <span style="color:#527060;"><b>🍳 Alat Masak:</b> ${alatTxt} &nbsp;•&nbsp; <b>🏪 Kanal Belanja:</b> ${state.toko}</span>
+        </div>
+
+        <table class="pdf-tbl">
+          <thead>
+            <tr>
+              <th class="th-hari">Hari</th>
+              <th class="th-sarapan">🌅 Sarapan</th>
+              <th class="th-siang">☀️ Makan Siang</th>
+              <th class="th-malam">🌙 Makan Malam</th>
+              <th class="th-tot">Total / Hari</th>
+            </tr>
+          </thead>
+          <tbody>${rowsHtml}</tbody>
+        </table>
+
+        <div class="pdf-foot">
+          <span>📌 Sumber estimasi harga: Panel Harga Bapanas & Survei Pasar Jabodetabek.</span>
+          <span>Dicetak dari Aplikasi SIMENU</span>
+        </div>
+
+        ${shopSection}
+        ${recipesSection}
+      </div>`;
+  }
+
+  function renderKontenPDF() {
+    const incShop = document.getElementById("pdf-inc-shop")?.checked ?? true;
+    const incRec = document.getElementById("pdf-inc-recipes")?.checked ?? true;
+    document.getElementById("pdf-sheet-container").innerHTML = bangunHTMLJadwalPDF(incShop, incRec);
+  }
+
+  async function unduhFilePDF() {
+    const sheet = document.getElementById("pdf-sheet");
+    if (!sheet) return;
+    const btn = document.getElementById("btn-dl-pdf");
+    const incRec = document.getElementById("pdf-inc-recipes")?.checked ?? true;
+    const safeName = (state.username || "SIMENU").replace(/[^a-zA-Z0-9]+/g, "_").replace(/^_|_$/g, "");
+    const fname = `Jadwal_dan_Resep_SIMENU_${safeName || "Mingguan"}.pdf`;
+
+    if (typeof html2pdf === "undefined") {
+      toast("Membuka mode Cetak / Simpan PDF...");
+      return cetakPDFHD();
+    }
+
+    btn.disabled = true; btn.innerText = "⏳ Membuat PDF...";
+    try {
+      const opt = {
+        margin: [8, 8, 8, 8],
+        filename: fname,
+        image: { type: "jpeg", quality: 0.95 },
+        html2canvas: { scale: incRec ? 1.6 : 2, useCORS: true, backgroundColor: "#ffffff", windowWidth: 820 },
+        jsPDF: { unit: "mm", format: "a4", orientation: "portrait" },
+        pagebreak: { mode: ["css", "legacy"], before: [".pdf-shop-sec", ".pdf-rec-sec"], avoid: [".pdf-rec-card", ".pdf-shop-card", "tr"] }
+      };
+      await html2pdf().set(opt).from(sheet).save();
+      toast(`✅ File "${fname}" berhasil diunduh!`);
+    } catch (e) {
+      toast("Beralih ke jendela Cetak / Simpan PDF HD...");
+      cetakPDFHD();
+    } finally {
+      btn.disabled = false; btn.innerText = "⬇️ Unduh PDF";
+    }
+  }
+
+  function cetakPDFHD() {
+    const incShop = document.getElementById("pdf-inc-shop")?.checked ?? true;
+    const incRec = document.getElementById("pdf-inc-recipes")?.checked ?? true;
+    const content = bangunHTMLJadwalPDF(incShop, incRec);
+    const styles = Array.from(document.querySelectorAll("style")).map(s => s.innerHTML).join("\n");
+    const w = window.open("", "_blank", "width=920,height=740");
+    if (!w) return toast("Izinkan pop-up browser untuk mencetak PDF HD.");
+    w.document.write(`<!DOCTYPE html><html lang="id"><head><meta charset="utf-8"><title>Jadwal & Resep SIMENU</title><style>
+      ${styles}
+      body { background: #fff !important; margin: 0; padding: 12px; -webkit-print-color-adjust: exact !important; print-color-adjust: exact !important; }
+      .pdf-sheet { box-shadow: none !important; width: 100% !important; max-width: 780px; padding: 8px !important; }
+      @page { size: A4 portrait; margin: 10mm; }
+    <\/style><\/head><body>${content}<script>window.onload = () => { setTimeout(() => { window.print(); }, 250); };<\/script><\/body><\/html>`);
+    w.document.close();
+  }
+
+  /* ==================== KONTROL 3 SESI AUTENTIKASI (MASUK / DAFTAR / TANPA DAFTAR) ==================== */
+  let isUpgradingGuest = false;
+
+  function showAuthErr(msg) {
+    const el = document.getElementById("auth-err");
+    if (!msg) { el.classList.remove("show"); el.innerText = ""; return; }
+    el.innerText = "⚠️ " + msg;
+    el.classList.add("show");
+  }
+
+  function pilihSesiAuth(tab) {
+    showAuthErr("");
+    ["login", "register", "guest"].forEach(k => {
+      document.getElementById("atab-" + k).classList.toggle("active", k === tab);
+      document.getElementById("apane-" + k).classList.toggle("active", k === tab);
+    });
+  }
+
+  function togglePw(id, btn) {
+    const inp = document.getElementById(id);
+    const show = inp.type === "password";
+    inp.type = show ? "text" : "password";
+    btn.innerText = show ? "🙈" : "👁️";
+  }
+
+  function tampilkanLayarAuth(defaultTab = "login", upgradeMode = false) {
+    isUpgradingGuest = upgradeMode;
+    document.getElementById("upgrade-note").style.display = upgradeMode ? "block" : "none";
+    document.getElementById("btn-batal-upgrade").style.display = upgradeMode ? "inline-block" : "none";
+    if (upgradeMode) document.getElementById("rg-nama").value = state.username === "Tamu SIMENU" ? "" : state.username;
+    pilihSesiAuth(defaultTab);
+    document.body.classList.add("in-auth");
+    document.getElementById("app-shell").style.display = "none";
+    document.getElementById("auth-screen").style.display = "flex";
+  }
+
+  function bukaUpgradeAkun() {
+    tampilkanLayarAuth("register", true);
+  }
+
+  function batalUpgrade() {
+    isUpgradingGuest = false;
+    document.body.classList.remove("in-auth");
+    document.getElementById("auth-screen").style.display = "none";
+    document.getElementById("app-shell").style.display = "flex";
+  }
+
+  async function masukKeAplikasi(authData) {
+    if (authData.token) {
+      state.token = authData.token;
+      localStorage.setItem("simenu_token", authData.token);
+    }
+    if (authData.user) {
+      state.username = authData.user.username || "Keluarga SIMENU";
+      state.email = authData.user.email || "";
+      state.is_guest = Boolean(authData.user.is_guest);
+    }
+    const pf = authData.profile || {};
+    if (pf.porsi) {
+      state.porsi = pf.porsi; state.anggaran = pf.anggaran;
+      state.hari = pf.hari; state.alergi = new Set(pf.alergi || ["udang"]);
+      state.tmax = pf.tmax || 40; state.toko = pf.toko || "Pasar & Minimarket";
+      state.alat_masak = pf.alat_masak || ["wajan", "panci", "ulekan"];
+    }
+    state.pantry = authData.pantry || {};
+
+    isUpgradingGuest = false;
+    document.body.classList.remove("in-auth");
+    document.getElementById("auth-screen").style.display = "none";
+    document.getElementById("app-shell").style.display = "flex";
+    bukaTab("jadwal");
+    syncUI();
+
+    try {
+      const h = await (await apiFetch("/api/v1/health")).json();
+      const on = Boolean(h.llm?.provider && h.llm.provider !== "fallback");
+      document.getElementById("ai-status-pill").innerText = on ? `🟢 ${h.llm.label}` : "🌸 Mode Offline";
+    } catch (e) {}
+
+    muatDaftarBahanPantry();
+    await muatResep();
+
+    // Muat ulang riwayat chat pengguna dari database
+    try {
+      const mRes = await (await apiFetch("/api/v1/messages?limit=20")).json();
+      const chatLog = document.getElementById("chat-log");
+      if (chatLog) {
+        chatLog.innerHTML = `<div class="bub bot">Hai <b>${state.username}</b>! Aku <b>SIMENU</b> 🥗💗 Mau ubah jadwal makan, atur budget, atau tanya pengganti bahan masakan? Ketik aja di bawah!</div>`;
+        (mRes.messages || []).forEach(msg => {
+          const cls = msg.role === "user" ? "user" : "bot";
+          chatLog.innerHTML += `<div class="bub ${cls}">${String(msg.content || "").replace(/\n/g, "<br>")}</div>`;
+        });
+        chatLog.scrollTop = chatLog.scrollHeight;
+      }
+    } catch (e) {}
+
+    // Muat jadwal terakhir tersimpan (jika ada), agar tidak berubah sendiri saat refresh/login ulang
+    let restored = false;
+    try {
+      const lp = await (await apiFetch("/api/v1/plan/latest")).json();
+      if (lp.found && lp.status === "ok" && lp.schedule?.length) {
+        state.lastData = lp;
+        renderJadwal(lp);
+        restored = true;
+      }
+    } catch (e) {}
+    if (!restored) {
+      await buatRencana(true);
+    }
+  }
+
+  async function submitLogin() {
+    showAuthErr("");
+    const identifier = document.getElementById("lg-ident").value.trim();
+    const password = document.getElementById("lg-pw").value;
+    if (!identifier || !password) return showAuthErr("Isi email/nama pengguna dan kata sandi dulu ya.");
+    const btn = document.getElementById("btn-login");
+    btn.disabled = true; btn.innerText = "Memeriksa...";
+    try {
+      const res = await fetch("/api/v1/auth/login", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ identifier, password })
+      });
+      const d = await res.json();
+      if (!res.ok) return showAuthErr(d.detail || "Gagal masuk, periksa email & kata sandi.");
+      document.getElementById("lg-pw").value = "";
+      await masukKeAplikasi(d);
+      toast(`👋 Halo kembali, ${d.user.username}!`);
+    } catch (e) {
+      showAuthErr("Tidak bisa terhubung ke server.");
+    } finally { btn.disabled = false; btn.innerText = "🔑 Masuk Sekarang"; }
+  }
+
+  async function submitRegister() {
+    showAuthErr("");
+    const username = document.getElementById("rg-nama").value.trim();
+    const email = document.getElementById("rg-email").value.trim();
+    const password = document.getElementById("rg-pw").value;
+    const pw2 = document.getElementById("rg-pw2").value;
+    if (username.length < 2) return showAuthErr("Masukkan nama minimal 2 huruf.");
+    if (!email.includes("@")) return showAuthErr("Masukkan alamat email yang valid.");
+    if (password.length < 6) return showAuthErr("Kata sandi minimal 6 karakter.");
+    if (password !== pw2) return showAuthErr("Konfirmasi kata sandi tidak sama.");
+
+    const btn = document.getElementById("btn-reg");
+    btn.disabled = true; btn.innerText = "Mendaftarkan...";
+    try {
+      const res = await apiFetch("/api/v1/auth/register", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username, email, password })
+      });
+      const d = await res.json();
+      if (!res.ok) return showAuthErr(d.detail || "Gagal mendaftar akun.");
+      document.getElementById("rg-pw").value = "";
+      document.getElementById("rg-pw2").value = "";
+      await masukKeAplikasi(d);
+      toast(`🎉 Akun ${d.user.username} berhasil terdaftar!`);
+    } catch (e) {
+      showAuthErr("Tidak bisa terhubung ke server.");
+    } finally { btn.disabled = false; btn.innerText = "✨ Daftar & Mulai"; }
+  }
+
+  async function masukTanpaDaftar() {
+    showAuthErr("");
+    const nm = (document.getElementById("gs-nama")?.value || "").trim() || "Tamu SIMENU";
+    const btn = document.getElementById("btn-guest");
+    if (btn) { btn.disabled = true; btn.innerText = "Menyiapkan..."; }
+    try {
+      const res = await fetch("/api/v1/auth/guest", {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ username: nm })
+      });
+      const d = await res.json();
+      if (!res.ok) return showAuthErr("Gagal masuk Mode Tamu.");
+      await masukKeAplikasi(d);
+      toast(`🚀 Selamat datang, ${d.user.username}!`);
+    } catch (e) {
+      showAuthErr("Tidak bisa terhubung ke server.");
+    } finally { if (btn) { btn.disabled = false; btn.innerText = "🚀 Langsung Masuk Sekarang"; } }
+  }
+
+  async function logoutAkun() {
+    if (!confirm("Keluar dari sesi saat ini dan kembali ke halaman Masuk?")) return;
+    try { await apiFetch("/api/v1/auth/logout", { method: "POST" }); } catch (e) {}
+    state.token = "";
+    state.lastData = null;
+    localStorage.removeItem("simenu_token");
+    tampilkanLayarAuth("login", false);
+    toast("👋 Berhasil keluar.");
+  }
+
+  window.onload = async () => {
+    applyTheme(localStorage.getItem("simenu_theme") || "light");
+    if (state.token) {
+      try {
+        const res = await apiFetch("/api/v1/auth/me");
+        const d = await res.json();
+        if (d.authenticated && d.user) {
+          await masukKeAplikasi(d);
+          return;
+        }
+      } catch (e) {}
+      state.token = "";
+      localStorage.removeItem("simenu_token");
+    }
+    tampilkanLayarAuth("login", false);
+  };
+</script>
+</body>
+</html>
