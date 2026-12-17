@@ -1,3 +1,11 @@
+---
+title: SIMENU
+emoji: 🥗
+colorFrom: green
+colorTo: pink
+sdk: docker
+app_port: 7860
+---
 # SIMENU v3.8 – Smart Intelligent Menu & Grocery Planner
 Kelompok 6 – Kelas F5A5 – Mata Kuliah Kecerdasan Buatan, Universitas Bhayangkara Jakarta Raya
 
