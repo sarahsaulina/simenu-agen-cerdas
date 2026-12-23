@@ -1,0 +1,18 @@
+[
+  {
+    "nama": "ayam madu",
+    "cost": 25000,
+    "pref": 3,
+    "alergen": [],
+    "menit": 30,
+    "kcal": 480,
+    "protein": 25,
+    "protein_utama": "ayam",
+    "bahan": [],
+    "langkah": [
+      "Siapkan bahan.",
+      "Masak hingga matang dan sajikan."
+    ],
+    "sumber_resep": "Resep Pribadi Pengguna"
+  }
+]

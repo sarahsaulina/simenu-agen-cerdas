@@ -1,0 +1,290 @@
+{
+  "beras": {
+    "harga": 15000,
+    "per": 1000,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "minyak & bumbu": {
+    "harga": 20000,
+    "per": 10,
+    "unit": "paket",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "bawang merah": {
+    "harga": 10000,
+    "per": 250,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "bawang putih": {
+    "harga": 11000,
+    "per": 250,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "cabai merah": {
+    "harga": 14000,
+    "per": 250,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "kecap manis": {
+    "harga": 18000,
+    "per": 600,
+    "unit": "ml",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.95
+  },
+  "santan instan": {
+    "harga": 4500,
+    "per": 65,
+    "unit": "ml",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.95
+  },
+  "tepung bumbu": {
+    "harga": 6500,
+    "per": 200,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "tomat": {
+    "harga": 6000,
+    "per": 250,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "bayam": {
+    "harga": 5000,
+    "per": 2,
+    "unit": "ikat",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "kangkung": {
+    "harga": 6000,
+    "per": 2,
+    "unit": "ikat",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "buncis": {
+    "harga": 7500,
+    "per": 250,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "wortel": {
+    "harga": 8000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "kol": {
+    "harga": 6000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "kacang panjang": {
+    "harga": 6000,
+    "per": 250,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "labu siam": {
+    "harga": 5000,
+    "per": 300,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "ayam potong": {
+    "harga": 38000,
+    "per": 1000,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "ikan nila": {
+    "harga": 20000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "ikan kembung": {
+    "harga": 22000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "ikan tongkol": {
+    "harga": 21000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "telur ayam": {
+    "harga": 19000,
+    "per": 10,
+    "unit": "butir",
+    "kategori": "Protein & Telur",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "tempe": {
+    "harga": 10000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "tahu": {
+    "harga": 12000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "daging sapi": {
+    "harga": 68000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "udang": {
+    "harga": 45000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Protein & Telur",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.85
+  },
+  "roti tawar": {
+    "harga": 14000,
+    "per": 10,
+    "unit": "lembar",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.95
+  },
+  "oatmeal": {
+    "harga": 18000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.95
+  },
+  "pisang": {
+    "harga": 12000,
+    "per": 6,
+    "unit": "buah",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  },
+  "bihun": {
+    "harga": 6000,
+    "per": 200,
+    "unit": "g",
+    "kategori": "Bumbu & Pokok",
+    "sumber": "Survei Minimarket Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.95
+  },
+  "sawi hijau": {
+    "harga": 4000,
+    "per": 1,
+    "unit": "ikat",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.88
+  },
+  "tauge": {
+    "harga": 4000,
+    "per": 200,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Survei Pasar Jabodetabek",
+    "tanggal": "2026-11-29",
+    "confidence": 0.88
+  },
+  "kentang": {
+    "harga": 10000,
+    "per": 500,
+    "unit": "g",
+    "kategori": "Sayur & Buah",
+    "sumber": "Panel Harga Bapanas / Pasar",
+    "tanggal": "2026-11-29",
+    "confidence": 0.9
+  }
+}
