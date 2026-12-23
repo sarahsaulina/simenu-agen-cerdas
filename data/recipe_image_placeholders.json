@@ -1,0 +1,410 @@
+[
+  {
+    "recipe_id": "R001",
+    "nama": "Ayam Goreng Kecap",
+    "target_file": "frontend/assets/recipes/r001.jpg",
+    "current_placeholder": "frontend/assets/recipes/r001.svg"
+  },
+  {
+    "recipe_id": "R002",
+    "nama": "The Best Ayam Goreng Mentega",
+    "target_file": "frontend/assets/recipes/r002.jpg",
+    "current_placeholder": "frontend/assets/recipes/r002.svg"
+  },
+  {
+    "recipe_id": "R003",
+    "nama": "Ayam Kecap Manis Cabai",
+    "target_file": "frontend/assets/recipes/r003.jpg",
+    "current_placeholder": "frontend/assets/recipes/r003.svg"
+  },
+  {
+    "recipe_id": "R004",
+    "nama": "Ayam Goreng Mentega",
+    "target_file": "frontend/assets/recipes/r004.jpg",
+    "current_placeholder": "frontend/assets/recipes/r004.svg"
+  },
+  {
+    "recipe_id": "R005",
+    "nama": "Ayam geprek bensu kw endess",
+    "target_file": "frontend/assets/recipes/r005.jpg",
+    "current_placeholder": "frontend/assets/recipes/r005.svg"
+  },
+  {
+    "recipe_id": "R006",
+    "nama": "Ayam Rica-rica",
+    "target_file": "frontend/assets/recipes/r006.jpg",
+    "current_placeholder": "frontend/assets/recipes/r006.svg"
+  },
+  {
+    "recipe_id": "R007",
+    "nama": "Ayam Geprek Sambal Korek",
+    "target_file": "frontend/assets/recipes/r007.jpg",
+    "current_placeholder": "frontend/assets/recipes/r007.svg"
+  },
+  {
+    "recipe_id": "R008",
+    "nama": "Ayam Kecap Pedas Manis Cabe Hijau",
+    "target_file": "frontend/assets/recipes/r008.jpg",
+    "current_placeholder": "frontend/assets/recipes/r008.svg"
+  },
+  {
+    "recipe_id": "R009",
+    "nama": "Ayam Goreng Lengkuas",
+    "target_file": "frontend/assets/recipes/r009.jpg",
+    "current_placeholder": "frontend/assets/recipes/r009.svg"
+  },
+  {
+    "recipe_id": "R010",
+    "nama": "Sup ayam soun",
+    "target_file": "frontend/assets/recipes/r010.jpg",
+    "current_placeholder": "frontend/assets/recipes/r010.svg"
+  },
+  {
+    "recipe_id": "R011",
+    "nama": "Tempe isi Sambel",
+    "target_file": "frontend/assets/recipes/r011.jpg",
+    "current_placeholder": "frontend/assets/recipes/r011.svg"
+  },
+  {
+    "recipe_id": "R012",
+    "nama": "Tempe Orek Basah",
+    "target_file": "frontend/assets/recipes/r012.jpg",
+    "current_placeholder": "frontend/assets/recipes/r012.svg"
+  },
+  {
+    "recipe_id": "R013",
+    "nama": "Keripik Tempe Sagu Tani",
+    "target_file": "frontend/assets/recipes/r013.jpg",
+    "current_placeholder": "frontend/assets/recipes/r013.svg"
+  },
+  {
+    "recipe_id": "R014",
+    "nama": "Tumis Tempe Kemangi",
+    "target_file": "frontend/assets/recipes/r014.jpg",
+    "current_placeholder": "frontend/assets/recipes/r014.svg"
+  },
+  {
+    "recipe_id": "R015",
+    "nama": "Orek Tempe Basah",
+    "target_file": "frontend/assets/recipes/r015.jpg",
+    "current_placeholder": "frontend/assets/recipes/r015.svg"
+  },
+  {
+    "recipe_id": "R016",
+    "nama": "Tempe Kemul",
+    "target_file": "frontend/assets/recipes/r016.jpg",
+    "current_placeholder": "frontend/assets/recipes/r016.svg"
+  },
+  {
+    "recipe_id": "R017",
+    "nama": "Tahu Tempe Bacem",
+    "target_file": "frontend/assets/recipes/r017.jpg",
+    "current_placeholder": "frontend/assets/recipes/r017.svg"
+  },
+  {
+    "recipe_id": "R018",
+    "nama": "Tempe Goreng Pedas Manis",
+    "target_file": "frontend/assets/recipes/r018.jpg",
+    "current_placeholder": "frontend/assets/recipes/r018.svg"
+  },
+  {
+    "recipe_id": "R019",
+    "nama": "Oseng Tempe Gembus",
+    "target_file": "frontend/assets/recipes/r019.jpg",
+    "current_placeholder": "frontend/assets/recipes/r019.svg"
+  },
+  {
+    "recipe_id": "R020",
+    "nama": "Tahu cabe garam",
+    "target_file": "frontend/assets/recipes/r020.jpg",
+    "current_placeholder": "frontend/assets/recipes/r020.svg"
+  },
+  {
+    "recipe_id": "R021",
+    "nama": "Tahu crispy",
+    "target_file": "frontend/assets/recipes/r021.jpg",
+    "current_placeholder": "frontend/assets/recipes/r021.svg"
+  },
+  {
+    "recipe_id": "R022",
+    "nama": "Tahu Gejrot Cirebon",
+    "target_file": "frontend/assets/recipes/r022.jpg",
+    "current_placeholder": "frontend/assets/recipes/r022.svg"
+  },
+  {
+    "recipe_id": "R023",
+    "nama": "Tumis Tahu Toge Sawi Hijau",
+    "target_file": "frontend/assets/recipes/r023.jpg",
+    "current_placeholder": "frontend/assets/recipes/r023.svg"
+  },
+  {
+    "recipe_id": "R024",
+    "nama": "Tahu Bacem",
+    "target_file": "frontend/assets/recipes/r024.jpg",
+    "current_placeholder": "frontend/assets/recipes/r024.svg"
+  },
+  {
+    "recipe_id": "R025",
+    "nama": "Sambal goreng kentang+tahu",
+    "target_file": "frontend/assets/recipes/r025.jpg",
+    "current_placeholder": "frontend/assets/recipes/r025.svg"
+  },
+  {
+    "recipe_id": "R026",
+    "nama": "Tahu terbalik",
+    "target_file": "frontend/assets/recipes/r026.jpg",
+    "current_placeholder": "frontend/assets/recipes/r026.svg"
+  },
+  {
+    "recipe_id": "R027",
+    "nama": "Bola tahu rambutan",
+    "target_file": "frontend/assets/recipes/r027.jpg",
+    "current_placeholder": "frontend/assets/recipes/r027.svg"
+  },
+  {
+    "recipe_id": "R028",
+    "nama": "Tahu Kulit Goreng Gurih",
+    "target_file": "frontend/assets/recipes/r028.jpg",
+    "current_placeholder": "frontend/assets/recipes/r028.svg"
+  },
+  {
+    "recipe_id": "R029",
+    "nama": "Tenggiri kuah asam pedas",
+    "target_file": "frontend/assets/recipes/r029.jpg",
+    "current_placeholder": "frontend/assets/recipes/r029.svg"
+  },
+  {
+    "recipe_id": "R030",
+    "nama": "Pindang Tongkol Suwir Sambal Matah",
+    "target_file": "frontend/assets/recipes/r030.jpg",
+    "current_placeholder": "frontend/assets/recipes/r030.svg"
+  },
+  {
+    "recipe_id": "R031",
+    "nama": "Ikan nila kuah pindang",
+    "target_file": "frontend/assets/recipes/r031.jpg",
+    "current_placeholder": "frontend/assets/recipes/r031.svg"
+  },
+  {
+    "recipe_id": "R032",
+    "nama": "Tongkol&Jengkol Balado",
+    "target_file": "frontend/assets/recipes/r032.jpg",
+    "current_placeholder": "frontend/assets/recipes/r032.svg"
+  },
+  {
+    "recipe_id": "R033",
+    "nama": "Mujair Oseng Cabe",
+    "target_file": "frontend/assets/recipes/r033.jpg",
+    "current_placeholder": "frontend/assets/recipes/r033.svg"
+  },
+  {
+    "recipe_id": "R034",
+    "nama": "Pizza Tuna Jagung",
+    "target_file": "frontend/assets/recipes/r034.jpg",
+    "current_placeholder": "frontend/assets/recipes/r034.svg"
+  },
+  {
+    "recipe_id": "R035",
+    "nama": "Lele Goreng",
+    "target_file": "frontend/assets/recipes/r035.jpg",
+    "current_placeholder": "frontend/assets/recipes/r035.svg"
+  },
+  {
+    "recipe_id": "R036",
+    "nama": "Pindang tongkol suwir pedas",
+    "target_file": "frontend/assets/recipes/r036.jpg",
+    "current_placeholder": "frontend/assets/recipes/r036.svg"
+  },
+  {
+    "recipe_id": "R037",
+    "nama": "Telur crispy",
+    "target_file": "frontend/assets/recipes/r037.jpg",
+    "current_placeholder": "frontend/assets/recipes/r037.svg"
+  },
+  {
+    "recipe_id": "R038",
+    "nama": "Tauco telor ceplok",
+    "target_file": "frontend/assets/recipes/r038.jpg",
+    "current_placeholder": "frontend/assets/recipes/r038.svg"
+  },
+  {
+    "recipe_id": "R039",
+    "nama": "Cah Timun Telur",
+    "target_file": "frontend/assets/recipes/r039.jpg",
+    "current_placeholder": "frontend/assets/recipes/r039.svg"
+  },
+  {
+    "recipe_id": "R040",
+    "nama": "Cheese Egg Toast",
+    "target_file": "frontend/assets/recipes/r040.jpg",
+    "current_placeholder": "frontend/assets/recipes/r040.svg"
+  },
+  {
+    "recipe_id": "R041",
+    "nama": "Pindang TELUR",
+    "target_file": "frontend/assets/recipes/r041.jpg",
+    "current_placeholder": "frontend/assets/recipes/r041.svg"
+  },
+  {
+    "recipe_id": "R042",
+    "nama": "Tumis Brokoli Tahu Telur Jamur",
+    "target_file": "frontend/assets/recipes/r042.jpg",
+    "current_placeholder": "frontend/assets/recipes/r042.svg"
+  },
+  {
+    "recipe_id": "R043",
+    "nama": "Cah Toge dan Telur Dadar",
+    "target_file": "frontend/assets/recipes/r043.jpg",
+    "current_placeholder": "frontend/assets/recipes/r043.svg"
+  },
+  {
+    "recipe_id": "R044",
+    "nama": "Seblak telor",
+    "target_file": "frontend/assets/recipes/r044.jpg",
+    "current_placeholder": "frontend/assets/recipes/r044.svg"
+  },
+  {
+    "recipe_id": "R045",
+    "nama": "Bakso sapi kenyal Tanpa pengawet",
+    "target_file": "frontend/assets/recipes/r045.jpg",
+    "current_placeholder": "frontend/assets/recipes/r045.svg"
+  },
+  {
+    "recipe_id": "R046",
+    "nama": "Tofu & Beef Bowl - Gyudon Super Healthy",
+    "target_file": "frontend/assets/recipes/r046.jpg",
+    "current_placeholder": "frontend/assets/recipes/r046.svg"
+  },
+  {
+    "recipe_id": "R047",
+    "nama": "Simple Dry Gyudon - Sapi iris kering",
+    "target_file": "frontend/assets/recipes/r047.jpg",
+    "current_placeholder": "frontend/assets/recipes/r047.svg"
+  },
+  {
+    "recipe_id": "R048",
+    "nama": "Kikil sapi bumbu urap",
+    "target_file": "frontend/assets/recipes/r048.jpg",
+    "current_placeholder": "frontend/assets/recipes/r048.svg"
+  },
+  {
+    "recipe_id": "R049",
+    "nama": "Udang Bakar",
+    "target_file": "frontend/assets/recipes/r049.jpg",
+    "current_placeholder": "frontend/assets/recipes/r049.svg"
+  },
+  {
+    "recipe_id": "R050",
+    "nama": "Udang Asam Pedas",
+    "target_file": "frontend/assets/recipes/r050.jpg",
+    "current_placeholder": "frontend/assets/recipes/r050.svg"
+  },
+  {
+    "recipe_id": "R051",
+    "nama": "Sambal Goreng Udang Lokio",
+    "target_file": "frontend/assets/recipes/r051.jpg",
+    "current_placeholder": "frontend/assets/recipes/r051.svg"
+  },
+  {
+    "recipe_id": "R052",
+    "nama": "Peyek udang",
+    "target_file": "frontend/assets/recipes/r052.jpg",
+    "current_placeholder": "frontend/assets/recipes/r052.svg"
+  },
+  {
+    "recipe_id": "S001",
+    "nama": "Oatmeal Pisang Hangat",
+    "target_file": "frontend/assets/recipes/s001.jpg",
+    "current_placeholder": "frontend/assets/recipes/s001.svg"
+  },
+  {
+    "recipe_id": "S002",
+    "nama": "Bubur Ayam Kampung Praktis",
+    "target_file": "frontend/assets/recipes/s002.jpg",
+    "current_placeholder": "frontend/assets/recipes/s002.svg"
+  },
+  {
+    "recipe_id": "S003",
+    "nama": "Roti Bakar Telur Orak-Arik",
+    "target_file": "frontend/assets/recipes/s003.jpg",
+    "current_placeholder": "frontend/assets/recipes/s003.svg"
+  },
+  {
+    "recipe_id": "S004",
+    "nama": "Orak-Arik Tahu Bayam",
+    "target_file": "frontend/assets/recipes/s004.jpg",
+    "current_placeholder": "frontend/assets/recipes/s004.svg"
+  },
+  {
+    "recipe_id": "S005",
+    "nama": "Bihun Goreng Sayur Tahu",
+    "target_file": "frontend/assets/recipes/s005.jpg",
+    "current_placeholder": "frontend/assets/recipes/s005.svg"
+  },
+  {
+    "recipe_id": "S006",
+    "nama": "Nasi Uduk Tempe Orek Pagi",
+    "target_file": "frontend/assets/recipes/s006.jpg",
+    "current_placeholder": "frontend/assets/recipes/s006.svg"
+  },
+  {
+    "recipe_id": "S007",
+    "nama": "Telur Dadar Bayam Wortel",
+    "target_file": "frontend/assets/recipes/s007.jpg",
+    "current_placeholder": "frontend/assets/recipes/s007.svg"
+  },
+  {
+    "recipe_id": "S008",
+    "nama": "Tumis Tauge Tahu Putih",
+    "target_file": "frontend/assets/recipes/s008.jpg",
+    "current_placeholder": "frontend/assets/recipes/s008.svg"
+  },
+  {
+    "recipe_id": "S009",
+    "nama": "Sup Ayam Wortel Hangat",
+    "target_file": "frontend/assets/recipes/s009.jpg",
+    "current_placeholder": "frontend/assets/recipes/s009.svg"
+  },
+  {
+    "recipe_id": "S010",
+    "nama": "Tempe Penyet Sambal Tomat",
+    "target_file": "frontend/assets/recipes/s010.jpg",
+    "current_placeholder": "frontend/assets/recipes/s010.svg"
+  },
+  {
+    "recipe_id": "S011",
+    "nama": "Nasi Goreng Kampung Ayam",
+    "target_file": "frontend/assets/recipes/s011.jpg",
+    "current_placeholder": "frontend/assets/recipes/s011.svg"
+  },
+  {
+    "recipe_id": "S012",
+    "nama": "Roti Panggang Pisang Oat",
+    "target_file": "frontend/assets/recipes/s012.jpg",
+    "current_placeholder": "frontend/assets/recipes/s012.svg"
+  },
+  {
+    "recipe_id": "S013",
+    "nama": "Tumis Buncis Tempe Sarapan",
+    "target_file": "frontend/assets/recipes/s013.jpg",
+    "current_placeholder": "frontend/assets/recipes/s013.svg"
+  },
+  {
+    "recipe_id": "S014",
+    "nama": "Sup Tahu Sawi Bening",
+    "target_file": "frontend/assets/recipes/s014.jpg",
+    "current_placeholder": "frontend/assets/recipes/s014.svg"
+  },
+  {
+    "recipe_id": "S015",
+    "nama": "Nasi Tim Ayam Jamur Simpel",
+    "target_file": "frontend/assets/recipes/s015.jpg",
+    "current_placeholder": "frontend/assets/recipes/s015.svg"
+  },
+  {
+    "recipe_id": "S016",
+    "nama": "Perkedel Kentang Tahu Pagi",
+    "target_file": "frontend/assets/recipes/s016.jpg",
+    "current_placeholder": "frontend/assets/recipes/s016.svg"
+  }
+]

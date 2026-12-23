@@ -98,39 +98,56 @@ def test_golden_set_100_profil_sintetis():
 
 def test_auth_3_sesi_daftar_login_dan_tanpa_daftar():
     """Uji 3 Sesi Masuk: Daftar, Login, Langsung Masuk Tanpa Daftar (Tamu), Upgrade & Logout."""
-    import uuid
-    suf = uuid.uuid4().hex[:6]
-    email_reg = f"sarah.{suf}@simenu.id"
-    email_up = f"member.{suf}@simenu.id"
+    test_emails = ("sarah.test@simenu.id", "member.baru@simenu.id")
 
-    # 1. Sesi Daftar (Registrasi)
-    reg, err = db.register_user("Sarah Test", email_reg, "rahasia123")
-    assert err is None and reg["token"] and reg["user"]["is_guest"] is False
-    # Cek email duplikat ditolak
-    reg_dup, err_dup = db.register_user("Sarah 2", email_reg, "rahasia123")
-    assert reg_dup is None and err_dup is not None
+    def _cleanup_test_users():
+        try:
+            db.init_db()
+            conn = db.get_conn()
+            placeholder = "%s" if db.is_mysql() else "?"
+            for email in test_emails:
+                row = db._fetchone(conn, f"SELECT user_id FROM users WHERE LOWER(email) = {placeholder}", (email.lower(),))
+                if row:
+                    uid = row["user_id"] if isinstance(row, dict) else row[0]
+                    for tbl in ("sessions", "household_profiles", "user_favorites", "meal_plans", "shopping_items", "users"):
+                        try:
+                            db._exec(conn, f"DELETE FROM {tbl} WHERE user_id = {placeholder}", (uid,))
+                        except Exception:
+                            pass
+            conn.commit()
+            conn.close()
+        except Exception:
+            pass
 
-    # 2. Sesi Login (Masuk)
-    bad, bad_err = db.login_user(email_reg, "salahpassword")
-    assert bad is None and bad_err is not None
-    ok_lg, lg_err = db.login_user(email_reg, "rahasia123")
-    assert lg_err is None and ok_lg["user"]["username"] == "Sarah Test"
-    assert db.get_user_by_token(ok_lg["token"])["email"] == email_reg
+    _cleanup_test_users()
+    try:
+            # 1. Sesi Daftar (Registrasi)
+            reg, err = db.register_user("Sarah Test", "sarah.test@simenu.id", "rahasia123")
+            assert err is None and reg["token"] and reg["user"]["is_guest"] is False
+            # Cek email duplikat ditolak
+            reg_dup, err_dup = db.register_user("Sarah 2", "sarah.test@simenu.id", "rahasia123")
+            assert reg_dup is None and err_dup is not None
 
-    # 3. Sesi Langsung Masuk Tanpa Daftar (Mode Tamu) + Upgrade ke Akun Permanen
-    guest = db.create_guest_session("Pengunjung Kilat")
-    assert guest["user"]["is_guest"] is True and guest["token"]
-    db.save_profile(
-        {"username": "Pengunjung Kilat", "porsi": 4, "anggaran": 450000, "hari": 5, "alergi": ["udang"], "tmax": 30, "toko": "Alfamart", "alat_masak": ["wajan", "panci"]},
-        user_id=guest["user"]["user_id"],
-    )
-    up, up_err = db.register_user("Pengunjung Jadi Member", email_up, "aman1234", upgrade_from_user_id=guest["user"]["user_id"])
-    assert up_err is None and up["user"]["is_guest"] is False and up["profile"]["porsi"] == 4
+            # 2. Sesi Login (Masuk)
+            bad, bad_err = db.login_user("sarah.test@simenu.id", "salahpassword")
+            assert bad is None and bad_err is not None
+            ok_lg, lg_err = db.login_user("sarah.test@simenu.id", "rahasia123")
+            assert lg_err is None and ok_lg["user"]["username"] == "Sarah Test"
+            assert db.get_user_by_token(ok_lg["token"])["email"] == "sarah.test@simenu.id"
 
-    # 4. Logout
-    db.logout_token(up["token"])
-    assert db.get_user_by_token(up["token"]) is None
+            # 3. Sesi Langsung Masuk Tanpa Daftar (Mode Tamu) + Upgrade ke Akun Permanen
+            guest = db.create_guest_session("Pengunjung Kilat")
+            assert guest["user"]["is_guest"] is True and guest["token"]
+            db.save_profile({"username": "Pengunjung Kilat", "porsi": 4, "anggaran": 450000, "hari": 5, "alergi": ["udang"], "tmax": 30, "toko": "Alfamart", "alat_masak": ["wajan", "panci"]}, user_id=guest["user"]["user_id"])
+            up, up_err = db.register_user("Pengunjung Jadi Member", "member.baru@simenu.id", "aman1234", upgrade_from_user_id=guest["user"]["user_id"])
+            assert up_err is None and up["user"]["is_guest"] is False and up["profile"]["porsi"] == 4
 
+            # 4. Logout
+            db.logout_token(up["token"])
+            assert db.get_user_by_token(up["token"]) is None
+
+    finally:
+        _cleanup_test_users()
 
 def test_restore_jadwal_terakhir_dan_format_rupiah():
     """Uji v3.8: Jadwal terakhir tersimpan & bisa dimuat ulang + format Rupiah AI rapi bertitik."""

@@ -1,0 +1,22 @@
+[
+  "tests/test_core.py::test_auth_3_sesi_daftar_login_dan_tanpa_daftar",
+  "tests/test_core.py::test_chat_qa_dan_ekstraksi_nlu",
+  "tests/test_core.py::test_database_sqlite_sesuai_proposal",
+  "tests/test_core.py::test_golden_set_100_profil_sintetis",
+  "tests/test_core.py::test_guardrail_adversarial_medis_dan_injection",
+  "tests/test_core.py::test_guardrail_medis_ekstrem_dan_injection",
+  "tests/test_core.py::test_orchestrator_ekstraksi_bahasa_alami",
+  "tests/test_core.py::test_pantry_dan_rag",
+  "tests/test_core.py::test_pantry_pengurangan_stok",
+  "tests/test_core.py::test_rag_retrieval_dan_filter_alergi",
+  "tests/test_core.py::test_restore_jadwal_terakhir_dan_format_rupiah",
+  "tests/test_core.py::test_skenario_a",
+  "tests/test_core.py::test_skenario_a_normal",
+  "tests/test_core.py::test_skenario_a_normal_3slot",
+  "tests/test_core.py::test_skenario_b_alergi_telur",
+  "tests/test_core.py::test_skenario_b_alergi_telur_dan_udang",
+  "tests/test_core.py::test_skenario_b_anggaran_turun_dan_alergi_telur",
+  "tests/test_core.py::test_skenario_c_infeasible",
+  "tests/test_core.py::test_tukar_menu_per_slot",
+  "tests/test_core_patch.py::test_auth_3_sesi_daftar_login_dan_tanpa_daftar"
+]
