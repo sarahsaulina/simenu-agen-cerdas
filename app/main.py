@@ -223,7 +223,7 @@ def recipe_from_photo(
 ):
     uid = _current_user_id(x_session_token, authorization)
     res = llm.generate_recipe_from_photo(req.image_base64, req.mime_type, req.filename)
-    orchestrator.audit("scan_foto_resep", {"mode": res["mode"], "nama": res.get("recipe", {}).get("nama", "-")}, actor=uid)
+    orchestrator.audit("scan_foto_resep", {"mode": res.get("mode", "-"), "status": res.get("status", "ok"), "nama": (res.get("recipe") or {}).get("nama", "-")}, actor=uid)
     return res
 
 
